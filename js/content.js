@@ -54,7 +54,7 @@ window.SITE_CONTENT = {
         "href": "lego.html",
         "icon": "\ud83e\uddf1",
         "title": "LEGO\u00ae Collection",
-        "badge": "23 Sets",
+        "badge": "24 Sets",
         "notes": "Botanic plants, Star Wars UCS, NES console & Great Deku Tree wishlist."
       },
       {
@@ -340,17 +340,16 @@ window.SITE_CONTENT = {
         "img": "https://www.lego.com/cdn/cs/catalog/assets/blt521d51ac35f06772/1/75405_Box1_v29.png",
         "theme": "starwars",
         "url": "https://www.lego.com/en-gb/product/home-one-starcruiser-75405"
-      }
-    ],
-    "wishlist": [
+      },
       {
         "id": "75367",
         "name": "Venator-Class Republic Attack Cruiser\u2122",
-        "price": "\u00a3559.99",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt06c6593d8e8d1c13/75367.png",
-        "url": "https://www.lego.com/en-gb/product/venator-class-republic-attack-cruiser-75367",
-        "theme": "starwars"
-      },
+        "theme": "starwars",
+        "url": "https://www.lego.com/en-gb/product/venator-class-republic-attack-cruiser-75367"
+      }
+    ],
+    "wishlist": [
       {
         "id": "75382",
         "name": "TIE Interceptor\u2122",
