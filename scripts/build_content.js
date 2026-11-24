@@ -572,6 +572,9 @@ function syncLegoWishlist(content, lego, overrides) {
 
 function syncLego(content, lego, overrides) {
   content.lego.wishlistUrls = lego.urls;
+  if (lego.lists) {
+    content.lego.wishlistLists = lego.lists;
+  }
   delete content.lego.officialWishlistUrl;
   syncLegoOwned(content, lego, overrides);
   syncLegoWishlist(content, lego, overrides);

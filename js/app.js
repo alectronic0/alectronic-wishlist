@@ -225,7 +225,8 @@ document.addEventListener('DOMContentLoaded', () => {
     return {
       title: 'LEGO',
       lede: 'Sets Alec would love, and the ones already built.',
-      links: (data.wishlistUrls || []).map((href, index) => ({ label: `Open list ${index + 1} on LEGO.com`, href })),
+      links: (data.wishlistLists || (data.wishlistUrls || []).map((url, index) => ({ name: `list ${index + 1}`, url })))
+        .map(list => ({ label: `${list.name} on LEGO.com`, href: list.url })),
       groups: Object.entries(data.themes).map(([key, theme]) => ({ key, label: plainLabel(theme.label) })),
       sectioned: true,
       wanted: data.wishlist.map(set => card(set, false)),

@@ -3,24 +3,29 @@
 /**
  * LEGO Wishlist Sync
  *
- * LEGO.com is the source of truth: the wishlist for wanted sets, My Collection (registered
- * sets) and the order history for owned ones. All three need a signed-in session, so they
- * are read from the automation Chrome over CDP.
+ * LEGO.com is the source of truth: the order history and My Collection (registered sets) for owned
+ * sets, then every wish list on the account for wanted ones. All of it needs a signed-in session, so
+ * it is read from the automation Chrome over CDP.
+ *
+ * Owned sets that are still on a LEGO.com wish list are reported. With --prune they are removed from
+ * the list on LEGO.com too (the only write this script makes); sets in overrides.lego.gifted never
+ * count as owned.
  *
  * Usage:
- *   node scripts/sync/lego.js
+ *   node scripts/sync/lego.js [--prune]
  */
 
 const fs = require('fs');
 const path = require('path');
-const { evalInNewTab } = require('./cdp');
+const { evalInNewTab, withTab, sleep } = require('./cdp');
 
-// Guest links are the public, shareable form of each wishlist. A list appears to hold 30 sets
-// at most, so wanted sets spill over into a second list.
-const WISHLIST_URLS = [
-  'https://www.lego.com/en-gb/guest/wishlist/e528e377-3adc-49b5-ad36-d93c01dc9466',
-  'https://www.lego.com/en-gb/guest/wishlist/09f2ac1f-8b53-4750-a5c4-8050b0e37976'
-];
+// Lists are found on the signed-in overview, then read through their guest (shareable) links, which
+// are also what the gift site links to. A list only shows to guests once sharing is turned on.
+const LISTS_URL = 'https://www.lego.com/en-gb/member/wishlist';
+const GUEST_URL = id => `https://www.lego.com/en-gb/guest/wishlist/${id}`;
+const MEMBER_URL = id => `${LISTS_URL}/${id}`;
+const OVERRIDES_FILE = path.join(__dirname, '..', '..', 'data', 'overrides.json');
+const PRUNE = process.argv.includes('--prune');
 const COLLECTION_URL = 'https://www.lego.com/en-gb/member/collections';
 const ORDERS_URL = 'https://www.lego.com/en-gb/member/orders';
 const OUTPUT_FILE = path.join(__dirname, '..', '..', 'data', 'sources', 'lego.json');
@@ -31,7 +36,6 @@ const LOAD_WAIT_MS = 12000;
 const PAGE_SCRIPT = `(async () => {
   window.scrollTo(0, document.body.scrollHeight);
   await new Promise(resolve => setTimeout(resolve, 2500));
-  const heading = document.body.innerText.match(/Wish List \\((\\d+)\\)/);
   const list = document.querySelector('main ul:has(a[href*="/product/"])');
   const items = [...list.children].map(card => {
     const link = card.querySelector('a[href*="/product/"]');
@@ -44,12 +48,35 @@ const PAGE_SCRIPT = `(async () => {
     const img = card.querySelector('img[src*="/cdn/cs/set/assets/"]');
     return { href: link ? link.getAttribute('href') : '', img: img ? img.src : '', texts };
   }).filter(item => item.href);
-  return JSON.stringify({ expected: heading ? Number(heading[1]) : 0, items });
+  return JSON.stringify({ items });
+})()`;
+
+const LISTS_SCRIPT = `(() => {
+  const lists = [...document.querySelectorAll('main a[href*="/member/wishlist/"]')]
+    .map(link => ({ text: link.innerText.trim(), id: link.getAttribute('href').split('?')[0].split('/').pop() }))
+    .map(link => ({ ...link, match: link.text.match(/^(.*) \\((\\d+)\\)$/) }))
+    .filter(link => link.match)
+    .map(link => ({ id: link.id, name: link.match[1].trim(), count: Number(link.match[2]) }));
+  return JSON.stringify([...new Map(lists.map(list => [list.id, list])).values()]);
+})()`;
+
+// Clicks the card's own "Remove from wish list" button; returns whether the card was found
+const REMOVE_SCRIPT = id => `(() => {
+  const link = [...document.querySelectorAll('main a[href*="/product/"]')].find(a => /-${id}(\\?|$)/.test(a.href));
+  let card = link;
+  for (let depth = 0; card && depth < 8; depth++) {
+    card = card.parentElement;
+    if (card && card.querySelector('button[aria-label="Remove from wish list"]')) { break; }
+  }
+  const button = card && card.querySelector('button[aria-label="Remove from wish list"]');
+  if (!button) { return JSON.stringify(false); }
+  button.click();
+  return JSON.stringify(true);
 })()`;
 
 const COLLECTION_SCRIPT = `(() => {
   const count = document.body.innerText.match(/(\\d+)\\nSets/);
-  const sets = [...document.querySelectorAll('button[class*="CollectionCard"]')].map(card => {
+  const sets = [...document.querySelectorAll('li[class*="collectionCard"] button')].map(card => {
     const img = card.querySelector('img');
     const added = card.textContent.match(/Added: (.*)$/);
     return { name: img.alt, img: img.src.split('?')[0], added: added ? added[1].trim() : '' };
@@ -139,32 +166,71 @@ async function readOrders() {
   return orders;
 }
 
-async function readWishlist(url) {
-  const page = await evalInNewTab(url, PAGE_SCRIPT, LOAD_WAIT_MS);
-  const items = page.items.map(parseItem);
-  if (items.length === 0) {
-    throw new Error(`${url}: 0 items parsed — markup changed or list empty, snapshot not written`);
+async function readLists() {
+  const lists = await evalInNewTab(LISTS_URL, LISTS_SCRIPT, LOAD_WAIT_MS);
+  if (lists.length === 0) {
+    throw new Error('wish lists: none found on the overview (signed out?), snapshot not written');
   }
-  // Only the default list prints its count in the heading
-  if (page.expected && items.length !== page.expected) {
-    throw new Error(`${url}: parsed ${items.length} items but the page says ${page.expected}, snapshot not written`);
+  return lists;
+}
+
+async function readWishlist(list) {
+  const page = await evalInNewTab(GUEST_URL(list.id), PAGE_SCRIPT, LOAD_WAIT_MS);
+  // The guest page lists the wish list first and a "recommended" carousel after it
+  const items = page.items.slice(0, list.count).map(parseItem).map(item => ({ ...item, list: list.name }));
+  if (items.length !== list.count) {
+    throw new Error(`${list.name}: parsed ${items.length} items but the overview says ${list.count} (sharing off?), snapshot not written`);
   }
   return items;
 }
 
-async function main() {
-  const byId = new Map();
-  for (const url of WISHLIST_URLS) {
-    for (const item of await readWishlist(url)) {
-      byId.set(item.id, item);
+function ownedIds(collection, orders) {
+  const gifted = new Set(JSON.parse(fs.readFileSync(OVERRIDES_FILE, 'utf8')).lego.gifted.map(String));
+  const owned = [...collection, ...orders.flatMap(order => order.items)].map(set => set.id);
+  return new Set(owned.filter(id => !gifted.has(id)));
+}
+
+async function prune(stale, lists) {
+  const removed = new Set();
+  for (const list of lists) {
+    const here = stale.filter(item => item.list === list.name);
+    if (here.length === 0) {
+      continue;
     }
+    await withTab(MEMBER_URL(list.id), async evalHere => {
+      for (const item of here) {
+        if (await evalHere(REMOVE_SCRIPT(item.id))) {
+          removed.add(`${list.name}:${item.id}`);
+          console.log(`[LegoSync] removed from ${list.name}: ${item.id} ${item.name}`);
+        }
+        await sleep(3000);
+      }
+    }, LOAD_WAIT_MS);
   }
-  const items = [...byId.values()];
+  return removed;
+}
+
+async function main() {
   const collection = await readCollection();
   const orders = await readOrders();
-  console.log(`[LegoSync] ${items.length} wishlist items, ${collection.length} registered sets, ${orders.length} orders`);
+  const owned = ownedIds(collection, orders);
+  const lists = await readLists();
+  let items = [];
+  for (const list of lists) {
+    items.push(...await readWishlist(list));
+  }
+  const stale = items.filter(item => owned.has(item.id));
+  for (const item of stale) {
+    console.log(`[LegoSync] owned but still on "${item.list}": ${item.id} ${item.name}${PRUNE ? '' : ' (run with --prune to remove)'}`);
+  }
+  if (PRUNE && stale.length) {
+    const removed = await prune(stale, lists);
+    items = items.filter(item => !removed.has(`${item.list}:${item.id}`));
+  }
+  console.log(`[LegoSync] ${items.length} wanted across ${lists.length} lists, ${collection.length} registered sets, ${orders.length} orders`);
+  const listInfo = lists.map(list => ({ name: list.name, url: GUEST_URL(list.id) }));
   fs.mkdirSync(path.dirname(OUTPUT_FILE), { recursive: true });
-  fs.writeFileSync(OUTPUT_FILE, JSON.stringify({ scrapedAt: new Date().toISOString(), urls: WISHLIST_URLS, wishlist: items, collection, orders }, null, 2) + '\n');
+  fs.writeFileSync(OUTPUT_FILE, JSON.stringify({ scrapedAt: new Date().toISOString(), urls: listInfo.map(list => list.url), lists: listInfo, wishlist: items, collection, orders }, null, 2) + '\n');
   console.log(`[LegoSync] Wrote ${OUTPUT_FILE}`);
 }
 

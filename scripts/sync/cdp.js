@@ -5,6 +5,7 @@
  * Each call opens its own tab and closes it afterwards, so the user's tabs are never navigated.
  */
 
+const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { execFileSync } = require('child_process');
@@ -13,6 +14,9 @@ const CDP_BRIDGE = path.join(os.homedir(), '.agent', 'scripts', 'cdp_bridge.py')
 const POWERSHELL = '/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe';
 const DEVTOOLS = 'http://localhost:9222';
 const LOAD_WAIT_MS = 8000;
+
+// WSL reaches Windows Chrome through PowerShell; native Linux talks to the DevTools port directly
+const USE_POWERSHELL = fs.existsSync(POWERSHELL);
 
 function powershell(command) {
   // cwd must be a Windows path or PowerShell prints a UNC warning into stdout
@@ -46,13 +50,44 @@ function evaluate(urlFilter, expression) {
   return value;
 }
 
+async function devtools(route, method = 'GET') {
+  const response = await fetch(`${DEVTOOLS}${route}`, { method });
+  if (!response.ok) {
+    throw new Error(`DevTools ${route} answered ${response.status}`);
+  }
+  return response.json();
+}
+
+async function openTab(url) {
+  if (USE_POWERSHELL) {
+    return powershell(`(Invoke-RestMethod -Method Put -Uri '${DEVTOOLS}/json/new?${shellSafeUrl(url)}').id`);
+  }
+  return (await devtools(`/json/new?${encodeURIComponent(shellSafeUrl(url))}`, 'PUT')).id;
+}
+
+async function tabUrl(tabId) {
+  if (USE_POWERSHELL) {
+    return powershell(`((Invoke-RestMethod -Uri '${DEVTOOLS}/json/list') | Where-Object { $_.id -eq '${tabId}' }).url`);
+  }
+  const tab = (await devtools('/json/list')).find(entry => entry.id === tabId);
+  return tab ? tab.url : '';
+}
+
+async function closeTab(tabId) {
+  if (USE_POWERSHELL) {
+    powershell(`Invoke-RestMethod -Uri '${DEVTOOLS}/json/close/${tabId}' | Out-Null`);
+    return;
+  }
+  await fetch(`${DEVTOOLS}/json/close/${tabId}`);
+}
+
 /**
- * Opens `url` in a new tab and hands `work` an `evalHere(expression)` function for that tab; the tab is
- * closed afterwards. The bridge gives up on a single evaluation after about a minute, so long jobs
- * should be split into several short evaluations here rather than one long one.
+ * Opens `url` in a new tab and hands `work` an `evalHere(expression)` function for that tab, plus
+ * `goTo(url)` to move the same tab on; the tab is closed afterwards. The bridge gives up on a single
+ * evaluation after about a minute, so long jobs should be split into several short evaluations.
  */
 async function withTab(url, work, waitMs = LOAD_WAIT_MS) {
-  const tabId = powershell(`(Invoke-RestMethod -Method Put -Uri '${DEVTOOLS}/json/new?${shellSafeUrl(url)}').id`);
+  const tabId = await openTab(url);
   if (!/^[A-F0-9]+$/i.test(tabId)) {
     throw new Error(`Chrome did not return a tab id for ${url}`);
   }
@@ -60,10 +95,14 @@ async function withTab(url, work, waitMs = LOAD_WAIT_MS) {
     await sleep(waitMs);
     // The bridge finds tabs by URL, and sites redirect or rewrite it, so ask Chrome where the tab ended up.
     // Another tab on the same URL shares the signed-in session, so it serves equally well.
-    const landedUrl = () => powershell(`((Invoke-RestMethod -Uri '${DEVTOOLS}/json/list') | Where-Object { $_.id -eq '${tabId}' }).url`);
-    return await work(expression => evaluate(landedUrl().replace(/[\[\]]/g, '?'), expression));
+    const evalHere = async expression => evaluate((await tabUrl(tabId)).replace(/[\[\]]/g, '?'), expression);
+    const goTo = async (next, wait = waitMs) => {
+      await evalHere(`(location.href = ${JSON.stringify(shellSafeUrl(next))}, '""')`);
+      await sleep(wait);
+    };
+    return await work(evalHere, goTo);
   } finally {
-    powershell(`Invoke-RestMethod -Uri '${DEVTOOLS}/json/close/${tabId}' | Out-Null`);
+    await closeTab(tabId);
   }
 }
 

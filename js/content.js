@@ -73,7 +73,7 @@ window.SITE_CONTENT = {
       },
       {
         "href": "warhammer.html",
-        "icon": "🛡️",
+        "icon": "\ud83d\udee1\ufe0f",
         "title": "Warhammer",
         "badge": "73 Wanted",
         "notes": "Battlesuits, robots, tanks and airships from T'au, Votann, Necrons, Knights & Kharadron, plus rulebooks."
@@ -351,6 +351,122 @@ window.SITE_CONTENT = {
     ],
     "wishlist": [
       {
+        "id": "40862",
+        "name": "Holiday Ornament Selection 2",
+        "price": "\u00a310.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltf53a6463dbfd2356/blt48ab724c0180ca36-40862_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/holiday-ornament-selection-2-40862",
+        "theme": "seasonal"
+      },
+      {
+        "id": "40874",
+        "name": "Santa's Holiday Countdown",
+        "price": "\u00a354.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltae642d0bcbe15f54/blt6caf97af32ad6473-40874_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/santas-holiday-countdown-40874",
+        "theme": "seasonal"
+      },
+      {
+        "id": "40872",
+        "name": "Halloween Pumpkin Lantern",
+        "price": "\u00a324.99",
+        "status": "Back order",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt8a5b33fbe2efbe39/blt11ecdc92ea69a278-40872_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/halloween-pumpkin-lantern-40872",
+        "theme": "seasonal"
+      },
+      {
+        "id": "40958",
+        "name": "Christmas Stocking",
+        "price": "\u00a329.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt4cc32e184a314402/blt3904de066105e8e7-40958_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/christmas-stocking-40958",
+        "theme": "seasonal"
+      },
+      {
+        "id": "40812",
+        "name": "Snowman Ornaments",
+        "price": "\u00a310.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltbf73c0b586db9e8c/40812_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/snowman-ornaments-40812",
+        "theme": "seasonal"
+      },
+      {
+        "id": "5005352",
+        "name": "LEGO CINCH BUCKET- BLUE",
+        "price": "\u00a317.99",
+        "status": "Out of stock / Retiring soon",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt6f4646b75e492bbb/5005352.jpg",
+        "url": "https://www.lego.com/en-gb/product/lego-cinch-bucket-blue-5005352",
+        "theme": "adjacent"
+      },
+      {
+        "id": "5008878",
+        "name": "The Force of Creativity Book",
+        "price": "\u00a3129.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt246301497bdc1f43/5008878.png",
+        "url": "https://www.lego.com/en-gb/product/the-force-of-creativity-book-5008878",
+        "theme": "adjacent"
+      },
+      {
+        "id": "5009141",
+        "name": "The Force of Creativity \u2013 Standard Edition",
+        "price": "\u00a335.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt0b4d1a25b7038d9d/5009141_Prod.png",
+        "url": "https://www.lego.com/en-gb/product/the-force-of-creativity-standard-edition-5009141",
+        "theme": "adjacent"
+      },
+      {
+        "id": "5005886",
+        "name": "LEGO\u00ae Pumpkin Storage Head - Large",
+        "price": "\u00a329.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltadd893e7f590f019/5005886.png",
+        "url": "https://www.lego.com/en-gb/product/lego-pumpkin-storage-head-large-5005886",
+        "theme": "adjacent"
+      },
+      {
+        "id": "40516",
+        "name": "Everyone Is Awesome",
+        "price": "\u00a330.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltced1e10e43211f84/40516_Prod.png",
+        "url": "https://www.lego.com/en-gb/product/everyone-is-awesome-40516",
+        "theme": "icons"
+      },
+      {
+        "id": "10356",
+        "name": "Star Trek: U.S.S. Enterprise NCC-1701-D\u2122",
+        "price": "\u00a3349.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt062f49aeb5924ace/10356_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/star-trek-u-s-s-enterprise-ncc-1701-d-10356",
+        "theme": "icons"
+      },
+      {
+        "id": "21345",
+        "name": "Polaroid OneStep SX-70 Camera",
+        "price": "\u00a369.99",
+        "status": "Retiring soon",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltb0d4865e1765d9bc/21345.png",
+        "url": "https://www.lego.com/en-gb/product/polaroid-onestep-sx-70-camera-21345",
+        "theme": "icons"
+      },
+      {
+        "id": "11389",
+        "name": "Project Hail Mary",
+        "price": "\u00a399.99",
+        "status": "Back order",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blteb6b17f3f4ae151d/bltfe9034ee5bed08f3-11389_Prod.png",
+        "url": "https://www.lego.com/en-gb/product/project-hail-mary-11389",
+        "theme": "icons"
+      },
+      {
+        "id": "11382",
+        "name": "Hubble Space Telescope",
+        "price": "\u00a3119.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltda4e9e67b861a4bc/blt3b2030f0dc24971b-11382_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/hubble-space-telescope-11382",
+        "theme": "icons"
+      },
+      {
         "id": "75382",
         "name": "TIE Interceptor\u2122",
         "price": "\u00a3199.99",
@@ -376,6 +492,14 @@ window.SITE_CONTENT = {
         "theme": "videogames"
       },
       {
+        "id": "75457",
+        "name": "Executor Super Star Destroyer\u2122",
+        "price": "\u00a3649.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blta4cee150c80403bd/blta6d4a31cdd14d65d-75457_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/executor-super-star-destroyer-75457",
+        "theme": "starwars"
+      },
+      {
         "id": "75355",
         "name": "X-Wing Starfighter\u2122",
         "price": "\u00a3209.99",
@@ -388,6 +512,7 @@ window.SITE_CONTENT = {
         "id": "75409",
         "name": "Jango Fett's Firespray-Class Starship",
         "price": "\u00a3259.99",
+        "status": "Back order",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt616e72cc7801d6d0/75409_Prod.png",
         "url": "https://www.lego.com/en-gb/product/jango-fetts-firespray-class-starship-75409",
         "theme": "starwars"
@@ -414,75 +539,27 @@ window.SITE_CONTENT = {
         "id": "75404",
         "name": "Acclamator-Class Assault Ship\u2122",
         "price": "\u00a344.99",
-        "status": "Retiring soon",
+        "status": "Retired Product / Retiring soon",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt0a600ef56c840250/75404_Prod_en-gb.png",
         "url": "https://www.lego.com/en-gb/product/acclamator-class-assault-ship-75404",
         "theme": "starwars"
       },
       {
-        "id": "10356",
-        "name": "Star Trek: U.S.S. Enterprise NCC-1701-D\u2122",
-        "price": "\u00a3349.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt062f49aeb5924ace/10356_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/star-trek-u-s-s-enterprise-ncc-1701-d-10356",
-        "theme": "icons"
-      },
-      {
-        "id": "72153",
-        "name": "Venusaur, Charizard and Blastoise",
-        "price": "\u00a3579.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt03c6f9be28fbf6ad/72153_Prod.png",
-        "url": "https://www.lego.com/en-gb/product/venusaur-charizard-and-blastoise-72153",
-        "theme": "videogames"
-      },
-      {
-        "id": "72152",
-        "name": "Pikachu and Pok\u00e9 Ball",
-        "price": "\u00a3179.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltcc712e807c108c42/72152_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/pikachu-and-poke-ball-72152",
-        "theme": "videogames"
-      },
-      {
-        "id": "72051",
-        "name": "Donkey Kong\u2122 Arcade",
-        "price": "\u00a3149.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt40ba11f38226fc58/72051_Prod.png",
-        "url": "https://www.lego.com/en-gb/product/donkey-kong-arcade-72051",
-        "theme": "videogames"
-      },
-      {
-        "id": "11512",
-        "name": "Hanging Golden Pothos",
-        "price": "\u00a354.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt621a9fb4f7d5deba/bltc8cac287dd2bee85-11512_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/hanging-golden-pothos-11512",
-        "theme": "botanical"
-      },
-      {
-        "id": "11382",
-        "name": "Hubble Space Telescope",
-        "price": "\u00a3119.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltda4e9e67b861a4bc/blt3b2030f0dc24971b-11382_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/hubble-space-telescope-11382",
-        "theme": "icons"
-      },
-      {
-        "id": "11513",
-        "name": "Dark Flower Arrangement",
-        "price": "\u00a354.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt32c02114972bc8d0/blt154e6c0d4002bf4f-11513_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/dark-flower-arrangement-11513",
-        "theme": "botanical"
-      },
-      {
         "id": "5010262",
         "name": "Nike x LEGO\u00ae Collection Soccer Ball",
         "price": "\u00a332.99",
-        "status": "Retiring soon",
+        "status": "Out of stock / Retiring soon",
         "img": "https://www.lego.com/cdn/cs/set/assets/bltd6ca764dfa653355/IM2524-739_472383822_D_A_4X5.PNG",
         "url": "https://www.lego.com/en-gb/product/nike-x-lego-collection-soccer-ball-5010262",
         "theme": "adjacent"
+      },
+      {
+        "id": "75442",
+        "name": "The Mandalorian's N-1 Starfighter\u2122",
+        "price": "\u00a3229.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt99c6a9bf2e0c2d9a/blt2f8fb720e38f6e09-75442_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/the-mandalorians-n-1-starfighter-75442",
+        "theme": "starwars"
       },
       {
         "id": "75375",
@@ -499,14 +576,6 @@ window.SITE_CONTENT = {
         "img": "https://www.lego.com/cdn/cs/set/assets/blt98568413538e8f35/75417_Prod_en-gb.png",
         "url": "https://www.lego.com/en-gb/product/at-st-walker-75417",
         "theme": "starwars"
-      },
-      {
-        "id": "5008878",
-        "name": "The Force of Creativity Book",
-        "price": "\u00a3129.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt246301497bdc1f43/5008878.png",
-        "url": "https://www.lego.com/en-gb/product/the-force-of-creativity-book-5008878",
-        "theme": "adjacent"
       },
       {
         "id": "75377",
@@ -544,63 +613,6 @@ window.SITE_CONTENT = {
         "theme": "starwars"
       },
       {
-        "id": "5009141",
-        "name": "The Force of Creativity \u2013 Standard Edition",
-        "price": "\u00a335.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt0b4d1a25b7038d9d/5009141_Prod.png",
-        "url": "https://www.lego.com/en-gb/product/the-force-of-creativity-standard-edition-5009141",
-        "theme": "adjacent"
-      },
-      {
-        "id": "11389",
-        "name": "Project Hail Mary",
-        "price": "\u00a399.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blteb6b17f3f4ae151d/bltfe9034ee5bed08f3-11389_Prod.png",
-        "url": "https://www.lego.com/en-gb/product/project-hail-mary-11389",
-        "theme": "icons"
-      },
-      {
-        "id": "40862",
-        "name": "Holiday Ornament Selection 2",
-        "price": "\u00a310.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltf53a6463dbfd2356/blt48ab724c0180ca36-40862_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/holiday-ornament-selection-2-40862",
-        "theme": "seasonal"
-      },
-      {
-        "id": "40874",
-        "name": "Santa's Holiday Countdown",
-        "price": "\u00a354.99",
-        "status": "Back order",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltae642d0bcbe15f54/blt6caf97af32ad6473-40874_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/santas-holiday-countdown-40874",
-        "theme": "seasonal"
-      },
-      {
-        "id": "40872",
-        "name": "Halloween Pumpkin Lantern",
-        "price": "\u00a324.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt8a5b33fbe2efbe39/blt11ecdc92ea69a278-40872_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/halloween-pumpkin-lantern-40872",
-        "theme": "seasonal"
-      },
-      {
-        "id": "40516",
-        "name": "Everyone Is Awesome",
-        "price": "\u00a330.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltced1e10e43211f84/40516_Prod.png",
-        "url": "https://www.lego.com/en-gb/product/everyone-is-awesome-40516",
-        "theme": "icons"
-      },
-      {
-        "id": "75457",
-        "name": "Executor Super Star Destroyer\u2122",
-        "price": "\u00a3649.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blta4cee150c80403bd/blta6d4a31cdd14d65d-75457_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/executor-super-star-destroyer-75457",
-        "theme": "starwars"
-      },
-      {
         "id": "72306",
         "name": "PlayStation\u2122",
         "price": "\u00a3139.99",
@@ -609,21 +621,37 @@ window.SITE_CONTENT = {
         "theme": "videogames"
       },
       {
+        "id": "72153",
+        "name": "Venusaur, Charizard and Blastoise",
+        "price": "\u00a3579.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt03c6f9be28fbf6ad/72153_Prod.png",
+        "url": "https://www.lego.com/en-gb/product/venusaur-charizard-and-blastoise-72153",
+        "theme": "videogames"
+      },
+      {
+        "id": "72152",
+        "name": "Pikachu and Pok\u00e9 Ball",
+        "price": "\u00a3143.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltcc712e807c108c42/72152_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/pikachu-and-poke-ball-72152",
+        "theme": "videogames"
+      },
+      {
+        "id": "72051",
+        "name": "Donkey Kong\u2122 Arcade",
+        "price": "\u00a3149.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt40ba11f38226fc58/72051_Prod.png",
+        "url": "https://www.lego.com/en-gb/product/donkey-kong-arcade-72051",
+        "theme": "videogames"
+      },
+      {
         "id": "5009960",
         "name": "Adults Christmas Sweatshirt - Dark Blue",
         "price": "\u00a342.99",
-        "status": "Out of stock / Retiring soon",
+        "status": "Retired Product / Retiring soon",
         "img": "https://www.lego.com/cdn/cs/set/assets/bltc687e0675e2aaa49/5009960_Prod.jpg",
         "url": "https://www.lego.com/en-gb/product/adults-christmas-sweatshirt-dark-blue-5009960",
         "theme": "adjacent"
-      },
-      {
-        "id": "75442",
-        "name": "The Mandalorian's N-1 Starfighter\u2122",
-        "price": "\u00a3229.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt99c6a9bf2e0c2d9a/blt2f8fb720e38f6e09-75442_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/the-mandalorians-n-1-starfighter-75442",
-        "theme": "starwars"
       },
       {
         "id": "10309",
@@ -636,46 +664,12 @@ window.SITE_CONTENT = {
       },
       {
         "id": "10371",
-        "name": "Cozy Plants",
+        "name": "Cosy Plants",
         "price": "\u00a317.99",
-        "status": "Coming Soon",
+        "status": "Out of stock",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt253c1cfce17d3a48/10371_Prod.png",
         "url": "https://www.lego.com/en-gb/product/cozy-plants-10371",
         "theme": "botanical"
-      },
-      {
-        "id": "40958",
-        "name": "Christmas Stocking",
-        "price": "\u00a329.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt4cc32e184a314402/blt3904de066105e8e7-40958_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/christmas-stocking-40958",
-        "theme": "seasonal"
-      },
-      {
-        "id": "21345",
-        "name": "Polaroid OneStep SX-70 Camera",
-        "price": "\u00a369.99",
-        "status": "Retiring soon",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltb0d4865e1765d9bc/21345.png",
-        "url": "https://www.lego.com/en-gb/product/polaroid-onestep-sx-70-camera-21345",
-        "theme": "icons"
-      },
-      {
-        "id": "5005352",
-        "name": "LEGO CINCH BUCKET- BLUE",
-        "price": "\u00a317.99",
-        "status": "Out of stock / Retiring soon",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt6f4646b75e492bbb/5005352.jpg",
-        "url": "https://www.lego.com/en-gb/product/lego-cinch-bucket-blue-5005352",
-        "theme": "adjacent"
-      },
-      {
-        "id": "5005886",
-        "name": "LEGO\u00ae Pumpkin Storage Head - Large",
-        "price": "\u00a329.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltadd893e7f590f019/5005886.png",
-        "url": "https://www.lego.com/en-gb/product/lego-pumpkin-storage-head-large-5005886",
-        "theme": "adjacent"
       },
       {
         "id": "11501",
@@ -689,6 +683,7 @@ window.SITE_CONTENT = {
         "id": "10329",
         "name": "Tiny Plants",
         "price": "\u00a344.99",
+        "status": "Back order",
         "img": "https://www.lego.com/cdn/cs/set/assets/bltb2f845ffd52a25b0/10329.png",
         "url": "https://www.lego.com/en-gb/product/tiny-plants-10329",
         "theme": "botanical"
@@ -718,17 +713,56 @@ window.SITE_CONTENT = {
         "theme": "botanical"
       },
       {
-        "id": "40812",
-        "name": "Snowman Ornaments",
-        "price": "\u00a310.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltbf73c0b586db9e8c/40812_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/snowman-ornaments-40812",
-        "theme": "seasonal"
+        "id": "11512",
+        "name": "Hanging Golden Pothos",
+        "price": "\u00a354.99",
+        "status": "Back order",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt621a9fb4f7d5deba/bltc8cac287dd2bee85-11512_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/hanging-golden-pothos-11512",
+        "theme": "botanical"
+      },
+      {
+        "id": "11513",
+        "name": "Dark Flower Arrangement",
+        "price": "\u00a354.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt32c02114972bc8d0/blt154e6c0d4002bf4f-11513_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/dark-flower-arrangement-11513",
+        "theme": "botanical"
       }
     ],
     "wishlistUrls": [
+      "https://www.lego.com/en-gb/guest/wishlist/dc27e1bc-ed38-4edd-be29-387f886a5458",
+      "https://www.lego.com/en-gb/guest/wishlist/ecb814da-d69f-4d9d-9b4b-3cb83308fcc9",
+      "https://www.lego.com/en-gb/guest/wishlist/6fe1deda-572a-4930-b145-e88a07f3a92d",
       "https://www.lego.com/en-gb/guest/wishlist/e528e377-3adc-49b5-ad36-d93c01dc9466",
+      "https://www.lego.com/en-gb/guest/wishlist/bf7f718d-d863-4ca7-80c2-df1d4c839fa2",
       "https://www.lego.com/en-gb/guest/wishlist/09f2ac1f-8b53-4750-a5c4-8050b0e37976"
+    ],
+    "wishlistLists": [
+      {
+        "name": "Seasonal",
+        "url": "https://www.lego.com/en-gb/guest/wishlist/dc27e1bc-ed38-4edd-be29-387f886a5458"
+      },
+      {
+        "name": "Merch",
+        "url": "https://www.lego.com/en-gb/guest/wishlist/ecb814da-d69f-4d9d-9b4b-3cb83308fcc9"
+      },
+      {
+        "name": "Icons",
+        "url": "https://www.lego.com/en-gb/guest/wishlist/6fe1deda-572a-4930-b145-e88a07f3a92d"
+      },
+      {
+        "name": "Star Wars",
+        "url": "https://www.lego.com/en-gb/guest/wishlist/e528e377-3adc-49b5-ad36-d93c01dc9466"
+      },
+      {
+        "name": "Video Games",
+        "url": "https://www.lego.com/en-gb/guest/wishlist/bf7f718d-d863-4ca7-80c2-df1d4c839fa2"
+      },
+      {
+        "name": "Plants",
+        "url": "https://www.lego.com/en-gb/guest/wishlist/09f2ac1f-8b53-4750-a5c4-8050b0e37976"
+      }
     ]
   },
   "zelda": {
@@ -24997,19 +25031,52 @@ window.SITE_CONTENT = {
     "title": "Warhammer",
     "lede": "The armies I want to build and paint, mostly the mech side: battlesuits, robots, tanks, walkers and airships, plus each faction's rulebook.",
     "links": [
-      { "label": "Imperial Knights", "href": "https://www.warhammer.com/en-GB/shop/warhammer-40000/armies-of-the-imperium/imperial-knights" },
-      { "label": "Necrons", "href": "https://www.warhammer.com/en-GB/shop/warhammer-40000/xenos-armies/necrons" },
-      { "label": "Leagues of Votann", "href": "https://www.warhammer.com/en-GB/shop/warhammer-40000/xenos-armies/leagues-of-votann" },
-      { "label": "T'au Empire", "href": "https://www.warhammer.com/en-GB/shop/warhammer-40000/xenos-armies/tau-empire" },
-      { "label": "Kharadron Overlords", "href": "https://www.warhammer.com/en-GB/shop/age-of-sigmar/grand-alliance-order/kharadron-overlords" }
+      {
+        "label": "Imperial Knights",
+        "href": "https://www.warhammer.com/en-GB/shop/warhammer-40000/armies-of-the-imperium/imperial-knights"
+      },
+      {
+        "label": "Necrons",
+        "href": "https://www.warhammer.com/en-GB/shop/warhammer-40000/xenos-armies/necrons"
+      },
+      {
+        "label": "Leagues of Votann",
+        "href": "https://www.warhammer.com/en-GB/shop/warhammer-40000/xenos-armies/leagues-of-votann"
+      },
+      {
+        "label": "T'au Empire",
+        "href": "https://www.warhammer.com/en-GB/shop/warhammer-40000/xenos-armies/tau-empire"
+      },
+      {
+        "label": "Kharadron Overlords",
+        "href": "https://www.warhammer.com/en-GB/shop/age-of-sigmar/grand-alliance-order/kharadron-overlords"
+      }
     ],
     "groups": [
-      { "key": "tau", "label": "T'au Empire" },
-      { "key": "votann", "label": "Leagues of Votann" },
-      { "key": "necrons", "label": "Necrons" },
-      { "key": "knights", "label": "Imperial Knights" },
-      { "key": "kharadron", "label": "Kharadron Overlords" },
-      { "key": "rulebooks", "label": "Rulebooks" }
+      {
+        "key": "tau",
+        "label": "T'au Empire"
+      },
+      {
+        "key": "votann",
+        "label": "Leagues of Votann"
+      },
+      {
+        "key": "necrons",
+        "label": "Necrons"
+      },
+      {
+        "key": "knights",
+        "label": "Imperial Knights"
+      },
+      {
+        "key": "kharadron",
+        "label": "Kharadron Overlords"
+      },
+      {
+        "key": "rulebooks",
+        "label": "Rulebooks"
+      }
     ],
     "items": [
       {
@@ -25017,7 +25084,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/codex-imperial-knights-2025-eng",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/60030108022_ENGImperialKnightsCodexHBSTDED1.jpg?fm=webp&w=650&h=670",
         "meta": "Rules, lore and painting guide",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "rulebooks"
       },
       {
@@ -25025,7 +25092,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/codex-necrons-hb-eng-2023",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/60030110008_NECCodex1.jpg?fm=webp&w=650&h=670",
         "meta": "Rules, lore and painting guide",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "rulebooks"
       },
       {
@@ -25033,7 +25100,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/codex-leagues-of-votann-2025-eng",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/60030118002_engLOVCodex01.jpg?fm=webp&w=650&h=670",
         "meta": "Rules, lore and painting guide",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "rulebooks"
       },
       {
@@ -25041,7 +25108,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/battletome-kharadron-overlords-2025-eng",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/60030205015_ENGKharadronOverlordsStdEdHBBattletome1.jpg?fm=webp&w=650&h=670",
         "meta": "Rules, lore and painting guide",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "rulebooks"
       },
       {
@@ -25049,7 +25116,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/kill-team-xv26-stealth-battlesuits-2026",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113102_KTXV26StealthBattlesuits01.jpg?fm=webp&w=650&h=670",
         "meta": "Kill Team box",
-        "price": "£44.00",
+        "price": "\u00a344.00",
         "group": "tau"
       },
       {
@@ -25057,7 +25124,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/combat-patrol-tau-empire-2024",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113091_TAUCP1.jpg?fm=webp&w=650&h=670",
         "meta": "Starter army box",
-        "price": "£109.00",
+        "price": "\u00a3109.00",
         "group": "tau"
       },
       {
@@ -25065,7 +25132,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/tau-empire-the-twin-lance-2026",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113101_TAUTwinLance1.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£70.00",
+        "price": "\u00a370.00",
         "group": "tau"
       },
       {
@@ -25073,7 +25140,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-Sniper-Drone-Team",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99810113001_SniperDroneTeamNEW01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£33.50",
+        "price": "\u00a333.50",
         "group": "tau"
       },
       {
@@ -25081,7 +25148,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/XV95-Ghostkeel-Battlesuit",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113035_TauEmpireGhostkeel01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£61.00",
+        "price": "\u00a361.00",
         "group": "tau"
       },
       {
@@ -25089,7 +25156,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/XV8-Crisis-Battlesuits",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113072_TAUCrisisBattlesuitLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£57.00",
+        "price": "\u00a357.00",
         "group": "tau"
       },
       {
@@ -25097,7 +25164,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-Commander-2017",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113037_TauEmpireCommanderColdStar01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£41.50",
+        "price": "\u00a341.50",
         "group": "tau"
       },
       {
@@ -25105,7 +25172,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-XV104-Riptide-Battlesuit-2017",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113077_TAURiptideBattlesuitLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£77.50",
+        "price": "\u00a377.50",
         "group": "tau"
       },
       {
@@ -25113,7 +25180,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Pathfinder-Team-2017",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113040_TauEmpirePathFinderTeam01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£29.50",
+        "price": "\u00a329.50",
         "group": "tau"
       },
       {
@@ -25121,7 +25188,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-Fire-Warriors-2017",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113039_TauFirewarriorTeam01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "tau"
       },
       {
@@ -25129,7 +25196,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-Commander-Shadowsun-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113066_ComShadowsun01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£37.00",
+        "price": "\u00a337.00",
         "group": "tau"
       },
       {
@@ -25137,7 +25204,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/tau-empire-commander-farsight-2023",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113094_TAUBoardingPatrol01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£44.00",
+        "price": "\u00a344.00",
         "group": "tau"
       },
       {
@@ -25145,7 +25212,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Fire-Warriors-Breacher-Team-2017",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113039_TauBreacherTeam01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "tau"
       },
       {
@@ -25153,7 +25220,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tidewall-Droneport",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113049_TauDroneport01.jpg?fm=webp&w=650&h=670",
         "meta": "Terrain",
-        "price": "£44.00",
+        "price": "\u00a344.00",
         "group": "tau"
       },
       {
@@ -25161,7 +25228,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/lov-grimnyr-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118004_GrymnyrLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£29.50",
+        "price": "\u00a329.50",
         "group": "votann"
       },
       {
@@ -25169,7 +25236,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/leagues-of-votann-ironkin-steeljacks-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118020_LOVIronkinSteeljacks01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "votann"
       },
       {
@@ -25177,7 +25244,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/leagues-of-votann-memnyr-strategist-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118026_LOVMemnyrStrategist01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£26.00",
+        "price": "\u00a326.00",
         "group": "votann"
       },
       {
@@ -25185,7 +25252,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/kill-team-hernkyn-yaegirs-2024",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/60010199066_EngKTTerminationGroup02.jpg?fm=webp&w=650&h=670",
         "meta": "Kill Team box",
-        "price": "£44.00",
+        "price": "\u00a344.00",
         "group": "votann"
       },
       {
@@ -25193,7 +25260,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/combat-patrol-leagues-of-votann-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118024_LOVCombatPatrol01.jpg?fm=webp&w=650&h=670",
         "meta": "Starter army box",
-        "price": "£109.00",
+        "price": "\u00a3109.00",
         "group": "votann"
       },
       {
@@ -25201,7 +25268,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/lov-hearthkyn-warriors-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118007_LoVHearthkynWarriorsLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "votann"
       },
       {
@@ -25209,7 +25276,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/KV128-Stormsurge",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113036_TauKV128Stormsurge01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£123.00",
+        "price": "\u00a3123.00",
         "group": "tau"
       },
       {
@@ -25217,7 +25284,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/KX139-Taunar-Supremacy-Armour-Body",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99020187137_KX139TaunarSupremacyArmourBody09.jpg?fm=webp&w=650&h=670",
         "meta": "Resin Expert Kit (weapon sold separately)",
-        "price": "£184.00",
+        "price": "\u00a3184.00",
         "group": "tau"
       },
       {
@@ -25225,7 +25292,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-Hammerhead-Gunship",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113028_TauHammerhead01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£49.50",
+        "price": "\u00a349.50",
         "group": "tau"
       },
       {
@@ -25233,7 +25300,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-Sky-Ray-Missile-Defence-Gunship",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113028_TauSkyray01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£49.50",
+        "price": "\u00a349.50",
         "group": "tau"
       },
       {
@@ -25241,7 +25308,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-TY7-Devilfish-2015",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113074_TAUDevilfishLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£42.00",
+        "price": "\u00a342.00",
         "group": "tau"
       },
       {
@@ -25249,7 +25316,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-TX4-Piranha-2015",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113042_TauPirahna01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£29.00",
+        "price": "\u00a329.00",
         "group": "tau"
       },
       {
@@ -25257,7 +25324,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-Razorshark-Strike-Fighter",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113029_RazorsharkFighter01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£57.00",
+        "price": "\u00a357.00",
         "group": "tau"
       },
       {
@@ -25265,7 +25332,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tau-Empire-Sun-Shark-Bomber",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113029_SunsharkBomber01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£57.00",
+        "price": "\u00a357.00",
         "group": "tau"
       },
       {
@@ -25273,7 +25340,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Tidewall-Shieldline",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120113075_TidewallShieldlineLead.jpg?fm=webp&w=650&h=670",
         "meta": "Terrain",
-        "price": "£54.00",
+        "price": "\u00a354.00",
         "group": "tau"
       },
       {
@@ -25281,7 +25348,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/lov-hekaton-land-fortress-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118006_LandFortressLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£77.50",
+        "price": "\u00a377.50",
         "group": "votann"
       },
       {
@@ -25289,7 +25356,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/lov-sagitaur-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118003_LoVSagitarLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£44.00",
+        "price": "\u00a344.00",
         "group": "votann"
       },
       {
@@ -25297,15 +25364,15 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/leagues-of-votann-kapricus-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118022_LOVKapricus01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£40.00",
+        "price": "\u00a340.00",
         "group": "votann"
       },
       {
-        "name": "Brôkhyr Thunderkyn",
+        "name": "Br\u00f4khyr Thunderkyn",
         "url": "https://www.warhammer.com/en-GB/shop/lov-brokhyr-thunderkin-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118005_LoVBrokhyrThunderkynLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "votann"
       },
       {
@@ -25313,7 +25380,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/lov-einhyr-hearthguard-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118001_LoVEinhyrHGLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£41.00",
+        "price": "\u00a341.00",
         "group": "votann"
       },
       {
@@ -25321,7 +25388,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/lov-hernkyn-pioneers-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118008_HernkynPioneersLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£44.00",
+        "price": "\u00a344.00",
         "group": "votann"
       },
       {
@@ -25329,7 +25396,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/leagues-of-votann-cthonian-earthshakers-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118021_LovCthonianEarthshakers01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£37.00",
+        "price": "\u00a337.00",
         "group": "votann"
       },
       {
@@ -25337,7 +25404,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/combat-patrol-necrons-2023",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110077_NECCP2.jpg?fm=webp&w=650&h=670",
         "meta": "Starter army box",
-        "price": "£109.00",
+        "price": "\u00a3109.00",
         "group": "necrons"
       },
       {
@@ -25345,7 +25412,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Necron-Warriors-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110052_NecronWarriorsLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£33.50",
+        "price": "\u00a333.50",
         "group": "necrons"
       },
       {
@@ -25353,7 +25420,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Monolith-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110043_NECMonolithLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£120.00",
+        "price": "\u00a3120.00",
         "group": "necrons"
       },
       {
@@ -25361,7 +25428,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Doomsday-Ark-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110063_NECDoomsdayArkLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£44.00",
+        "price": "\u00a344.00",
         "group": "necrons"
       },
       {
@@ -25369,7 +25436,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Ghost%20Ark-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110063_NECGhostArkLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£44.00",
+        "price": "\u00a344.00",
         "group": "necrons"
       },
       {
@@ -25377,7 +25444,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Necron-Annihilation-Barge-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110064_CatacombAnnihilationBargeLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£39.50",
+        "price": "\u00a339.50",
         "group": "necrons"
       },
       {
@@ -25385,7 +25452,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Triarch-Stalker-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110058_NecronTriarchStalkerLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£41.50",
+        "price": "\u00a341.50",
         "group": "necrons"
       },
       {
@@ -25393,7 +25460,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Canoptek-Doomstalker-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110045_CanoptekDoomstalkerLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£33.50",
+        "price": "\u00a333.50",
         "group": "necrons"
       },
       {
@@ -25401,7 +25468,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Necron-Canoptek-Wraiths-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110060_NECCanoptekWraithsLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£41.50",
+        "price": "\u00a341.50",
         "group": "necrons"
       },
       {
@@ -25409,7 +25476,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Skorpekh-Destroyers-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110051_SkorpekhDestroyersLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£41.50",
+        "price": "\u00a341.50",
         "group": "necrons"
       },
       {
@@ -25417,7 +25484,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Szarekh-The-Silent-King-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110047_NECSzarekhSilentKingLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£110.00",
+        "price": "\u00a3110.00",
         "group": "necrons"
       },
       {
@@ -25425,7 +25492,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Necron-Doom-Scythe-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110065_DoomScytheLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£49.00",
+        "price": "\u00a349.00",
         "group": "necrons"
       },
       {
@@ -25433,7 +25500,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/kill-team-canoptek-circle-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110086_KTCanoptekCircle01.jpg?fm=webp&w=650&h=670",
         "meta": "Kill Team box",
-        "price": "£49.00",
+        "price": "\u00a349.00",
         "group": "necrons"
       },
       {
@@ -25441,7 +25508,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/imperial-knights-knight-questoris-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120108105_IKKnightQuestorisLEADDefender.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£120.00",
+        "price": "\u00a3120.00",
         "group": "knights"
       },
       {
@@ -25449,7 +25516,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/imperial-knights-knight-preceptor-canis-rex-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120108106_ImperialKnightPreceptorCanisRex1upd.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£120.00",
+        "price": "\u00a3120.00",
         "group": "knights"
       },
       {
@@ -25457,7 +25524,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/imperial-knights-knight-destrier-2026",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120108123_KnightDestrierALT.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£110.00",
+        "price": "\u00a3110.00",
         "group": "knights"
       },
       {
@@ -25465,7 +25532,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/imperial-knights-knight-dominus-knight-castellan-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120108016_IKCastellan01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£125.00",
+        "price": "\u00a3125.00",
         "group": "knights"
       },
       {
@@ -25473,7 +25540,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/imperial-knights-knight-armigers-armiger-warglaive-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120108019_ImperialKnightsArmiger01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£65.00",
+        "price": "\u00a365.00",
         "group": "knights"
       },
       {
@@ -25481,15 +25548,15 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/imperial-knights-knight-armigers-armiger-helverin-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120108015_IKArmigerHelverins01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£65.00",
+        "price": "\u00a365.00",
         "group": "knights"
       },
       {
-        "name": "Spearhead: Kharadron Overlords – Grundstok Trailblazers",
+        "name": "Spearhead: Kharadron Overlords \u2013 Grundstok Trailblazers",
         "url": "https://www.warhammer.com/en-GB/shop/spearhead-kharadron-overlords-grundstok-trailblazers-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120205063_KharadronOverlordsGrundstokTrailblazersSpearhead1.jpg?fm=webp&w=650&h=670",
         "meta": "Starter army box",
-        "price": "£95.00",
+        "price": "\u00a395.00",
         "group": "kharadron"
       },
       {
@@ -25497,7 +25564,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Kharadron-Overlords-Arkanaut-Ironclad-2017",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120205028_ArkanautIronclad01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£95.00",
+        "price": "\u00a395.00",
         "group": "kharadron"
       },
       {
@@ -25505,7 +25572,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Kharadron-Overlords-Arkanaut-frigate-2017",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120205018_ArkanautFrigate01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£61.00",
+        "price": "\u00a361.00",
         "group": "kharadron"
       },
       {
@@ -25513,7 +25580,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Kharadron-Overlords-Grundstok-Gunhauler-2017",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120205051_KOGrundstokGunhauler01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£40.00",
+        "price": "\u00a340.00",
         "group": "kharadron"
       },
       {
@@ -25521,7 +25588,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Endrinriggers-2017",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120205053_KhardronOverlordsEndrinriggersUPDATE.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£37.00",
+        "price": "\u00a337.00",
         "group": "kharadron"
       },
       {
@@ -25529,7 +25596,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/Endrinmaster-with-Dirigible-Suit-2020",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120205040_EndrinmasterDirigibleSuitLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£29.00",
+        "price": "\u00a329.00",
         "group": "kharadron"
       },
       {
@@ -25537,7 +25604,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/kharadron-overlords-zontari-endrin-dock-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120205068_KharadronOverlordsZontariEndrinDockSceneryKit1.jpg?fm=webp&w=650&h=670",
         "meta": "Terrain",
-        "price": "£42.50",
+        "price": "\u00a342.50",
         "group": "kharadron"
       },
       {
@@ -25545,7 +25612,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/leagues-of-votann-arkanyst-evaluator-2025",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118025_LOVArkanystEvaluator01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£26.00",
+        "price": "\u00a326.00",
         "group": "votann"
       },
       {
@@ -25553,7 +25620,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/lov-einhyr-champion-2022",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120118012_EinhyrChampLead.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£29.00",
+        "price": "\u00a329.00",
         "group": "votann"
       },
       {
@@ -25561,7 +25628,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/necrons-overlord-and-translocation-shroud-2023",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110079_NECOverlordWithTanslocationShroud01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£27.00",
+        "price": "\u00a327.00",
         "group": "necrons"
       },
       {
@@ -25569,7 +25636,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/necrons-overlord-2023",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99070110006_OverlordTachyonArrow1.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£27.00",
+        "price": "\u00a327.00",
         "group": "necrons"
       },
       {
@@ -25577,7 +25644,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/necrons-royal-warden-2023",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99070110007_RoyalWarden1.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£26.00",
+        "price": "\u00a326.00",
         "group": "necrons"
       },
       {
@@ -25585,7 +25652,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/necrons-ctan-shard-of-the-nightbringer-2026",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110088_NecronsCtanShardOfTheNightbringer01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£82.50",
+        "price": "\u00a382.50",
         "group": "necrons"
       },
       {
@@ -25593,7 +25660,7 @@ window.SITE_CONTENT = {
         "url": "https://www.warhammer.com/en-GB/shop/necrons-nekrosor-ammentar-2026",
         "img": "https://www.warhammer.com/app/resources/catalog/product/920x950/99120110089_NecronsNekrosorAmmentar01.jpg?fm=webp&w=650&h=670",
         "meta": "Model kit",
-        "price": "£40.00",
+        "price": "\u00a340.00",
         "group": "necrons"
       }
     ],

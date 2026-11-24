@@ -11,6 +11,7 @@
     "sync:igdb": "node scripts/sync/igdb.js",
     "sync:bgg": "node scripts/sync/bgg.js",
     "sync:lego": "node scripts/sync/lego.js",
+    "lego": "node scripts/sync/lego.js --prune && npm run build",
     "sync:nintendo": "node scripts/sync/nintendo.js",
     "sync:goodreads": "node scripts/sync/goodreads.js",
     "sync:playbooks": "node scripts/sync/playbooks.js",
