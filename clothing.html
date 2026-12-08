@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Clothing, Sizes & Style 👕 | Gift Alec Today</title>
+  <title>Clothing, Sizes & Style | Gift Alec Today</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="description" content="Alec Doran-Twyford's Clothing Sizes — Uniqlo, Vans, Havaianas, exact sizing chart & style notes.">
   <meta name="theme-color" content="#160d14">
   <link rel="stylesheet" href="./css/style.css">
@@ -11,111 +12,64 @@
 </head>
 <body>
 
+<main class="container clothing">
+  <header class="clothing-head">
+    <h1>Clothing, sizes and style</h1>
+    <p class="clothing-lede">Preferred brands, sizing charts, measurements and the wardrobe inventory.</p>
+  </header>
 
-
-<main class="container">
-  <section class="hero" >
-    <div class="hero-title-container">
-      <span class="hero-icon">👕</span>
-      <div>
-        <h1>Clothing, Sizes & Aesthetic 🧥</h1>
-        <p>Preferred brands, exact sizing charts, measurements, and future clothing inventory.</p>
-      </div>
+  <section class="clothing-section clothing-split">
+    <div>
+      <h2>Style philosophy</h2>
+      <p class="clothing-lede" id="clothing-philosophy">
+        I am a simple person. Usually black, simple and comfortable. The Mark Zuckerberg vibe of wearing the same thing everyday.
+      </p>
+    </div>
+    <div>
+      <h2>Brands I wear</h2>
+      <div id="brands-container" class="brand-grid"><!-- Populated by JS --></div>
     </div>
   </section>
 
-  <!-- STYLE PHILOSOPHY & BRANDS -->
-  <section class="wishlist-section">
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; min-width: 0; flex-wrap: wrap;">
-      <div>
-        <div class="section-header">
-          <h2>🖤 Style Philosophy</h2>
-        </div>
-        <p style="font-size: 0.95rem; line-height: 1.6; max-width: 65ch;" id="clothing-philosophy">
-          I am a simple person. Usually black, simple and comfortable. The Mark Zuckerberg vibe of wearing the same thing everyday.
-        </p>
-      </div>
-      <div>
-        <div class="section-header">
-          <h2>🏷️ Brands I Wear</h2>
-        </div>
-        <div id="brands-container" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px;">
-          <!-- Populated by JS -->
-        </div>
-      </div>
-    </div>
+  <section class="clothing-section">
+    <h2>Measurements</h2>
+    <p class="clothing-lede">Reference values shown in default cm and inches.</p>
+    <div id="measurements-grid" class="clothing-measures"><!-- Populated by JS --></div>
   </section>
 
-  <!-- MY MEASUREMENTS -->
-  <section class="wishlist-section">
-    <div class="section-header">
-      <h2>📏 My Measurements</h2>
-      <p>Reference values shown in default cm & inches.</p>
-    </div>
-    <div id="measurements-grid" class="horizontal-card-grid">
-      <!-- Populated by JS -->
-    </div>
-  </section>
-
-  <!-- BESPOKE & TAILORED MEASUREMENTS (FREESEWING) -->
-  <section class="wishlist-section">
-    <details style="background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px;">
-      <summary style="cursor: pointer; font-weight: 700; font-size: 1.05rem; color: var(--text); display: flex; align-items: center; justify-content: space-between; user-select: none;">
-        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-          <span>🧵 Bespoke & Tailored Measurements (FreeSewing)</span>
-          <span class="inv-item-badge" style="font-size: 0.72rem; padding: 2px 8px; font-weight: 600;">Parametric Model</span>
-        </div>
-        <span style="font-size: 0.85rem; color: var(--text-muted);">Expand ▾</span>
-      </summary>
-      <div style="margin-top: 16px;">
-        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px; line-height: 1.5;">
-          Anatomical body landmarks based on <a href="https://freesewing.eu/docs/measurements/" target="_blank" style="color: var(--accent); text-decoration: underline;">FreeSewing</a> for bespoke garment drafting, made-to-measure patterns, and detailed tailoring.
-        </p>
-        <div id="bespoke-measurements-container" style="display: flex; flex-direction: column; gap: 20px;">
-          <!-- Populated by JS -->
-        </div>
-      </div>
+  <section class="clothing-section">
+    <details class="clothing-details">
+      <summary>Bespoke and tailored measurements (FreeSewing) <span class="tag">Parametric model</span></summary>
+      <p class="clothing-lede">Anatomical body landmarks based on <a href="https://freesewing.eu/docs/measurements/" target="_blank" rel="noopener">FreeSewing</a> for bespoke garment drafting, made-to-measure patterns, and detailed tailoring.</p>
+      <div id="bespoke-measurements-container"><!-- Populated by JS --></div>
     </details>
   </section>
 
-  <!-- SIZING TABLE -->
-  <section class="wishlist-section">
-    <div class="section-header">
-      <h2>📐 Sizing & Preferred Items</h2>
-      <p>Exact measurements and brand preferences for common clothes.</p>
-    </div>
-
+  <section class="clothing-section">
+    <h2>Sizing and preferred items</h2>
+    <p class="clothing-lede">Exact measurements and brand preferences for common clothes.</p>
     <div class="table-responsive">
       <table class="size-table">
         <thead>
           <tr>
             <th>Brand</th>
-            <th>Item Type</th>
-            <th>Color / Details</th>
+            <th>Item type</th>
+            <th>Colour / details</th>
             <th>Size</th>
             <th>Link</th>
           </tr>
         </thead>
-        <tbody id="clothing-table-body">
-          <!-- Populated by JS from content.js -->
-        </tbody>
+        <tbody id="clothing-table-body"><!-- Populated by JS from content.js --></tbody>
       </table>
     </div>
   </section>
 
-  <!-- CLOTHING INVENTORY -->
-  <section class="wishlist-section">
-    <div class="section-header">
-      <h2>📦 Clothes Inventory</h2>
-      <p>Full active wardrobe audit — 96 catalogued items representing 202 physical garments and accessories across casual, formal, loungewear, and footwear.</p>
-    </div>
-
-    <div id="inventory-categories-container" style="display: flex; flex-direction: column; gap: 24px; margin-top: 16px;">
-      <!-- Populated by JS -->
-    </div>
+  <section class="clothing-section">
+    <h2>Clothes inventory</h2>
+    <p class="clothing-lede">Full active wardrobe audit: <span id="clothing-count-items"></span> catalogued items representing <span id="clothing-count-garments"></span> physical garments and accessories, across casual, formal, loungewear and footwear.</p>
+    <div id="inventory-categories-container"><!-- Populated by JS --></div>
   </section>
 </main>
-
 
 <script src="./js/content.js"></script>
 <script src="./js/app.js"></script>

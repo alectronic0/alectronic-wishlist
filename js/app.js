@@ -32,6 +32,14 @@ document.addEventListener('DOMContentLoaded', () => {
     return String(value ?? '').replace(/[&<>"']/g, char => HTML_ESCAPES[char]);
   }
 
+  // Hub icons are either an image path (img/icons/*.svg) or an emoji
+  function iconHtml(value) {
+    if (/\.(svg|png)$/.test(value || '')) {
+      return `<img src="${escapeHtml(value)}" alt="">`;
+    }
+    return `<span>${escapeHtml(value || '')}</span>`;
+  }
+
   // Data titles carry emoji from the old design; headings and chips are plain text now
   function plainLabel(text) {
     return String(text || '').replace(/\p{Extended_Pictographic}|️|‍/gu, '').replace(/\s+/g, ' ').trim();
@@ -113,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
       { key: 'wanted', label: 'Wanted' },
       { key: 'owned', label: 'Already owned' }
     ].filter(view => config[view.key].length > 0);
-    const state = { tab: 'all', group: 'all', tone: 'all' };
+    const state = { tab: 'all', group: 'all', tone: 'all', expanded: new Set() };
 
     const chipKey = item => (config.filters ? item.filter : item.group);
 
@@ -134,7 +142,15 @@ document.addEventListener('DOMContentLoaded', () => {
           const body = subgrouped(inSub, level + 1);
           const note = (inSub[0].subgroupNotes || [])[level];
           const noteHtml = note ? `<p class="catalogue__subnote">${note}</p>` : '';
-          return key ? `<div class="catalogue__subgroup catalogue__subgroup--${level}"><${tag}>${escapeHtml(key)} <span class="count">${inSub.length}</span></${tag}>${noteHtml}${body}</div>` : `<div class="catalogue__subgroup">${body}</div>`;
+          if (!key) {
+            return `<div class="catalogue__subgroup">${body}</div>`;
+          }
+          // Top-level series start as one row of cards; fitSubgroups() decides whether the toggle is needed
+          const expanded = state.expanded.has(key);
+          const collapsed = level === 0 && !expanded ? ' is-collapsed' : '';
+          const toggleText = expanded ? 'Show less' : `Show all ${inSub.length}`;
+          const toggle = level === 0 ? `<button type="button" class="button button--quiet catalogue__expand" data-expand="${escapeHtml(key)}" hidden>${toggleText}</button>` : '';
+          return `<div class="catalogue__subgroup catalogue__subgroup--${level}${collapsed}" data-key="${escapeHtml(key)}"><${tag}>${escapeHtml(key)} <span class="count">${inSub.length}</span></${tag}>${noteHtml}${body}${toggle}</div>`;
         }).join('');
         // Small blocks (an author with one book) sit side by side instead of taking a row each
         return `<div class="catalogue__subgroups">${blocks}</div>`;
@@ -187,12 +203,43 @@ document.addEventListener('DOMContentLoaded', () => {
         ${toneTabs.length > 1 ? `<div class="tabs" role="group" aria-label="Ownership">${toneTab('all', 'All', everything.length)}${toneTabs.map(entry => toneTab(entry.key, entry.label, everything.filter(item => item.tone === entry.key).length)).join('')}</div>` : ''}
         ${chips.length > 1 ? `<div class="chips" role="group" aria-label="Filter">${chip('all', 'All')}${chips.map(entry => chip(entry.key, entry.label)).join('')}</div>` : ''}
         ${lists}`;
+      fitSubgroups();
     }
 
+    // A collapsed series clips its grid to the first row; the toggle only shows when a second row exists
+    function fitSubgroups() {
+      root.querySelectorAll('.catalogue__subgroup--0').forEach(block => {
+        const grid = block.querySelector('.item-grid');
+        const toggle = block.querySelector('.catalogue__expand');
+        if (!grid || !toggle) {
+          return;
+        }
+        grid.style.removeProperty('--row-h');
+        const cards = [...grid.children];
+        const secondRow = cards.find(card => card.offsetTop > cards[0].offsetTop);
+        const expanded = state.expanded.has(block.dataset.key);
+        toggle.hidden = !secondRow && !expanded;
+        if (!secondRow || expanded) {
+          return;
+        }
+        const rowGap = parseFloat(getComputedStyle(grid).rowGap) || 0;
+        grid.style.setProperty('--row-h', `${secondRow.offsetTop - cards[0].offsetTop - rowGap}px`);
+      });
+    }
+    window.addEventListener('resize', fitSubgroups);
+
     root.addEventListener('click', event => {
-      const button = event.target.closest('button[data-tab], button[data-group], button[data-tone]');
+      const button = event.target.closest('button[data-tab], button[data-group], button[data-tone], button[data-expand]');
       if (!button) {
         return;
+      }
+      if (button.dataset.expand) {
+        const key = button.dataset.expand;
+        if (state.expanded.has(key)) {
+          state.expanded.delete(key);
+        } else {
+          state.expanded.add(key);
+        }
       }
       if (button.dataset.tab) {
         state.tab = button.dataset.tab;
@@ -554,46 +601,70 @@ document.addEventListener('DOMContentLoaded', () => {
     renderCatalogue(catalogueRoot, CATALOGUES[catalogueRoot.dataset.page]());
   }
 
+  // --- global nav: one row of icon + label links, wrapping on narrow screens ---
+  function renderNav(hubs) {
+    const siteHeader = document.querySelector('header.site-nav');
+    if (!siteHeader) return;
+    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+    const links = hubs.map(hub => `<a href="${escapeHtml(hub.href)}"${currentPath === hub.href ? ' aria-current="page"' : ''}>${iconHtml(hub.icon)}<span>${escapeHtml(plainLabel(hub.navTitle || hub.title))}</span></a>`).join('');
+    siteHeader.innerHTML = `
+      <a href="index.html" class="site-name">gift.alec.today</a>
+      <nav aria-label="Lists">${links}</nav>`;
+  }
+  if (SITE_CONTENT.index) {
+    renderNav(SITE_CONTENT.index.collectionHubs);
+  }
+
   // --- index.html ---
   const homeRoot = document.getElementById('home');
   if (homeRoot && SITE_CONTENT.index) {
     const index = SITE_CONTENT.index;
     const sections = index.intro.sections;
-    const library = SITE_CONTENT.books.library;
-    const counts = {
-      'lego.html': [SITE_CONTENT.lego.wishlist.length, SITE_CONTENT.lego.owned.length],
-      'zelda.html': [SITE_CONTENT.zelda.wishlist.length, SITE_CONTENT.zelda.owned.length],
-      'nintendo.html': [SITE_CONTENT.nintendo ? SITE_CONTENT.nintendo.wishlist.length : 0, 0],
-      'videogames.html': [(SITE_CONTENT.videogames.wishlist || []).length, SITE_CONTENT.videogames.owned.length],
-      'boardgames.html': [SITE_CONTENT.boardgames.wishlist.length, SITE_CONTENT.boardgames.owned.length],
-      'books.html': [
-        library.filter(book => !book.formats.includes('physical')).length,
-        library.filter(book => book.status === 'owned').length
-      ]
+    const hubs = index.collectionHubs;
+
+    // Wanted and owned counts come from the same builders the catalogue pages use
+    const hubCount = hub => {
+      const key = hub.href.replace(/\.html$/, '');
+      if (key === 'books') {
+        const library = SITE_CONTENT.books.library;
+        return [
+          library.filter(book => !book.formats.includes('physical')).length,
+          library.filter(book => book.status === 'owned').length
+        ];
+      }
+      if (!CATALOGUES[key] || !SITE_CONTENT[key]) {
+        return null;
+      }
+      const config = CATALOGUES[key]();
+      return [config.wanted.length, config.owned.length];
     };
     const rule = text => {
       const [head, ...rest] = plainLabel(text).split(' — ');
       return `<li><strong>${escapeHtml(head)}</strong>${escapeHtml(rest.join(' — '))}</li>`;
     };
-    const shelf = hub => {
-      const count = counts[hub.href];
-      const numbers = count
-        ? `<span class="shelf__numbers"><span class="shelf__wanted">${count[0]} wanted</span>, <span class="shelf__owned">${count[1]} owned</span></span>`
-        : '<span class="shelf__numbers"></span>';
-      return `<a class="shelf" href="${escapeHtml(hub.href)}">
-        <span class="shelf__name">${escapeHtml(plainLabel(hub.title))}</span>
-        <span class="shelf__note">${escapeHtml(hub.notes)}</span>
+    const hubCard = (hub, position) => {
+      const count = hubCount(hub);
+      const owned = count && count[1] > 0 ? ` · <span class="hub-card__owned">${count[1]} owned</span>` : '';
+      const numbers = count ? `<span class="hub-card__counts"><span class="hub-card__wanted">${count[0]} wanted</span>${owned}</span>` : '';
+      return `<a class="hub-card" href="${escapeHtml(hub.href)}" style="--hue: ${Math.round(position * 360 / hubs.length)}">
+        <span class="hub-card__icon" aria-hidden="true">${iconHtml(hub.icon)}</span>
+        <span class="hub-card__title">${escapeHtml(plainLabel(hub.title))}</span>
+        <span class="hub-card__blurb">${escapeHtml(hub.blurb || hub.notes)}</span>
         ${numbers}</a>`;
     };
+    const moneyButton = money => `<a class="money money--${escapeHtml(money.name.toLowerCase())}" href="${escapeHtml(money.url)}" target="_blank" rel="noopener">
+        <img src="${escapeHtml(money.logo)}" alt="">
+        <span>Send money with ${escapeHtml(money.name)}</span></a>`;
 
     homeRoot.innerHTML = `
-      <h1>What to get Alec, and what he already has</h1>
-      <p class="lede">${escapeHtml(sections.warning.text)}</p>
+      <h1>Welcome to gift.alec.today</h1>
+      <p class="lede">${escapeHtml(index.intro.text)}</p>
+      <p class="home-warning">${escapeHtml(sections.warning.text)}</p>
       <div class="rules">
         <section class="rules__yes">
           <h2>Good ideas right now</h2>
           <ul>${sections.good.items.map(rule).join('')}</ul>
-          <p class="rules__money">${index.giftMoney.map(money => externalLink(money.url, `Send money with ${money.name}`, 'button')).join('')}</p>
+          <div class="rules__money">${index.giftMoney.map(moneyButton).join('')}</div>
         </section>
         <section class="rules__no">
           <h2>Please don't buy</h2>
@@ -601,413 +672,143 @@ document.addEventListener('DOMContentLoaded', () => {
         </section>
       </div>
       <h2>Browse the lists</h2>
-      <div class="shelves">${index.collectionHubs.map(shelf).join('')}</div>`;
+      <div class="hub-grid">${hubs.map(hubCard).join('')}</div>`;
   }
   // --- clothing.html ---
   if (document.getElementById('clothing-philosophy')) {
     const data = SITE_CONTENT.clothing;
     if (data) {
-      
-        // Philosophy
-        if (data.philosophy) {
-          document.getElementById('clothing-philosophy').textContent = data.philosophy;
-        }
-      
-        // Brands I Wear
-        const brandsContainer = document.getElementById('brands-container');
-        if (brandsContainer && data.brands) {
-          brandsContainer.innerHTML = data.brands.map(b => `
-            <div style="background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; display: flex; flex-direction: column; justify-content: center;">
-              <span style="font-weight: 700; color: var(--text); font-size: 0.9rem;">${b.name}</span>
-              <span style="font-size: 0.72rem; color: var(--text-muted); line-height: 1.2; margin-top: 2px;">${b.notes}</span>
-            </div>
-          `).join('');
-        }
-      
-        // Measurement formatting helper
-        const formatMeasurementCard = (m) => {
-          let displayValue = '—';
-          let displayNotes = m.notes || '';
-          let isPending = false;
+      const setHtml = (id, html) => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = html;
+      };
+      const setText = (id, text) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = text;
+      };
+      const inventory = data.inventory || [];
+      const garmentCount = inventory.reduce((sum, item) => sum + (parseInt(item.qty, 10) || 1), 0);
 
-          if (m.type === 'raw') {
-            displayValue = m.value;
-            displayNotes = m.notes || '';
-          } else if (m.type === 'length') {
-            if (m.inches != null) {
-              displayValue = `${m.inches}"`;
-              const cm = Math.round(m.inches * 2.54);
-              displayNotes = m.notes ? `${cm} cm • ${m.notes}` : `${cm} cm`;
-            } else {
-              isPending = true;
-            }
-          } else if (m.type === 'cm') {
-            if (m.cm != null) {
-              displayValue = `${m.cm} cm`;
-              const inVal = (m.cm / 2.54).toFixed(1);
-              displayNotes = m.notes ? `${inVal}" • ${m.notes}` : `${inVal}"`;
-            } else {
-              isPending = true;
-            }
-          } else if (m.type === 'length-range') {
-            displayValue = `${m.inchesMin} - ${m.inchesMax}"`;
-            const cmMin = Math.round(m.inchesMin * 2.54);
-            const cmMax = Math.round(m.inchesMax * 2.54);
-            displayNotes = `${cmMin} - ${cmMax} cm`;
-          } else if (m.type === 'cm-range') {
-            displayValue = `${m.cmMin} - ${m.cmMax} cm`;
-            const inMin = (m.cmMin / 2.54).toFixed(1);
-            const inMax = (m.cmMax / 2.54).toFixed(1);
-            displayNotes = `${inMin} - ${inMax}"`;
-          } else if (m.type === 'height-range') {
-            const ftMin = Math.floor(m.inchesMin / 12);
-            const inMin = m.inchesMin % 12;
-            const ftMax = Math.floor(m.inchesMax / 12);
-            const inMax = m.inchesMax % 12;
-            displayValue = `${ftMin}'${inMin}" - ${ftMax}'${inMax}"`;
-            const cmMin = Math.round(m.inchesMin * 2.54);
-            const cmMax = Math.round(m.inchesMax * 2.54);
-            displayNotes = `${cmMin} - ${cmMax} cm`;
-          } else if (m.type === 'weight') {
-            displayValue = `${m.kg} kg`;
-            const totalLbs = m.kg * 2.20462;
-            const stones = Math.floor(totalLbs / 14);
-            const lbs = Math.round(totalLbs % 14);
-            displayNotes = `${stones} st ${lbs} lbs (${Math.round(totalLbs)} lbs)`;
+      if (data.philosophy) setText('clothing-philosophy', data.philosophy);
+      setText('clothing-count-items', String(inventory.length));
+      setText('clothing-count-garments', String(garmentCount));
+
+      const brandChip = brand => {
+        const logo = brand.icon ? `<img src="${escapeHtml(brand.icon)}" alt="" loading="lazy">` : '';
+        const text = `<span class="brand-chip__text"><span class="brand-chip__name">${escapeHtml(brand.name)}</span><span class="brand-chip__note">${escapeHtml(brand.notes)}</span></span>`;
+        if (!brand.url) return `<span class="brand-chip">${logo}${text}</span>`;
+        return `<a class="brand-chip" href="${escapeHtml(webUrl(brand.url))}" target="_blank" rel="noopener">${logo}${text}</a>`;
+      };
+      setHtml('brands-container', (data.brands || []).map(brandChip).join(''));
+
+      const formatMeasurementCard = m => {
+        let displayValue = '—';
+        let displayNotes = m.notes || '';
+        let isPending = false;
+
+        if (m.type === 'raw') {
+          displayValue = m.value;
+        } else if (m.type === 'length') {
+          if (m.inches != null) {
+            displayValue = `${m.inches}"`;
+            const cm = Math.round(m.inches * 2.54);
+            displayNotes = m.notes ? `${cm} cm • ${m.notes}` : `${cm} cm`;
+          } else {
+            isPending = true;
           }
-
-          const valueStyle = isPending
-            ? 'color: var(--text-muted); opacity: 0.6; font-style: italic;'
-            : 'color: var(--text);';
-
-          const keyBadge = m.key
-            ? `<code style="font-size: 0.65rem; color: var(--text-muted); background: var(--bg); padding: 1px 4px; border-radius: 3px; margin-left: 4px;">${m.key}</code>`
-            : '';
-
-          return `
-            <div class="horizontal-card" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; min-height: 68px;">
-              <div style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
-                <span style="font-size: 0.72rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em;">${m.label}</span>
-                ${keyBadge}
-              </div>
-              <span style="font-size: 1.15rem; font-weight: 800; margin: 2px 0 0 0; ${valueStyle}">${displayValue}</span>
-              <span style="font-size: 0.7rem; color: var(--text-muted); margin-top: 1px; line-height: 1.2;">${displayNotes}</span>
-            </div>
-          `;
-        };
-
-        // Measurements
-        const measurementsGrid = document.getElementById('measurements-grid');
-        if (measurementsGrid && data.measurements) {
-          measurementsGrid.innerHTML = data.measurements.map(m => formatMeasurementCard(m)).join('');
-        }
-
-        // Bespoke / FreeSewing measurements
-        const bespokeContainer = document.getElementById('bespoke-measurements-container');
-        if (bespokeContainer && data.bespokeMeasurements) {
-          bespokeContainer.innerHTML = data.bespokeMeasurements.map(group => `
-            <div>
-              <h3 style="font-size: 0.92rem; font-weight: 700; color: var(--text); margin: 0 0 8px 0; display: flex; align-items: center; gap: 6px;">
-                <span>${group.category}</span>
-                <span style="font-size: 0.72rem; color: var(--text-muted); font-weight: 400;">(${group.items.length} landmarks)</span>
-              </h3>
-              <div class="horizontal-card-grid" style="grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));">
-                ${group.items.map(m => formatMeasurementCard(m)).join('')}
-              </div>
-            </div>
-          `).join('');
-        }
-      
-        // Preferred items sizes table
-        const tbody = document.getElementById('clothing-table-body');
-        if (tbody && data.sizes) {
-          tbody.innerHTML = data.sizes.map(row => `
-            <tr>
-              <td><strong>${row.brand}</strong></td>
-              <td>${row.item}</td>
-              <td>${row.color}</td>
-              <td><span class="inv-item-badge" style="font-size:0.8rem; padding:2px 8px;">${row.size}</span></td>
-              <td><a href="${row.url}" target="_blank" class="inv-action-btn">View Item ↗</a></td>
-            </tr>
-          `).join('');
-        }
-      
-        // Inventory breakdown
-        const inventoryContainer = document.getElementById('inventory-categories-container');
-        if (inventoryContainer && data.inventory) {
-          // Define the distinct groups in order
-          const categoriesOrder = [
-            "Graphic T-Shirts",
-            "Casual & Basic T-Shirts",
-            "Button-Up & Resort Shirts",
-            "Formalwear & Suits",
-            "Knitwear & Jumpers",
-            "Outerwear & Hoodies",
-            "Trousers",
-            "Shorts",
-            "Footwear",
-            "Loungewear & Pyjamas",
-            "Underwear",
-            "Socks",
-            "Accessories (Belts)",
-            "Accessories (Ties)",
-            "Accessories (Cufflinks)"
-          ];
-      
-          // Group elements by matching category
-          const groupItems = {};
-          categoriesOrder.forEach(cat => { groupItems[cat] = []; });
-      
-          data.inventory.forEach(item => {
-            const cat = item.category || item.type || "Other";
-            const matchedCat = categoriesOrder.find(c => c === cat || cat.startsWith(c) || c.startsWith(cat)) || "Other";
-            if (!groupItems[matchedCat]) {
-              groupItems[matchedCat] = [];
-            }
-            groupItems[matchedCat].push(item);
-          });
-      
-          let inventoryHTML = '';
-          const activeCategories = [...categoriesOrder, ...Object.keys(groupItems).filter(c => !categoriesOrder.includes(c))];
-          activeCategories.forEach(category => {
-            const items = groupItems[category] || [];
-            if (items.length === 0) return;
-            const totalGarments = items.reduce((sum, it) => sum + (parseInt(it.qty, 10) || 1), 0);
-            const countLabel = totalGarments !== items.length
-              ? `${items.length} ${items.length === 1 ? 'entry' : 'entries'} (${totalGarments} physical)`
-              : `${items.length} ${items.length === 1 ? 'item' : 'items'}`;
-
-            inventoryHTML += `
-              <div style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: 8px; padding: 16px;">
-                <h3 style="color: var(--accent); font-size: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; display: flex; align-items: center; justify-content: space-between;">
-                  <span>📂 ${category}</span>
-                  <span style="font-size: 0.75rem; background: var(--border); color: var(--text-muted); padding: 2px 8px; border-radius: 4px;">${countLabel}</span>
-                </h3>
-                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-top: 12px;">
-                  ${items.map(item => {
-                    const qtyBadge = (item.qty && item.qty > 1)
-                      ? `<span class="inv-item-badge" style="font-size: 0.7rem; padding: 1px 6px; background: rgba(235, 160, 50, 0.15); color: var(--accent);">×${item.qty}</span>`
-                      : '';
-                    const sizeBadge = item.size && item.size !== 'N/A'
-                      ? `<span class="inv-item-badge" style="font-size: 0.7rem; padding: 1px 6px;">${item.size}</span>`
-                      : '';
-                    const colorBadge = (item.color || item.colour)
-                      ? `<span class="inv-item-badge" style="font-size: 0.7rem; padding: 1px 6px; background: rgba(255, 255, 255, 0.05);">${escapeHtml(item.color || item.colour)}</span>`
-                      : '';
-                    let designSnippet = '';
-                    if (item.breakdown && Array.isArray(item.breakdown) && item.breakdown.length > 0) {
-                      designSnippet = `
-                        <div style="display: flex; flex-direction: column; gap: 4px; margin-top: 6px;">
-                          ${item.breakdown.map(b => {
-                            const match = b.match(/^(\[x\d+\])\s*(.*)$/);
-                            const countPart = match ? match[1] : '';
-                            const descPart = match ? match[2] : b;
-                            return `
-                              <div style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.74rem; font-family: var(--font-mono, monospace); background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border); border-radius: 4px; padding: 2px 7px; width: fit-content;">
-                                <span style="color: var(--accent); font-weight: 700;">${escapeHtml(countPart)}</span>
-                                <span>${escapeHtml(descPart)}</span>
-                              </div>
-                            `;
-                          }).join('')}
-                        </div>
-                      `;
-                    } else if (item.design && item.design !== item.name) {
-                      designSnippet = `<span style="font-size: 0.76rem; color: var(--text-muted); line-height: 1.3; margin-top: 2px; display: block;">${escapeHtml(item.design)}</span>`;
-                    }
-                    const fabricSnippet = item.fabric
-                      ? `<span style="font-size: 0.7rem; color: var(--text-muted); opacity: 0.85;">${item.fabric}</span>`
-                      : '';
-
-                    const imgMarkup = item.img
-                      ? `<div class="item-card__media" style="margin-bottom: 8px;"><img src="${item.img}" alt="${item.name}" loading="lazy" referrerpolicy="no-referrer"></div>`
-                      : `<div class="item-card__media item-card__media--blank" style="margin-bottom: 8px;"><span class="item-card__blank">No picture yet</span></div>`;
-
-                    return `
-                      <div style="background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;">
-                        <div>
-                          ${imgMarkup}
-                          <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 6px;">
-                            <span style="font-weight: 700; color: var(--text); font-size: 0.88rem; line-height: 1.25;">${item.name}</span>
-                            ${qtyBadge}
-                          </div>
-                          ${designSnippet}
-                        </div>
-                        <div style="display: flex; flex-direction: column; gap: 4px; border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 6px;">
-                          <div style="display: flex; align-items: center; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted); gap: 6px; flex-wrap: wrap;">
-                            <span>${item.brand ? `<strong>${item.brand}</strong>` : ''}</span>
-                            <div style="display: flex; align-items: center; gap: 4px; flex-wrap: wrap;">
-                              ${colorBadge}
-                              ${sizeBadge}
-                            </div>
-                          </div>
-                          ${fabricSnippet}
-                        </div>
-                      </div>
-                    `;
-                  }).join('')}
-                </div>
-              </div>
-            `;
-          });
-      
-          inventoryContainer.innerHTML = inventoryHTML;
-        }
-    }
-  }
-
-  // --- home.html ---
-  if (document.getElementById('home-content-container')) {
-    const homeData = SITE_CONTENT.home;
-    if (homeData) {
-      const container = document.getElementById('home-content-container');
-      let html = '';
-
-      function formatLights(lights) {
-        if (!lights || Object.keys(lights).length === 0) return '';
-        return Object.entries(lights)
-          .map(([type, count]) => `${count} ${type}${count > 1 ? 's' : ''}`)
-          .join(', ');
-      }
-
-      // Render Whole House
-      const hasHouseLights = homeData.lights && Object.keys(homeData.lights).length > 0;
-      const hasHouseSwitches = homeData.switches && homeData.switches.length > 0;
-
-      if (hasHouseLights || hasHouseSwitches || (homeData.inventory && homeData.inventory.length > 0)) {
-        html += `
-          <section class="wishlist-section">
-            <div class="section-header">
-              <h2>🏡 Whole House Infrastructure</h2>
-              <p>Master controls and house-wide integrations.</p>
-            </div>
-            <div class="room-grid" style="grid-template-columns: 1fr;">
-              <div class="room-card" style="display: block;">
-                <div class="room-header" style="margin-bottom: 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border);">
-                  <div class="room-icon">💡</div>
-                  <div class="room-title-group">
-                    <h3 style="font-size: 1.3rem;">Smart Tech & Infrastructure</h3>
-                  </div>
-                </div>
-                <div class="room-smart-tech" style="font-size: 0.9rem; color: var(--text-muted);">
-                  ${hasHouseLights ? `<div style="margin-bottom: 4px;"><strong>Lights:</strong> ${formatLights(homeData.lights)}</div>` : ''}
-                  ${hasHouseSwitches ? `<div><strong>Switches:</strong> ${homeData.switches.join(', ')}</div>` : ''}
-                </div>
-              </div>
-            </div>
-          </section>
-        `;
-      }
-
-      // Render Floors
-      if (homeData.floors) {
-        Object.values(homeData.floors).forEach(floor => {
-          html += `
-            <section class="wishlist-section">
-              <div class="section-header">
-                <h2>${floor.icon || '📌'} ${floor.name}</h2>
-              </div>
-              <div class="room-grid" style="grid-template-columns: 1fr;">
-          `;
-
-          if (floor.rooms) {
-            Object.values(floor.rooms).forEach(room => {
-              // Build Projects HTML
-              let projectsHtml = '';
-              if (room.projects && room.projects.length > 0) {
-                let projectItems = room.projects.map(proj => {
-                  let badgeClass = 'badge-planned';
-                  let statusLabel = 'Planned';
-                  if (proj.status === 'in-progress') {
-                    badgeClass = 'badge-in-progress';
-                    statusLabel = 'In Progress';
-                  } else if (proj.status === 'completed') {
-                    badgeClass = 'badge-done';
-                    statusLabel = 'Completed';
-                  }
-                  return `
-                    <li class="project-item">
-                      <span>${proj.name}</span>
-                      <span class="project-badge ${badgeClass}">${statusLabel}</span>
-                    </li>
-                  `;
-                }).join('');
-                projectsHtml = `
-                  <div class="room-projects-container">
-                    <strong class="room-projects-title">Active & Planned Projects:</strong>
-                    <ul class="project-list">
-                      ${projectItems}
-                    </ul>
-                  </div>
-                `;
-              }
-
-              // Build Smart Tech HTML
-              let smartTechHtml = '';
-              const rLights = room.lights && Object.keys(room.lights).length > 0;
-              const rSwitches = room.switches && room.switches.length > 0;
-              if (rLights || rSwitches) {
-                smartTechHtml = `
-                  <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px; background: rgba(255,255,255,0.02); padding: 8px; border-radius: 6px; border: 1px solid var(--border);">
-                    <div style="font-weight: bold; margin-bottom: 4px; color: var(--text);">💡 Smart Tech</div>
-                    ${rLights ? `<div style="margin-bottom: 2px;"><strong>Lights:</strong> ${formatLights(room.lights)}</div>` : ''}
-                    ${rSwitches ? `<div><strong>Switches:</strong> ${room.switches.join(', ')}</div>` : ''}
-                  </div>
-                `;
-              }
-
-              // Build Inventory HTML
-              let inventoryHtml = '';
-              if (room.inventory && room.inventory.length > 0) {
-                inventoryHtml = `
-                  <div style="margin-bottom: 12px;">
-                    <ul style="list-style: none; padding: 0; margin: 0; font-size: 0.85rem; color: var(--text-muted);">
-                      ${room.inventory.map(item => {
-                        if (item.isHeader) {
-                          return `
-                            <li style="margin: 12px 0 6px 0; font-weight: 700; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: 2px;">
-                              ${item.name}
-                            </li>
-                          `;
-                        }
-                        return `
-                          <li style="margin-bottom: 4px; display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;">
-                            <span>${item.name}</span>
-                            ${item.badge ? `<span style="font-size:0.65rem; padding:1px 5px; background:rgba(255,255,255,0.05); border:1px solid var(--border); border-radius:4px; white-space: nowrap; flex-shrink: 0;">${item.badge}</span>` : ''}
-                          </li>
-                        `;
-                      }).join('')}
-                    </ul>
-                  </div>
-                `;
-              }
-
-              html += `
-                <div class="room-card" style="display: block;">
-                  <div class="room-header" style="margin-bottom: 16px; padding-bottom: 8px; border-bottom: 1px solid var(--border);">
-                    <div class="room-title-group">
-                      <h3 style="font-size: 1.3rem; margin: 0;">${room.name}</h3>
-                    </div>
-                  </div>
-                  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
-                    <div style="display: flex; flex-direction: column; gap: 16px;">
-                      ${smartTechHtml}
-                      ${inventoryHtml}
-                    </div>
-                    ${projectsHtml ? `<div>${projectsHtml}</div>` : ''}
-                  </div>
-                </div>
-              `;
-            });
+        } else if (m.type === 'cm') {
+          if (m.cm != null) {
+            displayValue = `${m.cm} cm`;
+            const inVal = (m.cm / 2.54).toFixed(1);
+            displayNotes = m.notes ? `${inVal}" • ${m.notes}` : `${inVal}"`;
+          } else {
+            isPending = true;
           }
+        } else if (m.type === 'length-range') {
+          displayValue = `${m.inchesMin} - ${m.inchesMax}"`;
+          displayNotes = `${Math.round(m.inchesMin * 2.54)} - ${Math.round(m.inchesMax * 2.54)} cm`;
+        } else if (m.type === 'cm-range') {
+          displayValue = `${m.cmMin} - ${m.cmMax} cm`;
+          displayNotes = `${(m.cmMin / 2.54).toFixed(1)} - ${(m.cmMax / 2.54).toFixed(1)}"`;
+        } else if (m.type === 'height-range') {
+          const ft = inches => `${Math.floor(inches / 12)}'${inches % 12}"`;
+          displayValue = `${ft(m.inchesMin)} - ${ft(m.inchesMax)}`;
+          displayNotes = `${Math.round(m.inchesMin * 2.54)} - ${Math.round(m.inchesMax * 2.54)} cm`;
+        } else if (m.type === 'weight') {
+          displayValue = `${m.kg} kg`;
+          const totalLbs = m.kg * 2.20462;
+          const stones = Math.floor(totalLbs / 14);
+          const lbs = Math.round(totalLbs % 14);
+          displayNotes = `${stones} st ${lbs} lbs (${Math.round(totalLbs)} lbs)`;
+        }
 
-          html += `
-              </div>
-            </section>
-          `;
+        const key = m.key ? `<code class="clothing-measure__key">${escapeHtml(m.key)}</code>` : '';
+        return `<div class="clothing-measure${isPending ? ' is-pending' : ''}">
+          <span class="clothing-measure__label">${escapeHtml(m.label)}${key}</span>
+          <span class="clothing-measure__value">${escapeHtml(displayValue)}</span>
+          <span class="clothing-measure__note">${escapeHtml(displayNotes)}</span>
+        </div>`;
+      };
+      setHtml('measurements-grid', (data.measurements || []).map(formatMeasurementCard).join(''));
+
+      setHtml('bespoke-measurements-container', (data.bespokeMeasurements || []).map(group => `
+        <section class="clothing-group">
+          <h3><span>${escapeHtml(group.category)}</span><span class="clothing-group__count">${group.items.length} landmarks</span></h3>
+          <div class="clothing-measures">${group.items.map(formatMeasurementCard).join('')}</div>
+        </section>`).join(''));
+
+      setHtml('clothing-table-body', (data.sizes || []).map(row => `
+        <tr>
+          <td>${escapeHtml(row.brand)}</td>
+          <td>${escapeHtml(row.item)}</td>
+          <td>${escapeHtml(row.color)}</td>
+          <td><span class="tag">${escapeHtml(row.size)}</span></td>
+          <td>${externalLink(row.url, 'View item ↗', 'tag-link')}</td>
+        </tr>`).join(''));
+
+      const categoriesOrder = [
+        'Graphic T-Shirts', 'Casual & Basic T-Shirts', 'Button-Up & Resort Shirts', 'Formalwear & Suits',
+        'Knitwear & Jumpers', 'Outerwear & Hoodies', 'Trousers', 'Shorts', 'Footwear',
+        'Loungewear & Pyjamas', 'Underwear', 'Socks', 'Accessories (Belts)', 'Accessories (Ties)', 'Accessories (Cufflinks)'
+      ];
+      const matchCategory = category => categoriesOrder.find(c => c === category || category.startsWith(c) || c.startsWith(category)) || 'Other';
+      const groups = {};
+      inventory.forEach(item => {
+        const category = matchCategory(item.category || item.type || 'Other');
+        groups[category] = [...(groups[category] || []), item];
+      });
+      const order = [...categoriesOrder, ...Object.keys(groups).filter(c => !categoriesOrder.includes(c))];
+
+      const countLabel = items => {
+        const garments = items.reduce((sum, item) => sum + (parseInt(item.qty, 10) || 1), 0);
+        if (garments === items.length) return `${items.length} ${items.length === 1 ? 'item' : 'items'}`;
+        return `${items.length} ${items.length === 1 ? 'entry' : 'entries'} (${garments} physical)`;
+      };
+
+      const inventoryCard = item => {
+        const breakdown = (item.breakdown || []).map(line => {
+          const [, count = '', desc = line] = line.match(/^(\[x\d+\])\s*(.*)$/) || [];
+          return `<li><span class="clothing-count">${escapeHtml(count)}</span> ${escapeHtml(desc)}</li>`;
+        }).join('');
+        const design = !breakdown && item.design && item.design !== item.name
+          ? `<p class="item-card__meta">${escapeHtml(item.design)}</p>`
+          : '';
+        return itemCard({
+          name: item.name,
+          img: item.img,
+          url: item.url,
+          price: item.price,
+          meta: [item.brand, item.color || item.colour].filter(Boolean).join(' · '),
+          tags: [item.size && item.size !== 'N/A' ? `Size ${item.size}` : '', item.qty > 1 ? `×${item.qty}` : '', item.condition].filter(Boolean),
+          extraHtml: (breakdown ? `<ul class="clothing-breakdown">${breakdown}</ul>` : '') + design
         });
-      }
+      };
 
-      container.innerHTML = html;
+      setHtml('inventory-categories-container', order.filter(c => groups[c]).map(category => `
+        <section class="clothing-group">
+          <h3><span>${escapeHtml(plainLabel(category))}</span><span class="clothing-group__count">${escapeHtml(countLabel(groups[category]))}</span></h3>
+          <div class="item-grid">${groups[category].map(inventoryCard).join('')}</div>
+        </section>`).join(''));
     }
   }
 
@@ -1019,29 +820,21 @@ document.addEventListener('DOMContentLoaded', () => {
         if (data.title) document.getElementById('misc-title').textContent = data.title;
         if (data.subtitle) document.getElementById('misc-subtitle').textContent = data.subtitle;
       
-        // Render Tech Merch
-        const techGrid = document.getElementById('tech-merch-grid');
-        if (techGrid && data.techMerch) {
-          techGrid.innerHTML = data.techMerch.map(item => `
-            <a href="${item.url}" target="_blank" class="horizontal-card">
-              <img src="${item.icon}" alt="${item.name} Logo">
-              <span>${item.name}</span>
+        // Logo-chip rows for stores and subscriptions
+        const chip = (item) => `
+            <a href="${escapeHtml(webUrl(item.url))}" target="_blank" rel="noopener" class="horizontal-card">
+              ${item.icon ? `<img src="${escapeHtml(item.icon)}" alt="">` : ''}
+              <span>${escapeHtml(item.name)}</span>
             </a>
-          `).join('');
-        }
-      
-        // Render Household
-        const householdGrid = document.getElementById('household-grid');
-        if (householdGrid && data.householdBrands) {
-          householdGrid.innerHTML = data.householdBrands.map(item => `
-            <a href="${item.url}" target="_blank" class="horizontal-card">
-              <img src="${item.icon}" alt="${item.name} Logo">
-              <span>${item.name}</span>
-            </a>
-          `).join('');
-        }
-      
-        // Render Subscriptions grouped by category
+          `;
+        const renderChips = (id, items) => {
+          const grid = document.getElementById(id);
+          if (grid && items) grid.innerHTML = items.map(chip).join('');
+        };
+        renderChips('tech-merch-grid', data.techMerch);
+        renderChips('household-grid', data.householdBrands);
+
+        // Subscriptions grouped by category, same chip rows
         const subsContainer = document.getElementById('subscriptions-list-group');
         if (subsContainer && data.subscriptions) {
           const categories = {};
@@ -1050,259 +843,14 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!categories[cat]) categories[cat] = [];
             categories[cat].push(item);
           });
-      
+
           subsContainer.innerHTML = Object.entries(categories).map(([categoryName, items]) => `
-            <h3>${categoryName}</h3>
-            <div class="clean-list">
-              ${items.map(item => `<li><a href="${item.url}" target="_blank">${item.name}</a></li>`).join('')}
+            <h3>${escapeHtml(categoryName)}</h3>
+            <div class="horizontal-card-grid">
+              ${items.map(chip).join('')}
             </div>
           `).join('');
         }
     }
   }
 });
-document.addEventListener('DOMContentLoaded', () => {
-  const container = document.getElementById('inventory-app');
-  if (!container || !window.INVENTORY_DATA) return;
-
-  const data = window.INVENTORY_DATA;
-  let activeCategory = 'all';
-  let searchQuery = '';
-
-  // Render Skeleton HTML Structure inside #inventory-app
-  container.innerHTML = `
-    <div class="inventory-controls">
-      <div class="inventory-tabs" id="inventory-tabs"></div>
-      <div class="inventory-search-wrap">
-        <input 
-          type="text" 
-          id="inventory-search" 
-          class="inventory-search-input" 
-          placeholder="🔍 Search books, LEGO, games, vinyl..." 
-          aria-label="Search Inventory"
-        />
-      </div>
-    </div>
-    <div id="inventory-grid" class="inventory-grid"></div>
-  `;
-
-  const tabsContainer = document.getElementById('inventory-tabs');
-  const gridContainer = document.getElementById('inventory-grid');
-  const searchInput = document.getElementById('inventory-search');
-
-  // Build Tab Buttons
-  function renderTabs() {
-    let tabsHTML = `
-      <button class="inv-tab ${activeCategory === 'all' ? 'active' : ''}" data-cat="all">
-        ✨ All Items
-      </button>
-    `;
-
-    data.categories.forEach(cat => {
-      tabsHTML += `
-        <button class="inv-tab ${activeCategory === cat.id ? 'active' : ''}" data-cat="${cat.id}">
-          ${cat.icon} ${cat.name}
-        </button>
-      `;
-    });
-
-    tabsContainer.innerHTML = tabsHTML;
-
-    tabsContainer.querySelectorAll('.inv-tab').forEach(btn => {
-      btn.addEventListener('click', () => {
-        activeCategory = btn.getAttribute('data-cat');
-        renderTabs();
-        renderGrid();
-      });
-    });
-  }
-
-  // Render Grid Content
-  function renderGrid() {
-    let html = '';
-
-    const categoriesToRender = activeCategory === 'all' 
-      ? data.categories 
-      : data.categories.filter(c => c.id === activeCategory);
-
-    let totalItemsMatched = 0;
-
-    categoriesToRender.forEach(cat => {
-      // Filter items by search query
-      const filteredItems = cat.items.filter(item => {
-        if (!searchQuery) return true;
-        const q = searchQuery.toLowerCase();
-        const titleMatch = item.title.toLowerCase().includes(q);
-        const subMatch = (item.subtitle || '').toLowerCase().includes(q);
-        const notesMatch = (item.notes || '').toLowerCase().includes(q);
-        const alreadyMatch = (item.already || []).some(a => a.name.toLowerCase().includes(q));
-        const wantedMatch = (item.wanted || []).some(w => w.name.toLowerCase().includes(q));
-        return titleMatch || subMatch || notesMatch || alreadyMatch || wantedMatch;
-      });
-
-      if (filteredItems.length === 0) return;
-
-      totalItemsMatched += filteredItems.length;
-
-      html += `
-        <div class="inventory-category-block">
-          <div class="inv-cat-header">
-            <h3>${cat.icon} ${cat.name}</h3>
-            <p>${cat.description}</p>
-          </div>
-          
-          <div class="inv-cards-wrapper">
-      `;
-
-      filteredItems.forEach(item => {
-        const alreadyCount = (item.already || []).length;
-        const wantedCount = (item.wanted || []).length;
-        const totalCount = alreadyCount + wantedCount;
-        const progressPct = totalCount > 0 ? Math.round((alreadyCount / totalCount) * 100) : 100;
-
-        html += `
-          <div class="inv-shelf-card">
-            <div class="inv-card-header">
-              <div class="inv-title-group">
-                <span class="inv-card-icon">${cat.icon}</span>
-                <div>
-                  <h4 class="inv-card-title">${escapeHTML(item.title)}</h4>
-                  ${item.subtitle ? `<span class="inv-card-sub">${escapeHTML(item.subtitle)}</span>` : ''}
-                </div>
-              </div>
-              <div class="inv-progress-badge" title="${alreadyCount} of ${totalCount} items collected">
-                <span class="inv-progress-bar" style="width: ${progressPct}%"></span>
-                <span class="inv-progress-text">${progressPct}% Collected</span>
-              </div>
-            </div>
-
-            ${item.notes ? `<p class="inv-card-notes">${escapeHTML(item.notes)}</p>` : ''}
-
-            <div class="inv-card-body">
-              <!-- Already Owned Column -->
-              <div class="inv-col inv-col-owned">
-                <div class="inv-col-title">
-                  <span class="inv-dot inv-dot-owned"></span>
-                  <span>Already Have (${alreadyCount})</span>
-                </div>
-                <ul class="inv-list">
-                  ${(item.already || []).map(owned => `
-                    <li class="inv-list-item inv-owned-item">
-                      <span class="inv-check-icon">✓</span>
-                      <span class="inv-item-name">${escapeHTML(owned.name)}</span>
-                      ${owned.badge ? `<span class="inv-item-badge">${escapeHTML(owned.badge)}</span>` : ''}
-                    </li>
-                  `).join('')}
-                </ul>
-              </div>
-
-              <!-- Wanted Column -->
-              <div class="inv-col inv-col-wanted">
-                <div class="inv-col-title">
-                  <span class="inv-dot inv-dot-wanted"></span>
-                  <span>Help Complete Collection (${wantedCount})</span>
-                </div>
-                ${wantedCount > 0 ? `
-                  <ul class="inv-list">
-                    ${(item.wanted || []).map(w => `
-                      <li class="inv-list-item inv-wanted-item">
-                        <div class="inv-wanted-info">
-                          <span class="inv-gift-icon">🎁</span>
-                          <span class="inv-item-name">${escapeHTML(w.name)}</span>
-                          ${w.note ? `<span class="inv-item-subnote">${escapeHTML(w.note)}</span>` : ''}
-                        </div>
-                        ${w.link ? `
-                          <a href="${escapeHTML(w.link)}" target="_blank" rel="noopener" class="inv-action-btn">
-                            Gift This ↗
-                          </a>
-                        ` : ''}
-                      </li>
-                    `).join('')}
-                  </ul>
-                ` : `
-                  <div class="inv-complete-banner">🎉 Collection Complete!</div>
-                `}
-              </div>
-            </div>
-          </div>
-        `;
-      });
-
-      html += `
-          </div>
-        </div>
-      `;
-    });
-
-    if (totalItemsMatched === 0) {
-      html = `
-        <div class="inv-empty-state">
-          <p>No inventory items match your search for "<strong>${escapeHTML(searchQuery)}</strong>".</p>
-        </div>
-      `;
-    }
-
-    gridContainer.innerHTML = html;
-  }
-
-  // Helper escapeHTML
-  function escapeHTML(str) {
-    if (!str) return '';
-    return String(str)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#039;');
-  }
-
-  // Search input handler
-  searchInput.addEventListener('input', (e) => {
-    searchQuery = e.target.value.trim();
-    renderGrid();
-  });
-
-  // Init
-  renderTabs();
-  renderGrid();
-});
-/**
- * Global navigation: a row of plain links, scrollable sideways on narrow screens.
- */
-(function () {
-    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-
-    const navLinks = [
-        {href: 'lego.html', title: 'LEGO'},
-        {href: 'zelda.html', title: 'Zelda'},
-        {href: 'videogames.html', title: 'Video games'},
-        {href: 'boardgames.html', title: 'Board games'},
-        {href: 'warhammer.html', title: 'Warhammer'},
-        {href: 'books.html', title: 'Books'},
-        {href: 'junk.html', title: 'Junk Box'},
-        {href: 'home.html', title: 'Home'},
-        {href: 'health.html', title: 'Health'},
-        {href: 'grooming.html', title: 'Grooming'},
-        {href: 'clothing.html', title: 'Clothing'},
-        {href: 'misc.html', title: 'Stores'},
-        {href: 'consumables.html', title: 'Consumables'}
-    ];
-
-    function renderNav() {
-        const siteHeader = document.querySelector('header.site-nav');
-        if (!siteHeader) return;
-
-        siteHeader.innerHTML = `
-      <a href="index.html" class="site-name">Gift Alec</a>
-      <nav aria-label="Lists">
-        ${navLinks.map(item => `<a href="${item.href}"${currentPath === item.href ? ' aria-current="page"' : ''}>${item.title}</a>`).join('')}
-      </nav>
-    `;
-    }
-
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', renderNav);
-    } else {
-        renderNav();
-    }
-})();
