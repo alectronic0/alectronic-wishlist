@@ -25,9 +25,11 @@ const BLOCKED_STATUSES = [401, 403, 429, 503];
 
 function collectUrls(node, trail, found) {
   if (typeof node === 'string') {
-    for (const match of node.matchAll(/https?:\/\/[^\s"'<>]+/g)) {
-      if (!found.has(match[0])) {
-        found.set(match[0], trail);
+    for (const match of node.matchAll(/https?:\/\/[^\s"<>]+/g)) {
+      // apostrophes are valid inside URLs ("Link's Awakening") but not as the last character
+      const url = match[0].replace(/['),.]+$/, '');
+      if (!found.has(url)) {
+        found.set(url, trail);
       }
     }
     return;
@@ -104,4 +106,8 @@ async function main() {
   }
 }
 
-main();
+if (require.main === module) {
+  main();
+}
+
+module.exports = { collectUrls, checkHost, CONTENT_FILE };

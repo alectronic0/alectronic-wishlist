@@ -26,6 +26,8 @@
     "sync:all": "npm run sync",
     "build": "npm run books:plan && node scripts/build_content.js",
     "check:links": "node scripts/check_links.js",
+    "test": "node scripts/test_pages.js",
+    "test:links": "node scripts/test_links.js",
     "books:plan": "node scripts/books_merge.js",
     "books:push": "node scripts/sync/goodreads_push.js --lookup && node scripts/sync/goodreads_push.js --apply && node scripts/sync/waterstones.js --apply"
   },
