@@ -6,13 +6,8 @@ window.SITE_CONTENT = {
   },
   "index": {
     "intro": {
-      "title": "The Wish List \ud83c\udf81",
-      "subtitle": "Welcome to my wishlist & home inventory hub!",
+      "text": "This is the home of items Alec would find really lovely around his house.",
       "sections": {
-        "info": {
-          "title": "\u2139\ufe0f About This Wishlist",
-          "text": "Welcome to my wishlist & home inventory hub! Browse through the dedicated collection hubs below to see what I own and what I'm looking for."
-        },
         "warning": {
           "title": "\u26a0\ufe0f Current Situation",
           "text": "Currently reorganizing the house and focusing on a health & weight loss journey. Please keep current space constraints and upcoming diet plans in mind!"
@@ -40,26 +35,30 @@ window.SITE_CONTENT = {
         "name": "Monzo",
         "handle": "monzo.me/alecgeorgedorantwyford",
         "url": "https://monzo.me/alecgeorgedorantwyford",
-        "logo": "https://unavatar.io/monzo.com"
+        "logo": "img/icons/monzo.svg"
       },
       {
         "name": "PayPal",
         "handle": "paypal.me/alectronic0",
         "url": "https://www.paypal.com/paypalme/alectronic0",
-        "logo": "https://unavatar.io/paypal.com"
+        "logo": "img/icons/paypal.svg"
       }
     ],
     "collectionHubs": [
       {
         "href": "lego.html",
-        "icon": "\ud83e\uddf1",
+        "icon": "img/icons/lego.svg",
+        "navTitle": "LEGO",
+        "blurb": "Botanicals, Star Wars UCS and the wishlist sets.",
         "title": "LEGO\u00ae Collection",
         "badge": "24 Sets",
         "notes": "Botanic plants, Star Wars UCS, NES console & Great Deku Tree wishlist."
       },
       {
         "href": "zelda.html",
-        "icon": "\u2694\ufe0f",
+        "icon": "img/icons/triforce.svg",
+        "navTitle": "Zelda",
+        "blurb": "Shrine pieces, Prima guides and Hyrule lore.",
         "title": "The Zelda Shrine",
         "badge": "Lore & Games",
         "notes": "Legend's Cookbook+, Symphony OST, manga box sets & Prima guides."
@@ -67,20 +66,26 @@ window.SITE_CONTENT = {
       {
         "href": "nintendo.html",
         "icon": "\ud83c\udf44",
+        "navTitle": "Nintendo",
+        "blurb": "Pop-Up Store gear, die-cast replicas and plush.",
         "title": "Nintendo & Pok\u00e9mon",
         "badge": "171 Items",
         "notes": "Official Pop-Up Store gear, Die-Cast replicas, plush toys, and home goods."
       },
       {
         "href": "warhammer.html",
-        "icon": "\ud83d\udee1\ufe0f",
+        "icon": "\u2694\ufe0f",
+        "navTitle": "Warhammer",
+        "blurb": "Battlesuits, robots and airships, plus rulebooks.",
         "title": "Warhammer",
         "badge": "73 Wanted",
         "notes": "Battlesuits, robots, tanks and airships from T'au, Votann, Necrons, Knights & Kharadron, plus rulebooks."
       },
       {
         "href": "clothing.html",
-        "icon": "\ud83d\udc55",
+        "icon": "\ud83d\udc54",
+        "navTitle": "Clothing",
+        "blurb": "Black simple basics, sizing chart and shoes.",
         "title": "Clothing & Sizes",
         "badge": "Uniqlo / Vans",
         "notes": "Black simple aesthetic, exact sizing chart & shoes."
@@ -88,6 +93,8 @@ window.SITE_CONTENT = {
       {
         "href": "boardgames.html",
         "icon": "\ud83c\udfb2",
+        "navTitle": "Board games",
+        "blurb": "Quacks, Ticket to Ride, Clank! and expansions.",
         "title": "Board Games",
         "badge": "Visual Grid",
         "notes": "Quacks of Quedlinburg, Ticket to Ride, Clank!, Four Souls & expansions."
@@ -95,20 +102,26 @@ window.SITE_CONTENT = {
       {
         "href": "videogames.html",
         "icon": "\ud83c\udfae",
+        "navTitle": "Video games",
+        "blurb": "Switch and Steam games, plus retro handhelds.",
         "title": "Video Games",
         "badge": "Switch & Steam",
         "notes": "Switch physical games, 3DS handhelds, retro Game Boy & Steam library."
       },
       {
         "href": "books.html",
-        "icon": "\ud83d\udcda",
+        "icon": "\ud83d\udcd6",
+        "navTitle": "Books",
+        "blurb": "Cookbooks, Fullmetal Alchemist and CS textbooks.",
         "title": "Books",
         "badge": "Library",
         "notes": "Cookbooks, Fullmetal Alchemist manga & CS textbooks."
       },
       {
         "href": "home.html",
-        "icon": "\ud83c\udfe1",
+        "icon": "\ud83c\udfe0",
+        "navTitle": "Home",
+        "blurb": "Office setup, lighting and bathroom projects.",
         "title": "Home & Smart Tech",
         "badge": "Room Navigation",
         "notes": "Office setup, living room lighting, bathroom shower niches & projects."
@@ -116,40 +129,49 @@ window.SITE_CONTENT = {
       {
         "href": "health.html",
         "icon": "\ud83e\ude7a",
+        "navTitle": "Health",
+        "blurb": "Blood pressure, scales, sleep tracking and gym kit.",
         "title": "Health & Gym",
         "badge": "ECG & Health",
         "notes": "OMRON EVOLV, Withings Body Cardio, Sleep Analyzer, ScanWatch & Thermo."
       },
       {
         "href": "grooming.html",
-        "icon": "",
+        "icon": "\ud83e\uddd4",
+        "navTitle": "Grooming",
+        "blurb": "Favourite scents, colognes, refills and kit.",
         "title": "Grooming",
         "badge": "Scents & refills",
         "notes": "Favourite scents, colognes, refills and the kit I use."
       },
       {
         "href": "misc.html",
-        "icon": "\ud83d\uded2",
+        "icon": "\ud83c\udfea",
+        "navTitle": "Stores",
+        "blurb": "Merch, subscriptions and craft boxes.",
         "title": "Stores & Subscriptions",
         "badge": "Merch & Subs",
         "notes": "Google Merch, GitKraken, Bokksu, JOMO Club & craft boxes."
       },
       {
         "href": "consumables.html",
-        "icon": "\ud83d\udce6",
+        "icon": "\ud83e\uddf4",
+        "navTitle": "Consumables",
+        "blurb": "Recurring cleaning, health, food and utilities.",
         "title": "Household Consumables",
         "badge": "Common Items",
         "notes": "Recurring cleaning, health, food, and utilities."
       },
       {
         "href": "junk.html",
-        "icon": "\ud83d\uddc3\ufe0f",
+        "icon": "\ud83d\udce6",
+        "navTitle": "Junk Box",
+        "blurb": "A stash of cool finds and unsorted ideas.",
         "title": "The Junk Box",
         "badge": "Ideas & Stash",
         "notes": "Temporary stash for cool finds, random wishlist ideas & unsorted items."
       }
-    ],
-    "priorityItems": []
+    ]
   },
   "lego": {
     "title": "LEGO\u00ae Collection & Wishlist \ud83e\uddf1",
@@ -850,6 +872,20 @@ window.SITE_CONTENT = {
       {
         "name": "The Legend of Zelda: Link's Awakening Original Soundtrack [Limited Edition] (Japan Audio CD)",
         "type": "Soundtrack (Play-Asia)"
+      },
+      {
+        "name": "Nintendo Switch 2 \u2013 The Legend of Zelda 40th Anniversary Edition Console",
+        "type": "Console",
+        "orderDate": "2026-10-05"
+      },
+      {
+        "name": "The Legend of Zelda Smartphone Ring",
+        "type": "Accessory",
+        "orderDate": "2021-09-08"
+      },
+      {
+        "name": "Hallmark Link Ornament",
+        "type": "Ornament"
       }
     ],
     "wishlist": [
@@ -864,14 +900,6 @@ window.SITE_CONTENT = {
         "price": "\u00a333.99",
         "url": "https://store.nintendo.com/en-gb/the-legend-of-zelda-heart-container-large-soft-toy-000000000010020195",
         "img": "https://assets.nintendo.eu/image/private/f_auto,c_limit,w_488,q_auto:eco:sensitive/gyjjufdzfh2ilcq9lcpx"
-      },
-      {
-        "name": "The Legend of Zelda Hylian Crest Shirt",
-        "price": "\u00a349.99",
-        "url": "https://store.nintendo.com/en-gb/the-legend-of-zelda-hylian-crest-shirt-P00215",
-        "img": "https://assets.nintendo.eu/image/private/f_auto,c_limit,w_488,q_auto:eco:sensitive/psrjeojnzboplvopd1wc",
-        "validated": true,
-        "orderDate": "2026-10-21"
       },
       {
         "name": "The Legend of Zelda: Tears of the Kingdom Secret Stone Pin (one of eight designs)",
@@ -1202,79 +1230,104 @@ window.SITE_CONTENT = {
     "brands": [
       {
         "name": "Uniqlo",
-        "notes": "UT Graphic Tees (3XL), Linen Trousers (XL/XXL), Shorts (3XL/XXL), Super Non-Iron Shirts (XXL)"
+        "notes": "UT Graphic Tees (3XL), Linen Trousers (XL/XXL), Shorts (3XL/XXL), Super Non-Iron Shirts (XXL)",
+        "icon": "img/brands/uniqlo-com.png"
       },
       {
         "name": "Nike",
-        "notes": "Athletic trainers & gym wear (UK 11 / EU 46; Alpha Trainer 5/6, Downshifter 12)"
+        "notes": "Athletic trainers & gym wear (UK 11 / EU 46; Alpha Trainer 5/6, Downshifter 12)",
+        "icon": "img/brands/nike-com.png",
+        "url": "https://nike.com/"
       },
       {
         "name": "Polo Ralph Lauren",
-        "notes": "Smart casual & crisp poplin dress shirts (XXL / 18.5\" collar)"
+        "notes": "Smart casual & crisp poplin dress shirts (XXL / 18.5\" collar)",
+        "icon": "img/brands/ralphlauren-com.png",
+        "url": "https://ralphlauren.com/"
       },
       {
         "name": "Passenger",
-        "notes": "Casual British outdoor button-ups (XXL / EUR 54)"
+        "notes": "Casual British outdoor button-ups (XXL / EUR 54)",
+        "icon": "img/brands/passenger-clothing-com.png",
+        "url": "https://passenger-clothing.com/"
       },
       {
         "name": "Atlanl",
-        "notes": "Hawaiian & resort shirts (XXL relaxed / XL fitted)"
+        "notes": "Hawaiian & resort shirts (XXL relaxed / XL fitted)",
+        "icon": "img/brands/atlanl-com.png",
+        "url": "https://atlanl.com/"
       },
       {
         "name": "Taylor & Wright",
-        "notes": "3-piece tailored formal suiting (48R jacket / XXL waistcoat / W40\" L31\" trousers)"
+        "notes": "3-piece tailored formal suiting (48R jacket / XXL waistcoat / W40\" L31\" trousers)",
+        "url": "https://taylorandwright.co.uk/"
       },
       {
         "name": "T.M. Lewin",
-        "notes": "Infinity Active REDA wool tailoring (44R Slim Fit) & non-iron dress shirts (19\" collar / 36\" sleeve)"
-      },
-      {
-        "name": "ASOS",
-        "notes": "Formal spread-collar dress shirts (2XL)"
+        "notes": "Infinity Active REDA wool tailoring (44R Slim Fit) & non-iron dress shirts (19\" collar / 36\" sleeve)",
+        "icon": "img/brands/tmlewin-com.png",
+        "url": "https://tmlewin.com/"
       },
       {
         "name": "CityComfort",
-        "notes": "Jersey pyjama lounge pants with drawstring (XL staple / 2XL relaxed)"
+        "notes": "Jersey pyjama lounge pants with drawstring (XL staple / 2XL relaxed)",
+        "icon": "img/brands/citycomfort-com.png"
       },
       {
         "name": "French Connection",
-        "notes": "FC1 cotton stretch boxer briefs (XL)"
+        "notes": "FC1 cotton stretch boxer briefs (XL)",
+        "icon": "img/brands/frenchconnection-com.png"
       },
       {
         "name": "Jack & Jones",
-        "notes": "Uniform black Jacjens calf socks (UK 9\u201312)"
+        "notes": "Uniform black Jacjens calf socks (UK 9\u201312)",
+        "icon": "img/brands/jackjones-com.png",
+        "url": "https://jackjones.com/"
       },
       {
         "name": "Base London",
-        "notes": "Draco plain-toe leather derby smart shoes (UK 11 / EU 45)"
+        "notes": "Draco plain-toe leather derby smart shoes (UK 11 / EU 45)",
+        "icon": "img/brands/baselondon-com.png",
+        "url": "https://baselondon.com/"
       },
       {
         "name": "Havaianas",
-        "notes": "Classic flip-flops (BR 43-44 / EUR 45-46 / UK 11-12)"
+        "notes": "Classic flip-flops (BR 43-44 / EUR 45-46 / UK 11-12)",
+        "icon": "img/brands/havaianas-com.png"
       },
       {
         "name": "Mahabis",
-        "notes": "Curve Classic & Mules wool felt luxury slippers (UK Men 11 / EU 46)"
+        "notes": "Curve Classic & Mules wool felt luxury slippers (UK Men 11 / EU 46)",
+        "icon": "img/brands/mahabis-com.png",
+        "url": "https://mahabis.com/"
       },
       {
         "name": "LEGO",
-        "notes": "Official Creativity clogs (UK 11 / EU 46)"
+        "notes": "Official Creativity clogs (UK 11 / EU 46)",
+        "icon": "img/brands/lego-com.png"
       },
       {
         "name": "Dunlop",
-        "notes": "Blizzard lined waterproof thermal winter boots (UK 11 / EU 46)"
+        "notes": "Blizzard lined waterproof thermal winter boots (UK 11 / EU 46)",
+        "icon": "img/brands/dunlop-co-uk.png",
+        "url": "https://dunlop.co.uk/"
       },
       {
         "name": "The North Face",
-        "notes": "Dryzzle FUTURELIGHT waterproof technical shells (XXL)"
+        "notes": "Dryzzle FUTURELIGHT waterproof technical shells (XXL)",
+        "icon": "img/brands/thenorthface-co-uk.png"
       },
       {
         "name": "Nintendo",
-        "notes": "Official Nintendo Store smart shirts (XXL) & Nintendo Japan 100% woven silk jacquard neckties"
+        "notes": "Official Nintendo Store smart shirts (XXL) & Nintendo Japan 100% woven silk jacquard neckties",
+        "icon": "img/brands/nintendo-com.png",
+        "url": "https://nintendo.com/"
       },
       {
         "name": "BULLIANT / CHAOREN",
-        "notes": "Micro-adjustable ratchet leather belts & elastic stretch belt (42\"-48\")"
+        "notes": "Micro-adjustable ratchet leather belts & elastic stretch belt (42\"-48\")",
+        "icon": "img/brands/bulliant-com.png",
+        "url": "https://bulliant.com/"
       }
     ],
     "sizes": [
@@ -2138,26 +2191,6 @@ window.SITE_CONTENT = {
         "rebuyStatus": "In Stock (\u00a319.90)",
         "notes": "Popular anime franchise drop.",
         "img": "https://image.uniqlo.com/UQ/ST3/gb/imagesgoods/489653/item/gbgoods_00_489653_3x4.jpg"
-      },
-      {
-        "id": "CLO-047",
-        "name": "Super Mario UT Archive Lakitu Fishing Mario T-Shirt",
-        "brand": "Uniqlo UT / Nintendo",
-        "category": "Graphic T-Shirts",
-        "type": "Graphic T-Shirts",
-        "design": "Lakitu Fishing Mario (Front Mario Kart / Back Lakitu on Cloud)",
-        "color": "White",
-        "size": "3XL",
-        "measurements": "Chest 48-52\"",
-        "fabric": "100% Cotton",
-        "condition": "New",
-        "qty": 1,
-        "price": "\u00a319.90",
-        "tagCode": "480930",
-        "productUrl": "E480930-000",
-        "rebuyStatus": "In Stock (\u00a319.90)",
-        "notes": "Mario Kart Lakitu rescue graphic (front Mario in kart fished from water; back Lakitu on cloud). Retained in new condition.",
-        "img": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/480930/item/goods_00_480930_3x4.jpg"
       },
       {
         "id": "CLO-048",
@@ -22080,8 +22113,7 @@ window.SITE_CONTENT = {
         "name": "RENPHO Active Thermacool Massage Gun",
         "category": "Recovery",
         "badge": "Hot & Cold Deep Tissue",
-        "img": "https://m.media-amazon.com/images/I/61Q+8htRhdL._AC_SL500_.jpg",
-        "url": "https://www.amazon.co.uk/dp/B08CXS24N9"
+        "img": "https://m.media-amazon.com/images/I/61Q+8htRhdL._AC_SL500_.jpg"
       }
     ],
     "wishlist": [
@@ -22122,7 +22154,80 @@ window.SITE_CONTENT = {
     "switches": [
       "Whole House (Master Controls)"
     ],
-    "inventory": [],
+    "inventory": [
+      {
+        "name": "\ud83c\udf21\ufe0f Climate & Security",
+        "isHeader": true
+      },
+      {
+        "name": "Nest Thermostat \u00d71",
+        "badge": "Climate"
+      },
+      {
+        "name": "Nest Protect smoke & CO alarms \u00d74",
+        "badge": "Safety"
+      },
+      {
+        "name": "Nest Doorbell (battery) \u00d71",
+        "badge": "Security"
+      },
+      {
+        "name": "Nest indoor & battery cams \u00d72",
+        "badge": "Security"
+      },
+      {
+        "name": "\ud83d\udd0c Power, Hubs & Network",
+        "isHeader": true
+      },
+      {
+        "name": "Octopus Home Mini \u00d71",
+        "badge": "Energy"
+      },
+      {
+        "name": "Solis Wi-Fi solar datalogger \u00d71",
+        "badge": "Solar"
+      },
+      {
+        "name": "Philips Hue Bridge \u00d71",
+        "badge": "Lighting"
+      },
+      {
+        "name": "Cosy Room Chromecast \u00d71",
+        "badge": "Cast"
+      },
+      {
+        "name": "Tapo P110 plugs: Cosy Room Couch & TV unit \u00d72",
+        "badge": "Smart Power"
+      },
+      {
+        "name": "Tapo P110 spare plugs \u00d76",
+        "badge": "Smart Power"
+      },
+      {
+        "name": "\ud83d\udee0\ufe0f Tools & Measuring",
+        "isHeader": true
+      },
+      {
+        "name": "Bosch UniversalImpact 18V drill/driver \u00d71",
+        "badge": "Tools"
+      },
+      {
+        "name": "Bosch EasySander 18V-8 \u00d71",
+        "badge": "Tools"
+      },
+      {
+        "name": "Bosch IXO 5 screwdriver \u00d71",
+        "badge": "Tools"
+      },
+      {
+        "name": "Bosch UniversalBrush & 100-piece X-Line bit set",
+        "badge": "Tools"
+      },
+      {
+        "name": "Tape measures 5 m \u00d73",
+        "badge": "Tools"
+      }
+    ],
     "projects": [
       {
         "name": "Repaint House",
@@ -22144,12 +22249,24 @@ window.SITE_CONTENT = {
             ],
             "inventory": [
               {
-                "name": "TP-Link Deco X50-5G Whole Home Mesh Router",
+                "name": "Nest Wifi Pro Mesh Router (3 points)",
                 "badge": "Connectivity"
               },
               {
                 "name": "Black Travel Backpack",
                 "badge": "Storage"
+              },
+              {
+                "name": "Departureboard Raspberry Pi \u00d71",
+                "badge": "Display"
+              },
+              {
+                "name": "Tapo P110 plug: Departureboard \u00d71",
+                "badge": "Smart Power"
+              },
+              {
+                "name": "Abingdon Hall Tree (entryway bench)",
+                "badge": "Furniture"
               }
             ],
             "projects": [
@@ -22185,7 +22302,7 @@ window.SITE_CONTENT = {
                 "badge": "Furniture"
               },
               {
-                "name": "TP-Link Tapo P110 Smart Plugs",
+                "name": "Tapo P110 smart plugs \u00d72 (TV unit, airer)",
                 "badge": "Smart Power"
               },
               {
@@ -22227,6 +22344,22 @@ window.SITE_CONTENT = {
               {
                 "name": "Wooden Folding Laptop Table",
                 "badge": "Furniture"
+              },
+              {
+                "name": "Philips Hue Sync Box \u00d71",
+                "badge": "Lighting"
+              },
+              {
+                "name": "Google TV Streamer \u00d71",
+                "badge": "Streaming"
+              },
+              {
+                "name": "Google Nest Mini \u00d71",
+                "badge": "Assistant"
+              },
+              {
+                "name": "Google Home speaker \u00d71",
+                "badge": "Assistant"
               }
             ],
             "projects": [
@@ -22304,6 +22437,10 @@ window.SITE_CONTENT = {
               {
                 "name": "Salt, Fat, Acid, Heat 20-Print Collection (Samin Nosrat & Wendy MacNaughton)",
                 "badge": "Decor"
+              },
+              {
+                "name": "Google Home speaker \u00d71",
+                "badge": "Assistant"
               }
             ],
             "projects": [
@@ -22325,7 +22462,16 @@ window.SITE_CONTENT = {
               "Bulb": 2,
               "Go": 1
             },
-            "inventory": [],
+            "inventory": [
+              {
+                "name": "Google Home 1st Floor Assistant \u00d71",
+                "badge": "Assistant"
+              },
+              {
+                "name": "Tapo P110 plug: Dyson \u00d71",
+                "badge": "Smart Power"
+              }
+            ],
             "projects": [
               {
                 "name": "Repaint Room",
@@ -22456,6 +22602,42 @@ window.SITE_CONTENT = {
               {
                 "name": "LogicWorks & SolidWorks Interactive Design Software CD Cases",
                 "badge": "Software"
+              },
+              {
+                "name": "\ud83c\udfa5 Content Creator Kit",
+                "isHeader": true
+              },
+              {
+                "name": "JOBY Beamo 12\" ring light \u00d71",
+                "badge": "Creator"
+              },
+              {
+                "name": "JOBY Compact Advanced tripod kit \u00d71",
+                "badge": "Creator"
+              },
+              {
+                "name": "JOBY 3K QR plate pack \u00d72",
+                "badge": "Creator"
+              },
+              {
+                "name": "DJI Mic Mini 2S wireless mic \u00d71",
+                "badge": "Audio"
+              },
+              {
+                "name": "DJI Mavic Air 2 drone \u00d71",
+                "badge": "Drone"
+              },
+              {
+                "name": "\ud83e\ude91 Seating & Gym Tech",
+                "isHeader": true
+              },
+              {
+                "name": "Tunley modern desk chair \u00d71",
+                "badge": "Furniture"
+              },
+              {
+                "name": "Chromecast Ultra (Gym TV) \u00d71",
+                "badge": "Cast"
               }
             ],
             "projects": [
@@ -22484,7 +22666,20 @@ window.SITE_CONTENT = {
           },
           "bathroom": {
             "name": "Guest Bathroom (Main Bathroom)",
-            "inventory": [],
+            "inventory": [
+              {
+                "name": "\ud83d\udec1 Linens",
+                "isHeader": true
+              },
+              {
+                "name": "John Lewis Luxury Spa Towels, XL bath sheet 180\u00d7100 cm \u00d72",
+                "badge": "Linen"
+              },
+              {
+                "name": "John Lewis Luxury Spa Towels, bath sheet 160\u00d790 cm \u00d72",
+                "badge": "Linen"
+              }
+            ],
             "projects": [
               {
                 "name": "Repaint Room",
@@ -22527,6 +22722,74 @@ window.SITE_CONTENT = {
               {
                 "name": "Withings Sleep Analyzer (Under-Mattress Tracker)",
                 "badge": "Smart Health"
+              },
+              {
+                "name": "\ud83d\udecf\ufe0f Bed & Bedding",
+                "isHeader": true
+              },
+              {
+                "name": "Talulah 4-poster kingsize canopy bed",
+                "badge": "Bed"
+              },
+              {
+                "name": "Simba Original Hybrid mattress (2017, replacement pending)",
+                "badge": "Bed"
+              },
+              {
+                "name": "Simba Hybrid duvet, king \u00d71",
+                "badge": "Bedding"
+              },
+              {
+                "name": "Simba mattress protectors, king \u00d72",
+                "badge": "Bedding"
+              },
+              {
+                "name": "Dreams cotton comfort pillows \u00d74",
+                "badge": "Pillows"
+              },
+              {
+                "name": "Silentnight body support pillows \u00d72",
+                "badge": "Pillows"
+              },
+              {
+                "name": "Dunelm soft washed cotton duvet covers, king \u00d72",
+                "badge": "Bedding"
+              },
+              {
+                "name": "Dunelm 32cm king fitted sheets \u00d72",
+                "badge": "Bedding"
+              },
+              {
+                "name": "Dunelm soft washed cotton pillowcases \u00d720",
+                "badge": "Bedding"
+              },
+              {
+                "name": "Dunelm pure cotton body pillowcases \u00d72",
+                "badge": "Bedding"
+              },
+              {
+                "name": "\ud83e\udeb5 Furniture",
+                "isHeader": true
+              },
+              {
+                "name": "Gioconda 2-door sliding wardrobe",
+                "badge": "Furniture"
+              },
+              {
+                "name": "Cunha 5-drawer chest",
+                "badge": "Furniture"
+              },
+              {
+                "name": "Vaillancourt corner bookcase",
+                "badge": "Furniture"
+              },
+              {
+                "name": "\ud83d\udce1 Smart Tech",
+                "isHeader": true
+              },
+              {
+                "name": "Nest Hub \u00d72 (bedroom hubs)",
+                "badge": "Assistant"
               }
             ],
             "projects": [
@@ -22575,317 +22838,321 @@ window.SITE_CONTENT = {
     }
   },
   "misc": {
-    "title": "Brands, Stores & Subscriptions \ud83d\udecd\ufe0f",
+    "title": "Brands, Stores & Subscriptions 🛍️",
     "subtitle": "Favorite tech merch stores, household decor, eco refills, and ongoing subscription boxes.",
     "techMerch": [
       {
         "name": "Google Merch Store",
         "url": "https://your.merch.google/",
-        "icon": "https://unavatar.io/google.com"
+        "icon": "img/brands/google-com.png"
       },
       {
         "name": "GitHub Shop",
         "url": "https://thegithubshop.com/",
-        "icon": "https://unavatar.io/github.com"
+        "icon": "img/brands/github-com.ico"
       },
       {
         "name": "GitKraken Store",
         "url": "https://www.gitkraken.com/store",
-        "icon": "https://unavatar.io/gitkraken.com"
+        "icon": "img/brands/gitkraken-com.png"
       },
       {
         "name": "DevRant Swag",
         "url": "https://swag.devrant.com",
-        "icon": "https://unavatar.io/devrant.com"
+        "icon": "img/brands/devrant-com.png"
       },
       {
         "name": "Merchoid UK",
         "url": "https://www.merchoid.com/uk/",
-        "icon": "https://unavatar.io/merchoid.com"
+        "icon": "img/brands/merchoid-com.png"
       },
       {
         "name": "Fangamer EU",
         "url": "https://www.fangamer.eu/",
-        "icon": "https://unavatar.io/fangamer.com"
+        "icon": "img/brands/fangamer-com.png"
       },
       {
         "name": "Pokemon Center UK",
         "url": "https://www.pokemoncenter.com/en-gb",
-        "icon": "https://unavatar.io/pokemoncenter.com"
+        "icon": "img/brands/pokemoncenter-com.png"
       },
       {
         "name": "Nintendo Store",
         "url": "https://store.nintendo.com/en-gb",
-        "icon": "https://unavatar.io/nintendo.com"
+        "icon": "img/brands/nintendo-com.png"
       },
       {
         "name": "Meccha Japan",
         "url": "https://meccha-japan.com/en/",
-        "icon": "https://unavatar.io/meccha-japan.com"
+        "icon": "img/brands/meccha-japan-com.png"
       },
       {
         "name": "Secretlab",
         "url": "https://secretlab.co.uk/",
-        "icon": "https://unavatar.io/secretlab.co"
+        "icon": "img/brands/secretlab-co.png"
       },
       {
         "name": "Anker",
         "url": "https://www.anker.com/uk",
-        "icon": "https://unavatar.io/anker.com"
+        "icon": "img/brands/anker-com.png"
       },
       {
         "name": "Insert Coin Clothing",
         "url": "https://www.insertcoinclothing.com/",
-        "icon": "https://unavatar.io/insertcoinclothing.com"
+        "icon": "img/brands/insertcoinclothing-com.png"
       },
       {
         "name": "UK Departure Boards",
         "url": "https://ukdepartureboards.co.uk/",
-        "icon": "https://unavatar.io/ukdepartureboards.co.uk"
+        "icon": "img/brands/ukdepartureboards-co-uk.png"
       },
       {
         "name": "The Yetee",
         "url": "https://theyetee.com/",
-        "icon": "https://unavatar.io/theyetee.com"
+        "icon": "img/brands/theyetee-com.png"
       },
       {
         "name": "BoxLunch",
         "url": "https://www.boxlunch.com/",
-        "icon": "https://unavatar.io/boxlunch.com"
+        "icon": "img/brands/boxlunch-com.png"
       },
       {
         "name": "Chipolo",
         "url": "https://chipolo.net/",
-        "icon": "https://unavatar.io/chipolo.net"
+        "icon": "img/brands/chipolo-net.png"
       },
       {
         "name": "Logitech G",
         "url": "https://www.logitechg.com/en-gb",
-        "icon": "https://unavatar.io/logitechg.com"
+        "icon": "img/brands/logitechg-com.png"
       },
       {
         "name": "Warhammer (Tau)",
         "url": "https://www.warhammer.com/en-GB/home",
-        "icon": "https://unavatar.io/warhammer.com"
+        "icon": "img/brands/warhammer-com.png"
       },
       {
         "name": "Polaroid",
         "url": "https://www.polaroid.com/en_gb",
-        "icon": "https://unavatar.io/polaroid.com"
+        "icon": "img/brands/polaroid-com.png"
       },
       {
         "name": "Burgschneider (LARP)",
         "url": "https://burgschneider.com/en-uk",
-        "icon": "https://unavatar.io/burgschneider.com"
+        "icon": "img/brands/burgschneider-com.png"
       },
       {
         "name": "D&D Accessories",
         "url": "https://dndstore.wizards.com/uk/en/accessories",
-        "icon": "https://unavatar.io/wizards.com"
+        "icon": "img/brands/wizards-com.jpg"
       },
       {
         "name": "Juste un T-shirt (Gaming)",
         "url": "https://justeuntshirt.com/collections/jeux",
-        "icon": "https://unavatar.io/justeuntshirt.com"
+        "icon": ""
       },
       {
         "name": "Geeks Outfit",
         "url": "https://www.geeksoutfit.com/",
-        "icon": "https://unavatar.io/geeksoutfit.com"
+        "icon": "img/brands/geeksoutfit-com.png"
       },
       {
         "name": "DJI Store",
         "url": "https://store.dji.com/",
-        "icon": "https://unavatar.io/dji.com"
+        "icon": "img/brands/dji-com.png"
       }
     ],
     "householdBrands": [
       {
         "name": "Joseph Joseph",
         "url": "https://www.josephjoseph.com",
-        "icon": "https://unavatar.io/josephjoseph.com"
+        "icon": "img/brands/josephjoseph-com.png"
       },
       {
         "name": "OXO Kitchen",
         "url": "https://www.oxouk.com",
-        "icon": "https://unavatar.io/oxouk.com"
+        "icon": "img/brands/oxouk-com.png"
       },
       {
         "name": "SimpleHuman",
         "url": "https://www.simplehuman.co.uk",
-        "icon": "https://unavatar.io/simplehuman.co.uk"
+        "icon": "img/brands/simplehuman-co-uk.png"
       },
       {
         "name": "Shark Clean UK",
         "url": "https://sharkclean.co.uk/",
-        "icon": "https://unavatar.io/sharkclean.co.uk"
+        "icon": "img/brands/sharkclean-co-uk.png"
       },
       {
         "name": "Ninja Kitchen UK",
         "url": "https://ninjakitchen.co.uk/",
-        "icon": "https://unavatar.io/ninjakitchen.co.uk"
+        "icon": "img/brands/ninjakitchen-co-uk.png"
       },
       {
         "name": "IKEA",
         "url": "https://www.ikea.com/gb/en/",
-        "icon": "https://unavatar.io/ikea.com"
+        "icon": "img/brands/ikea-com.png"
       },
       {
         "name": "Dunelm",
         "url": "https://www.dunelm.com/",
-        "icon": "https://unavatar.io/dunelm.com"
+        "icon": "img/brands/dunelm-com.png"
       },
       {
         "name": "Philips Hue",
         "url": "https://www.philips-hue.com/en-gb",
-        "icon": "https://unavatar.io/philips-hue.com"
+        "icon": "img/brands/philips-hue-com.jpg"
       },
       {
         "name": "City Frames (Relief Maps)",
         "url": "https://www.cityframes.de/",
-        "icon": "https://unavatar.io/cityframes.de"
+        "icon": "img/brands/cityframes-de.png"
       },
       {
         "name": "ThinkAboutMaps",
         "url": "https://thinkaboutmaps.com/",
-        "icon": "https://unavatar.io/thinkaboutmaps.com"
+        "icon": "img/brands/thinkaboutmaps-com.jpg"
       },
       {
         "name": "Displate (Metal Posters)",
         "url": "https://displate.com/",
-        "icon": "https://unavatar.io/displate.com"
+        "icon": "img/brands/displate-com.png"
       },
       {
         "name": "Boneyard London (Plants)",
         "url": "https://boneyardlondon.com/",
-        "icon": "https://unavatar.io/boneyardlondon.com"
+        "icon": "img/brands/boneyardlondon-com.png"
       },
       {
         "name": "Patch Plants",
         "url": "https://www.patchplants.com/gb/en/",
-        "icon": "https://unavatar.io/patchplants.com"
+        "icon": "img/brands/patchplants-com.png"
       },
       {
         "name": "Bloom & Wild",
         "url": "https://www.bloomandwild.com/",
-        "icon": "https://unavatar.io/bloomandwild.com"
+        "icon": "img/brands/bloomandwild-com.png"
       },
       {
         "name": "Quite Nice London (Placemats)",
         "url": "https://quitenicelondon.com/collections/placemats",
-        "icon": "https://unavatar.io/quitenicelondon.com"
+        "icon": ""
       }
     ],
     "subscriptions": [
       {
         "name": "Condimaniac (Club Maniac)",
         "category": "Food & Snacks",
-        "url": "https://condimaniac.com/"
+        "url": "https://condimaniac.com/",
+        "icon": "img/brands/condimaniac-com.png"
       },
       {
         "name": "Huel",
         "category": "Food & Snacks",
-        "url": "https://uk.huel.com/"
+        "url": "https://uk.huel.com/",
+        "icon": "img/brands/uk-huel-com.png"
       },
       {
         "name": "Feel Reformed (Collagen Coffee)",
         "category": "Food & Snacks",
-        "url": "https://feelreformed.com/"
+        "url": "https://feelreformed.com/",
+        "icon": "img/brands/feelreformed-com.png"
       },
       {
         "name": "The Modern Milkman",
         "category": "Food & Snacks",
-        "url": "https://themodernmilkman.co.uk/"
+        "url": "https://themodernmilkman.co.uk/",
+        "icon": "img/brands/themodernmilkman-co-uk.png"
       },
       {
         "name": "Bokksu (Japanese Snacks)",
         "category": "Food & Snacks",
-        "url": "https://www.bokksu.com/"
+        "url": "https://www.bokksu.com/",
+        "icon": "img/brands/bokksu-com.png"
       },
       {
         "name": "TokyoTreat",
         "category": "Food & Snacks",
-        "url": "https://tokyotreat.com/"
+        "url": "https://tokyotreat.com/",
+        "icon": "img/brands/tokyotreat-com.png"
       },
       {
         "name": "Fodabox",
         "category": "Food & Snacks",
-        "url": "https://www.fodabox.com/"
+        "url": "https://www.fodabox.com/",
+        "icon": "img/brands/fodabox-com.png"
       },
       {
         "name": "JOMO Club (Non-Alcoholic)",
         "category": "Drinks (Non-Alcoholic & Gin)",
-        "url": "https://jomoclub.co.uk/"
+        "url": "https://jomoclub.co.uk/",
+        "icon": "img/brands/jomoclub-co-uk.png"
       },
       {
-        "name": "I Love Gin",
+        "name": "The Curious Drinker (was Craft Gin Club)",
         "category": "Drinks (Non-Alcoholic & Gin)",
-        "url": "https://www.ilovegin.com/"
+        "url": "https://www.thecuriousdrinker.com/",
+        "icon": "img/brands/thecuriousdrinker-com.png"
       },
       {
-        "name": "Craft Gin Club",
-        "category": "Drinks (Non-Alcoholic & Gin)",
-        "url": "https://www.craftginclub.co.uk/"
-      },
-      {
-        "name": "Taste Cocktails",
-        "category": "Drinks (Non-Alcoholic & Gin)",
-        "url": "https://tastecocktails.com/"
-      },
-      {
-        "name": "Wild (Refillable Deodorant)",
+        "name": "Make Waves (Deodorant, Shampoo & Body Refills)",
         "category": "Eco & Personal Care",
-        "url": "https://www.wearewild.com/"
+        "url": "https://wearemakewaves.com/",
+        "icon": "img/brands/wearemakewaves-com.png"
       },
       {
         "name": "Who Gives A Crap UK (Bamboo Toilet Paper)",
         "category": "Eco & Personal Care",
-        "url": "https://uk.whogivesacrap.org/"
+        "url": "https://uk.whogivesacrap.org/",
+        "icon": "img/brands/uk-whogivesacrap-org.png"
       },
       {
         "name": "SURI (Sonic Toothbrush Refills)",
         "category": "Eco & Personal Care",
-        "url": "https://www.trysuri.com/"
-      },
-      {
-        "name": "Make Waves (Shampoo & Body Refills)",
-        "category": "Eco & Personal Care",
-        "url": "https://wearemakewaves.com/"
+        "url": "https://www.trysuri.com/",
+        "icon": "img/brands/trysuri-com.jpg"
       },
       {
         "name": "Bespoke Post",
         "category": "Crafts & Activities",
-        "url": "https://www.bespokepost.com/"
+        "url": "https://www.bespokepost.com/",
+        "icon": "img/brands/bespokepost-com.png"
       },
       {
         "name": "Craftiosity",
         "category": "Crafts & Activities",
-        "url": "https://craftiosity.co.uk/"
+        "url": "https://craftiosity.co.uk/",
+        "icon": "img/brands/craftiosity-co-uk.png"
       },
       {
         "name": "The Woobles (Crochet)",
         "category": "Crafts & Activities",
-        "url": "https://thewoobles.com/en-gb"
+        "url": "https://thewoobles.com/en-gb",
+        "icon": "img/brands/thewoobles-com.png"
       },
       {
         "name": "CircuitMess (STEM Kits)",
         "category": "Crafts & Activities",
-        "url": "https://circuitmess.com/gb-en/"
+        "url": "https://circuitmess.com/gb-en/",
+        "icon": "img/brands/circuitmess-com.png"
       },
       {
         "name": "Makedo (Cardboard Tools - for nephews)",
         "category": "Crafts & Activities",
-        "url": "https://www.make.do/"
+        "url": "https://www.make.do/",
+        "icon": "img/brands/make-do.png"
       },
       {
         "name": "Cernamic Dalston (Pottery Classes)",
         "category": "Crafts & Activities",
-        "url": "https://www.cernamic.com/classes/dalston"
+        "url": "https://www.cernamic.com/classes/dalston",
+        "icon": "img/brands/cernamic-com.png"
       },
       {
         "name": "Pause for Mind",
         "category": "Crafts & Activities",
-        "url": "https://www.pauseformind.org.uk/"
+        "url": "https://www.pauseformind.org.uk/",
+        "icon": "img/brands/pauseformind-org-uk.png"
       }
     ]
   },
@@ -23157,6 +23424,22 @@ window.SITE_CONTENT = {
       {
         "key": "oral_care",
         "label": "Oral Care & Dental"
+      },
+      {
+        "key": "bathroom_kitchen",
+        "label": "Bathroom & Kitchen"
+      },
+      {
+        "key": "surfaces",
+        "label": "Surfaces & Glass"
+      },
+      {
+        "key": "dishwasher_laundry",
+        "label": "Dishwasher & Laundry"
+      },
+      {
+        "key": "washing_up",
+        "label": "Washing-up & Hand Soap"
       }
     ],
     "items": [
@@ -23247,7 +23530,6 @@ window.SITE_CONTENT = {
       },
       {
         "name": "Buster Bathroom Plughole Unblocker",
-        "url": "https://shop.app/orders/",
         "img": "https://m.media-amazon.com/images/I/41kYl7tinaL._AC_SL500_.jpg",
         "group": "laundry_cleaning",
         "validated": true,
@@ -23256,7 +23538,6 @@ window.SITE_CONTENT = {
       },
       {
         "name": "Finish Dishwasher Salt & Dishwasher Cleaner",
-        "url": "https://shop.app/orders/",
         "img": "https://m.media-amazon.com/images/I/71ur86GN2PL._AC_SL500_.jpg",
         "group": "laundry_cleaning",
         "validated": true,
@@ -23292,6 +23573,69 @@ window.SITE_CONTENT = {
         "url": "https://trysuri.com/products/suri-sonic-replacement-toothbrush-heads",
         "img": "https://cdn.shopify.com/s/files/1/0502/5929/6444/files/BlueHeadsx3.jpg?v=1686214218",
         "group": "oral_care"
+      },
+      {
+        "name": "Viakal Classic Limescale Remover Spray (500ml)",
+        "url": "https://www.amazon.co.uk/dp/B01N6TZ42Y",
+        "group": "bathroom_kitchen",
+        "meta": "Do not mix with bleach"
+      },
+      {
+        "name": "Cif Cream Lemon (500ml)",
+        "group": "bathroom_kitchen"
+      },
+      {
+        "name": "Cif Power & Shine Bathroom Mousse Citrus (500ml)",
+        "url": "https://www.amazon.co.uk/dp/B004PU04CA",
+        "group": "bathroom_kitchen"
+      },
+      {
+        "name": "Mr Muscle Platinum Window & Glass Cleaner (750ml)",
+        "url": "https://www.amazon.co.uk/dp/B0C4BNSKDK",
+        "group": "surfaces",
+        "meta": "Order history shows a 6-pack"
+      },
+      {
+        "name": "Mr Sheen Multi Surface Polish Original",
+        "url": "https://www.amazon.co.uk/dp/B0CVN8RNF1",
+        "group": "surfaces",
+        "meta": "Order history shows a 6-pack"
+      },
+      {
+        "name": "Raindrop Multi Surface Spray Refill",
+        "group": "surfaces"
+      },
+      {
+        "name": "Raindrop Floor Mop Refills",
+        "group": "surfaces"
+      },
+      {
+        "name": "Sarson's Distilled Malt Vinegar (5L)",
+        "url": "https://www.amazon.co.uk/dp/B0772Q5MHT",
+        "group": "laundry_cleaning"
+      },
+      {
+        "name": "Dettol Washing Machine Cleaner (Lemon)",
+        "url": "https://www.amazon.co.uk/dp/B07QZXJH6B",
+        "group": "dishwasher_laundry"
+      },
+      {
+        "name": "Smol Dishwasher Tablets",
+        "group": "dishwasher_laundry"
+      },
+      {
+        "name": "Smol Bio Laundry Capsules",
+        "group": "dishwasher_laundry"
+      },
+      {
+        "name": "Faith in Nature Lemon Washing Up Liquid (5L)",
+        "url": "https://www.faithinnature.co.uk/products/lemon-oil-concentrated-eco-washing-up-liquid-refill-5l",
+        "img": "https://cdn.shopify.com/s/files/1/0513/8923/5351/files/L_WUL_5000_BOP_Site_Product_Images_920x980px_72dpi_RGB.png?v=1772484490",
+        "group": "washing_up"
+      },
+      {
+        "name": "Raindrop Foaming Hand Soap Refill",
+        "group": "washing_up"
       }
     ]
   },
@@ -23299,20 +23643,21 @@ window.SITE_CONTENT = {
     "title": "Grooming",
     "lede": "The scents I like and the exact products I use day to day, so a refill or a new fragrance is an easy gift.",
     "likes": [
-      "Fresh fruit and citrus: grapefruit, mandarin, pink pomegranate, pineapple",
+      "Fresh fruit and citrus: grapefruit, mandarin, pineapple, pink pomegranate (flag: contains clove, lukewarm)",
       "Aromatic woods and musk: cedarwood, bergamot, patchouli"
     ],
     "avoid": [
       "Heavy vanilla",
       "Tobacco",
-      "Sweet, dessert-like winter scents"
+      "Sweet, dessert-like winter scents",
+      "Felix and Kahn: just OK, not wanted"
     ],
     "items": [
       {
         "category": "Deodorant",
         "brand": "Make Waves",
-        "name": "Refill: Bergamot & Amber",
-        "detail": "Citrus and warm wood",
+        "name": "Refill: Mandarin & Apricot",
+        "detail": "Favourite, loaded now",
         "url": "https://wearemakewaves.com/products/buy-refills",
         "img": "https://cdn.shopify.com/s/files/1/0725/9465/3482/files/Web-ScentBundle-3Capsules.png?v=1693834633"
       },
@@ -23338,17 +23683,6 @@ window.SITE_CONTENT = {
       {
         "category": "Fragrance",
         "brand": "Solid Cologne UK",
-        "name": "Felix",
-        "detail": "Grapefruit, mint, bergamot, cedarwood",
-        "url": "https://solidcologne.co.uk/products/felix-solid-cologne",
-        "img": "https://cdn.shopify.com/s/files/1/1177/3670/products/SCUK_Felix_Solid_Cologne_UK.jpg?v=1579979067",
-        "validated": true,
-        "source": "automated",
-        "orderDate": "2026-09-03"
-      },
-      {
-        "category": "Fragrance",
-        "brand": "Solid Cologne UK",
         "name": "Xavier",
         "detail": "Lemon, lavender, patchouli, vetiver",
         "url": "https://solidcologne.co.uk/products/xavier-solid-cologne",
@@ -23360,13 +23694,74 @@ window.SITE_CONTENT = {
       {
         "category": "Fragrance",
         "brand": "Solid Cologne UK",
-        "name": "Kahn",
-        "detail": "Citrus, peppermint, green herbs, lily",
-        "url": "https://solidcologne.co.uk/products/kahn-solid-cologne",
-        "img": "https://cdn.shopify.com/s/files/1/1177/3670/products/SCUK_Kahn_Solid_Cologne_UK.jpg?v=1579979130",
-        "validated": true,
-        "source": "automated",
-        "orderDate": "2026-09-03"
+        "name": "Valentin",
+        "detail": "Basil, sage, mint. In rotation",
+        "url": "https://solidcologne.co.uk/products/valentin-solid-cologne-uk",
+        "img": "https://cdn.shopify.com/s/files/1/1177/3670/products/SCUK_Solid_Cologne_UK_fb6bbf58-c0d9-473f-ade8-916a70632072.jpg?v=1574982515"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Solid Cologne UK",
+        "name": "Alexander",
+        "detail": "Grapefruit, bay leaf, patchouli. In rotation",
+        "url": "https://solidcologne.co.uk/products/alexander-solid-cologne",
+        "img": "https://cdn.shopify.com/s/files/1/1177/3670/files/Alexander_Solid_Cologne_UK.png?v=1774312088"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Solid Cologne UK",
+        "name": "Noah",
+        "detail": "Bergamot, ambroxan, cedar. Backup",
+        "url": "https://solidcologne.co.uk/products/noah-solid-cologne-uk-inspired-by-sauvage"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Solid Cologne Project",
+        "name": "Outlander",
+        "detail": "Blackcurrant, bergamot, apple, incense. Malcolm backup"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Solid Cologne Project",
+        "name": "Harris",
+        "detail": "Bergamot, lime, lavender, amber. Safest daily tin",
+        "url": "https://www.amazon.co.uk/dp/B088P7F1V5"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Creed",
+        "name": "Original Vetiver",
+        "detail": "Bergamot, ginger, vetiver, sandalwood. High-end love"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Armaf",
+        "name": "Club de Nuit Intense Man Pure Parfum (150ml)",
+        "detail": "Aventus-style tart fruit and smoky musk"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Montblanc",
+        "name": "Explorer EDP (60ml)",
+        "detail": "Smoother, office-friendly Malcolm style"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Perfume Parlour",
+        "name": "Avalanche roll-on oil (10ml)",
+        "detail": "Tart fruit and smoky musk, trial size"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Lalique",
+        "name": "Encre Noire Sport (100ml)",
+        "detail": "Bitter grapefruit and cypress over vetiver"
+      },
+      {
+        "category": "Fragrance",
+        "brand": "Bleu de Chanel",
+        "name": "Eau de Toilette",
+        "detail": "Clean woody citrus, Xavier style"
       },
       {
         "category": "Fragrance",
@@ -23375,6 +23770,22 @@ window.SITE_CONTENT = {
         "detail": "Traditional Turkish barber cologne",
         "url": "https://barbertonpro.co.uk/products/perfect-shine-80-lemon-cologne-400ml",
         "img": "https://cdn.shopify.com/s/files/1/0996/0439/8421/files/perfectshine.webp?v=1779871599"
+      },
+      {
+        "category": "Body wash and shampoo",
+        "brand": "Faith In Nature",
+        "name": "Dragon Fruit Conditioner (5L)",
+        "detail": "Bulk refill",
+        "url": "https://www.faithinnature.co.uk/products/dragon-fruit-conditioner-5l-bulk-buy",
+        "img": "https://cdn.shopify.com/s/files/1/0513/8923/5351/files/Dragon-Fruit-Conditioner-5L-Refill_f6c003c5-5878-4ece-9b52-4da29ff58189.png?v=1718367190"
+      },
+      {
+        "category": "Hand soap",
+        "brand": "Faith In Nature",
+        "name": "Dragon Fruit Hand Wash (5L)",
+        "detail": "Bulk refill",
+        "url": "https://www.faithinnature.co.uk/products/dragon-fruit-hand-wash-5l",
+        "img": "https://cdn.shopify.com/s/files/1/0513/8923/5351/files/Dragon-Fruit-Hand-Wash-5L-Refill_0f92c1ab-b487-44f9-b7b2-3a400a2c2e7e.png?v=1718367127"
       },
       {
         "category": "Body wash and shampoo",
@@ -23432,6 +23843,48 @@ window.SITE_CONTENT = {
         "detail": "Face foil shaver",
         "url": "https://uk.manscaped.com/",
         "img": "https://m.media-amazon.com/images/I/61S7j+JusoL._AC_SL500_.jpg"
+      },
+      {
+        "category": "Trimmers and shavers",
+        "brand": "Manscaped",
+        "name": "The Shears 2.0",
+        "detail": "Nail and trim shears"
+      },
+      {
+        "category": "Trimmers and shavers",
+        "brand": "Manscaped",
+        "name": "The Shed",
+        "detail": "Travel bag"
+      },
+      {
+        "category": "Trimmers and shavers",
+        "brand": "Manscaped",
+        "name": "Trimmer Blade Refill",
+        "detail": "Replacement blades"
+      },
+      {
+        "category": "Crop care",
+        "brand": "Manscaped",
+        "name": "Crop Cleanser",
+        "detail": "Crop range"
+      },
+      {
+        "category": "Crop care",
+        "brand": "Manscaped",
+        "name": "Crop Gel",
+        "detail": "Crop range"
+      },
+      {
+        "category": "Crop care",
+        "brand": "Manscaped",
+        "name": "Crop Exfoliator",
+        "detail": "Crop range"
+      },
+      {
+        "category": "Crop care",
+        "brand": "Manscaped",
+        "name": "Crop Reviver",
+        "detail": "Crop range, also a subscription"
       },
       {
         "category": "Teeth",
@@ -23506,15 +23959,7 @@ window.SITE_CONTENT = {
       }
     ],
     "wishlist": [
-      {
-        "id": "the-legend-of-zelda-hylian-crest-shirt-P00215",
-        "name": "The Legend of Zelda Hylian Crest Shirt",
-        "price": "\u00a349.99",
-        "status": "100% Cotton",
-        "img": "https://assets.nintendo.eu/image/private/f_auto,c_limit,w_488,q_auto:eco:sensitive/psrjeojnzboplvopd1wc",
-        "url": "https://store.nintendo.com/en-gb/the-legend-of-zelda-hylian-crest-shirt-P00215",
-        "group": "zelda"
-      },
+      
       {
         "id": "spiny-shell-large-soft-toy-super-mario-000000000010020183",
         "name": "Spiny Shell Large Soft Toy \u2013 Super Mario",
