@@ -22262,8 +22262,28 @@ window.SITE_CONTENT = {
                 "badge": "Furniture"
               },
               {
-                "name": "Breville 3-in-1 Ultimate Snack Maker (Toastie/Waffle/Panini)",
+                "name": "Breville 3-in-1 Ultimate Snack Maker (Toastie/Waffle/Panini, VST098-01)",
                 "badge": "Food Tech"
+              },
+              {
+                "name": "Ninja Foodi MAX Dual Zone Air Fryer (AF400UK)",
+                "badge": "Food Tech"
+              },
+              {
+                "name": "Ninja Foodi Blender & Soup Maker (HB150UK)",
+                "badge": "Food Tech"
+              },
+              {
+                "name": "Ninja Foodi StaySharp 5-Piece Knife Block Set (K32005UK)",
+                "badge": "Utensils"
+              },
+              {
+                "name": "Crock-Pot Slow Cooker (CSC052)",
+                "badge": "Food Tech"
+              },
+              {
+                "name": "John Lewis Stainless Steel Toaster (855 27221)",
+                "badge": "Appliance"
               },
               {
                 "name": "Panasonic Solo Microwave Oven (20L, NN-E28JBMBPQ)",
