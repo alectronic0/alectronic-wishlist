@@ -23345,6 +23345,239 @@ window.SITE_CONTENT = {
         ]
       },
       {
+        "id": "hobbies-crafts",
+        "name": "Hobbies & Crafts \ud83e\uddf6",
+        "icon": "\ud83e\uddf6",
+        "description": "Beginner crochet kits from The Woobles, picked 12 Dec 2026 via home.alec.today/picks/woobles. Already owned: PAC-MAN kit. US-only kits need a US parcel forwarder (e.g. Forward2Me, Planet Express).",
+        "items": [
+          {
+            "id": "woobles-pikachu-crochet-kit",
+            "name": "The Woobles Pikachu Crochet Kit",
+            "theme": "Beginner",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33PK-Pikachu-FW-RET_216a8285-0727-4e84-b3c9-3cfcf06b6e3a.jpg?v=1795545738",
+            "url": "https://thewoobles.com/products/pikachu-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-kirby-crochet-bundle",
+            "name": "The Woobles Kirby Crochet Kit",
+            "theme": "Beginner / Beginner+",
+            "price": "$45 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/43KIR-WND-KirbyAndWand-FW-RET_97971983-57b5-4ef9-a10a-a4f77625b4f0.jpg?v=1789500506",
+            "url": "https://thewoobles.com/products/kirby-crochet-bundle",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-be-more-with-bmo-bundle",
+            "name": "The Woobles Be MOre with BMO Bundle",
+            "theme": "Beginner+",
+            "price": "$45 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/83MOC-BeMOre-Bundle-OT1-RET.jpg?v=1778027244",
+            "url": "https://thewoobles.com/products/be-more-with-bmo-bundle",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-kuromi-crochet-kit",
+            "name": "The Woobles Kuromi\u2122 Crochet Kit",
+            "theme": "Beginner+",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33KU-Kuromi-FW-BP12-WEB.jpg?v=1752784297",
+            "url": "https://thewoobles.com/products/kuromi-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder. Currently sold out."
+          },
+          {
+            "id": "woobles-on-the-nice-list-bundle",
+            "name": "The Woobles On the Nice List Bundle",
+            "theme": "Beginner / Beginner+",
+            "price": "$35 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/On_The_Nice_List_Bundle.jpg?v=1730988268",
+            "url": "https://thewoobles.com/products/on-the-nice-list-bundle",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-minecraft-dynamite-duo-bundle",
+            "name": "The Woobles Minecraft Dynamite Duo Bundle",
+            "theme": "Beginner+",
+            "price": "$45 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/83CRS-CreeperAndSword-Bundle-YGS2-WEB.jpg?v=1717004702",
+            "url": "https://thewoobles.com/products/minecraft-dynamite-duo-bundle",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-just-cinnamoroll-with-it-bundle",
+            "name": "The Woobles Just Cinnamoroll\u2122 with It Bundle",
+            "theme": "Beginner / Beginner+",
+            "price": "$45 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/Just_Cinnamoroll_Bundle.jpg?v=1727880253",
+            "url": "https://thewoobles.com/products/just-cinnamoroll-with-it-bundle",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-a-maze-ing-apparitions-bundle",
+            "name": "The Woobles A-maze-ing Apparitions Bundle",
+            "theme": "Beginner+",
+            "price": "$140 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/83GHO-A-maze-ing_Apparitions-Bundle-Black-RET.png?v=1783865272",
+            "url": "https://thewoobles.com/products/a-maze-ing-apparitions-bundle",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-turn-to-white-crochet-kit",
+            "name": "The Woobles TURN-TO-WHITE Crochet Kit",
+            "theme": "Beginner Kit",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33RD-TurnToWhiteSticker-FW-Black-RET.jpg?v=1698770091",
+            "url": "https://thewoobles.com/products/turn-to-white-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-clyde-crochet-kit",
+            "name": "The Woobles CLYDE Crochet Kit",
+            "theme": "Beginner Kit",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33CY-Clyde-FW-Black-RET_1.jpg?v=1697567179",
+            "url": "https://thewoobles.com/products/clyde-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-pinky-crochet-kit",
+            "name": "The Woobles PINKY Crochet Kit",
+            "theme": "Beginner Kit",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33PN-Pinky-FW-Black-RET_1.jpg?v=1697567056",
+            "url": "https://thewoobles.com/products/pinky-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-inky-crochet-kit",
+            "name": "The Woobles INKY Crochet Kit",
+            "theme": "Beginner Kit",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33IK-Inky-FW-Black-RET_1.jpg?v=1697560259",
+            "url": "https://thewoobles.com/products/inky-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-how-to-train-your-wooble-bundle",
+            "name": "The Woobles How to Train Your Wooble Bundle",
+            "theme": "Beginner+ / Intermediate",
+            "price": "$45 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/88DRC.jpg?v=1762456372",
+            "url": "https://thewoobles.com/products/how-to-train-your-wooble-bundle",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-disco-fred-crochet-kit",
+            "name": "The Woobles Fred the Dinosaur Rainbow Crochet Kit",
+            "theme": "Beginner",
+            "price": "$30 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/products/disco_fred.jpg?v=1762448933",
+            "url": "https://thewoobles.com/products/disco-fred-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-tiny-christmas-ornament-accessory-kit",
+            "name": "The Woobles Tiny Christmas Ornament Accessory Kit",
+            "theme": "Accessory",
+            "price": "$5 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/TinyChristmasOrnamentretouched.jpg?v=1728051014",
+            "url": "https://thewoobles.com/products/tiny-christmas-ornament-accessory-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-veranda-santa-hat-accessory-kit",
+            "name": "The Woobles Veranda Santa Hat Accessory Kit",
+            "theme": "Accessory",
+            "price": "$7 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/93BSH-VerandaSantaHat-FW-BP12-WEB.jpg?v=1764190375",
+            "url": "https://thewoobles.com/products/veranda-santa-hat-accessory-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-cherries-kit",
+            "name": "The Woobles Tiny CHERRIES Accessory Kit",
+            "theme": "Accessory",
+            "price": "$7 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/products/cherry.jpg?v=1762454279",
+            "url": "https://thewoobles.com/products/cherries-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-squeeze-the-day-bundle",
+            "name": "The Woobles Squeeze the Day Bundle",
+            "theme": "Beginner",
+            "price": "$50 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/88SWP-SqueezeTheDay-Bundle-BP12-WEB.jpg?v=1710251860",
+            "url": "https://thewoobles.com/products/squeeze-the-day-bundle",
+            "notes": "Not sold to the UK: needs a US parcel forwarder. Currently sold out."
+          },
+          {
+            "id": "woobles-fir-crochet-kit",
+            "name": "The Woobles Douglas the Fir",
+            "theme": "Beginner+",
+            "price": "$30 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/DouglasTheFirRetouched_1.jpg?v=1727792860",
+            "url": "https://thewoobles.com/products/fir-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-bluey-crochet-kit",
+            "name": "The Woobles Bluey Crochet Kit",
+            "theme": "Beginner",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33BY-Bluey-FW-CT4-WEB.jpg?v=1764190375",
+            "url": "https://thewoobles.com/products/bluey-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-the-sonic-collection-gotta-wooble-fast-bundle",
+            "name": "The Woobles The Sonic Collection: Gotta Wooble Fast Bundle",
+            "theme": "Beginner / Beginner+ / Intermediate",
+            "price": "$115 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/83SHH-GottaWoobleFast-Bundle-YGT1-RET.jpg?v=1781143673",
+            "url": "https://thewoobles.com/products/the-sonic-collection-gotta-wooble-fast-bundle",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-tails-crochet-kit",
+            "name": "The Woobles Tails Crochet Kit",
+            "theme": "Beginner+",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33IL-Tails-FW-YOT2-RET.jpg?v=1781143674",
+            "url": "https://thewoobles.com/products/tails-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-knuckles-crochet-kit",
+            "name": "The Woobles Knuckles Crochet Kit",
+            "theme": "Beginner+",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33KL-Knuckles-MainPDP-RWT3-RET.jpg?v=1781143673",
+            "url": "https://thewoobles.com/products/knuckles-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-sonic-the-hedgehog-crochet-kit",
+            "name": "The Woobles Sonic the Hedgehog Crochet Kit",
+            "theme": "Intermediate Kit",
+            "price": "$45 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33IC-Sonic-FW-CT4-RET.jpg?v=1781143673",
+            "url": "https://thewoobles.com/products/sonic-the-hedgehog-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          },
+          {
+            "id": "woobles-luffy-crochet-kit",
+            "name": "The Woobles Luffy Crochet Kit",
+            "theme": "Beginner+",
+            "price": "$40 (US store only)",
+            "img": "https://cdn.shopify.com/s/files/1/0400/0904/0038/files/33LU-Luffy-FW-RET_46ceec78-2a37-424b-9d68-331d1037ba2b.jpg?v=1795055243",
+            "url": "https://thewoobles.com/products/luffy-crochet-kit",
+            "notes": "Not sold to the UK: needs a US parcel forwarder."
+          }
+        ]
+      },
+      {
         "id": "amazon-kitchen",
         "name": "Kitchen Wishlist \ud83c\udf73",
         "icon": "\ud83c\udf73",
