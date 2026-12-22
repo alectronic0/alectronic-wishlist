@@ -1685,9 +1685,10 @@ a.item-card__media:hover {
 }
 
 .rules__money {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  max-width: 360px;
   margin: 14px 0 0;
 }
 
@@ -1699,13 +1700,17 @@ a.item-card__media:hover {
 }
 
 .money {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 10px 16px;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 6px 8px;
   border-radius: 8px;
   color: #fff;
+  font-size: 0.9rem;
   font-weight: 700;
+  line-height: 1.15;
   text-decoration: none;
 }
 
@@ -1716,7 +1721,8 @@ a.item-card__media:hover {
 }
 
 .money img {
-  height: 1.3rem;
+  flex: none;
+  height: 1rem;
   width: auto;
 }
 

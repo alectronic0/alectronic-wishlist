@@ -674,7 +674,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     const moneyButton = money => `<a class="money money--${escapeHtml(money.name.toLowerCase())}" href="${escapeHtml(money.url)}" target="_blank" rel="noopener">
         <img src="${escapeHtml(money.logo)}" alt="">
-        <span>Send money with ${escapeHtml(money.name)}</span></a>`;
+        <span>Send with ${escapeHtml(money.name)}</span></a>`;
 
     homeRoot.innerHTML = `
       <h1>Welcome to gift.alec.today</h1>

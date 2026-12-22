@@ -160,9 +160,11 @@ async function main() {
 
   console.log(`[AmazonOrders] Total orders snapshot: ${orders.length}`);
   fs.mkdirSync(path.dirname(OUTPUT_FILE), { recursive: true });
+  // The site is public, so order IDs are only used for matching above and never saved
+  const publicOrders = orders.map(({ orderId, ...rest }) => rest);
   fs.writeFileSync(OUTPUT_FILE, JSON.stringify({
     scrapedAt: new Date().toISOString(),
-    orders: orders
+    orders: publicOrders
   }, null, 2) + '\n');
   console.log(`[AmazonOrders] Wrote ${OUTPUT_FILE}`);
 }
