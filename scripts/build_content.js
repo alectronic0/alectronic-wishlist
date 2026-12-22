@@ -443,7 +443,7 @@ function syncGoodreads(content, goodreads, overrides) {
 // The books page renders the merged master list (scripts/books_merge.js); books.normal and books.manga
 // stay as the hand-entered evidence the merge reads back in
 const LIBRARY_LINKS = [
-  ['goodreads', source => source.startsWith('goodreads:')],
+  ['goodreads', (source, url) => source.startsWith('goodreads:') || (source === 'manual' && url.includes('goodreads.com/'))],
   ['amazon', source => source === 'amazon'],
   ['waterstones', source => source === 'waterstones' || source === 'fill'],
   ['play', source => source.startsWith('play')]
@@ -452,7 +452,7 @@ const LIBRARY_LINKS = [
 function libraryLinks(sources) {
   const links = {};
   for (const [name, test] of LIBRARY_LINKS) {
-    const hit = Object.entries(sources).find(([source, entry]) => test(source) && entry.url);
+    const hit = Object.entries(sources).find(([source, entry]) => entry.url && test(source, entry.url));
     if (hit) {
       links[name] = hit[1].url;
     }
@@ -880,7 +880,9 @@ function reconcileManualItems(content, sources) {
         if (bestMatch.img && (!item.img || isAmazonImage(item.img))) {
           item.img = bestMatch.img;
         }
-        if (bestMatch.url && !item.url) {
+        // Shop.app's generic orders page needs Alec's login, so it is no use as a link
+        const publicUrl = bestMatch.url && !bestMatch.url.includes('shop.app/orders');
+        if (publicUrl && !item.url) {
           item.url = bestMatch.url;
         }
         report.push(`reconciliation: validated "${item.name}" (${sectionName}) via ${bestMatch.source} order on ${bestMatch.orderDate || 'automated sync'}`);

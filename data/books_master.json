@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-10-22T20:27:10.500Z",
+  "builtAt": "2026-12-22T13:50:19.704Z",
   "books": [
     {
       "title": "Agil8 Certified ScrumMaster (CSM) Course Workbook",
@@ -282,9 +282,7 @@
       "preordered": false,
       "formats": [],
       "unconfirmed": [],
-      "wants": [
-        "physical"
-      ],
+      "wants": [],
       "audiobook": false,
       "isbn13": "9781635575606",
       "isbn13s": [
@@ -312,9 +310,7 @@
       "preordered": false,
       "formats": [],
       "unconfirmed": [],
-      "wants": [
-        "physical"
-      ],
+      "wants": [],
       "audiobook": false,
       "isbn13": "9781635575620",
       "isbn13s": [
@@ -342,9 +338,7 @@
       "preordered": false,
       "formats": [],
       "unconfirmed": [],
-      "wants": [
-        "physical"
-      ],
+      "wants": [],
       "audiobook": false,
       "isbn13": "9781681196282",
       "isbn13s": [
@@ -366,6 +360,34 @@
             "18300374"
           ],
           "url": "https://www.waterstones.com/book/a-court-of-silver-flames/sarah-j-maas/9781681196282"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "The Baby Dragon Café",
+      "author": "Aamna Qureshi",
+      "series": "",
+      "seriesNo": null,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1728975520i/215767834.jpg",
+      "sources": {
+        "manual": {
+          "ref": "The Baby Dragon Café",
+          "refs": [
+            "The Baby Dragon Café"
+          ],
+          "url": "https://www.goodreads.com/book/show/215767834-the-baby-dragon-caf"
         }
       },
       "seriesId": ""
@@ -607,6 +629,62 @@
             "8501015"
           ],
           "url": "https://www.waterstones.com/book/eat-what-you-watch/andrew-rea/9780008283650"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "series": "",
+      "seriesNo": null,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1764703833i/54493401.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Project Hail Mary",
+          "refs": [
+            "Project Hail Mary"
+          ],
+          "url": "https://www.goodreads.com/book/show/54493401-project-hail-mary"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "series": "",
+      "seriesNo": null,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1413706054i/18007564.jpg",
+      "sources": {
+        "manual": {
+          "ref": "The Martian",
+          "refs": [
+            "The Martian"
+          ],
+          "url": "https://www.goodreads.com/book/show/18007564-the-martian"
         }
       },
       "seriesId": ""
@@ -949,6 +1027,118 @@
         }
       },
       "seriesId": "42742"
+    },
+    {
+      "title": "Assistant to the Villain, Vol. 1",
+      "author": "Hannah Nicole Maehrer",
+      "series": "Assistant to the Villain",
+      "seriesNo": 1,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1702057336i/123257687.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Assistant to the Villain",
+          "refs": [
+            "Assistant to the Villain"
+          ],
+          "url": "https://www.goodreads.com/book/show/123257687-assistant-to-the-villain"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Apprentice to the Villain, Vol. 2",
+      "author": "Hannah Nicole Maehrer",
+      "series": "Assistant to the Villain",
+      "seriesNo": 2,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1730881672i/203147386.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Apprentice to the Villain",
+          "refs": [
+            "Apprentice to the Villain"
+          ],
+          "url": "https://www.goodreads.com/book/show/203147386-apprentice-to-the-villain"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Accomplice to the Villain, Vol. 3",
+      "author": "Hannah Nicole Maehrer",
+      "series": "Assistant to the Villain",
+      "seriesNo": 3,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1765013612i/219209774.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Accomplice to the Villain",
+          "refs": [
+            "Accomplice to the Villain"
+          ],
+          "url": "https://www.goodreads.com/book/show/219209774-accomplice-to-the-villain"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Adversary to the Villain, Vol. 4",
+      "author": "Hannah Nicole Maehrer",
+      "series": "Assistant to the Villain",
+      "seriesNo": 4,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1763152208i/220864544.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Adversary to the Villain",
+          "refs": [
+            "Adversary to the Villain"
+          ],
+          "url": "https://www.goodreads.com/book/show/220864544-adversary-to-the-villain"
+        }
+      },
+      "seriesId": ""
     },
     {
       "title": "Game Boy: The Box Art Collection",
@@ -5092,6 +5282,34 @@
             "10170841"
           ],
           "url": "https://www.waterstones.com/book/food-wars-shokugeki-no-soma-vol-36-volume-36/yuto-tsukuda/shun-saeki/9781974715428"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Frieren: Beyond Journey's End, Vol. 1",
+      "author": "Kanehito Yamada",
+      "series": "Frieren: Beyond Journey's End",
+      "seriesNo": 1,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1625673662i/57147096.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Frieren: Beyond Journey's End, Vol. 1",
+          "refs": [
+            "Frieren: Beyond Journey's End, Vol. 1"
+          ],
+          "url": "https://www.goodreads.com/book/show/57147096-frieren"
         }
       },
       "seriesId": ""
@@ -10657,6 +10875,90 @@
       "seriesId": ""
     },
     {
+      "title": "Legends & Lattes, Vol. 1",
+      "author": "Travis Baldree",
+      "series": "Legends & Lattes",
+      "seriesNo": 1,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1654581271i/61242426.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Legends & Lattes",
+          "refs": [
+            "Legends & Lattes"
+          ],
+          "url": "https://www.goodreads.com/book/show/61242426-legends-lattes"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Bookshops & Bonedust, Vol. 2",
+      "author": "Travis Baldree",
+      "series": "Legends & Lattes",
+      "seriesNo": 2,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1678122626i/65213543.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Bookshops & Bonedust",
+          "refs": [
+            "Bookshops & Bonedust"
+          ],
+          "url": "https://www.goodreads.com/book/show/65213543-bookshops-bonedust"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Brigands & Breadknives, Vol. 3",
+      "author": "Travis Baldree",
+      "series": "Legends & Lattes",
+      "seriesNo": 3,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1738162389i/222376572.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Brigands & Breadknives",
+          "refs": [
+            "Brigands & Breadknives"
+          ],
+          "url": "https://www.goodreads.com/book/show/222376572-brigands-breadknives"
+        }
+      },
+      "seriesId": ""
+    },
+    {
       "title": "LEGO Botanical Almanac: A Field Guide to Brick-Built Blooms",
       "author": "Lego",
       "series": "",
@@ -11273,6 +11575,34 @@
             "10540754"
           ],
           "url": "https://www.waterstones.com/book/the-pasta-man/mateo-zielonka/9781787136199"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Dungeon Crawler Carl",
+      "author": "Matt Dinniman",
+      "series": "",
+      "seriesNo": null,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1715780755i/211721806.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Dungeon Crawler Carl",
+          "refs": [
+            "Dungeon Crawler Carl"
+          ],
+          "url": "https://www.goodreads.com/book/show/211721806-dungeon-crawler-carl"
         }
       },
       "seriesId": ""
@@ -13359,6 +13689,34 @@
       "seriesId": "collection:Pokémon Crochet"
     },
     {
+      "title": "Can't Spell Treason Without Tea",
+      "author": "Rebecca Thorne",
+      "series": "",
+      "seriesNo": null,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1660715872i/61753288.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Can't Spell Treason Without Tea",
+          "refs": [
+            "Can't Spell Treason Without Tea"
+          ],
+          "url": "https://www.goodreads.com/book/show/61753288-can-t-spell-treason-without-tea"
+        }
+      },
+      "seriesId": ""
+    },
+    {
       "title": "The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses",
       "author": "Ries Eric",
       "series": "",
@@ -15215,6 +15573,90 @@
             "39099067"
           ],
           "url": "https://www.goodreads.com/book/show/39099067-the-labyrinth-of-the-spirits"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Fourth Wing, Vol. 1",
+      "author": "Rebecca Yarros",
+      "series": "The Empyrean",
+      "seriesNo": 1,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1761312598i/61431922.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Fourth Wing",
+          "refs": [
+            "Fourth Wing"
+          ],
+          "url": "https://www.goodreads.com/book/show/61431922-fourth-wing"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Iron Flame, Vol. 2",
+      "author": "Rebecca Yarros",
+      "series": "The Empyrean",
+      "seriesNo": 2,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1706724269i/90202302.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Iron Flame",
+          "refs": [
+            "Iron Flame"
+          ],
+          "url": "https://www.goodreads.com/book/show/90202302-iron-flame"
+        }
+      },
+      "seriesId": ""
+    },
+    {
+      "title": "Onyx Storm, Vol. 3",
+      "author": "Rebecca Yarros",
+      "series": "The Empyrean",
+      "seriesNo": 3,
+      "status": "wanted",
+      "preordered": false,
+      "formats": [],
+      "unconfirmed": [],
+      "wants": [
+        "physical"
+      ],
+      "audiobook": false,
+      "isbn13": "",
+      "isbn13s": [],
+      "asins": [],
+      "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1766329694i/209439446.jpg",
+      "sources": {
+        "manual": {
+          "ref": "Onyx Storm",
+          "refs": [
+            "Onyx Storm"
+          ],
+          "url": "https://www.goodreads.com/book/show/209439446-onyx-storm"
         }
       },
       "seriesId": ""

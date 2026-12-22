@@ -387,11 +387,18 @@ document.addEventListener('DOMContentLoaded', () => {
     { key: 'green', label: '🟢 In print' },
     { key: 'amber', label: '🟠 Ebook only' },
     { key: 'red', label: '🔴 Not owned' },
-    { key: 'blue', label: '🔵 Pre-ordered' }
+    { key: 'blue', label: '🔵 Pre-ordered' },
+    { key: 'grey', label: '🚫 Don\'t buy' }
   ];
 
   // The goal is a print copy of everything: green = in print, amber = ebook only, red = not owned
-  function bookTone(book) {
+  // A series marked skip in the notes is listed only so nobody buys it
+  const isSkipped = (book, notes) => Boolean((notes[book.series] || {}).skip);
+
+  function bookTone(book, notes) {
+    if (isSkipped(book, notes)) {
+      return { tone: 'grey', toneLabel: '🚫 Please don\'t buy' };
+    }
     if (book.preordered) {
       return { tone: 'blue', toneLabel: 'Pre-ordered' };
     }
@@ -445,7 +452,7 @@ document.addEventListener('DOMContentLoaded', () => {
         img: book.img,
         url: book.links.goodreads || book.links.play || book.links.waterstones || book.links.amazon,
         meta: [book.seriesNo ? `Book ${book.seriesNo}` : '', book.series ? authorOf(book) : ''].filter(Boolean).join(' · '),
-        ...bookTone(book),
+        ...bookTone(book, notes),
         tags,
         group: book.type,
         subgroups: [book.series || authorOf(book)],
@@ -457,7 +464,7 @@ document.addEventListener('DOMContentLoaded', () => {
     return {
       title: 'Books',
       banner: '🚧 Work in progress: this book list is still being synced and checked',
-      lede: `${inPrint} of ${data.library.length} books owned in print. Green is on the shelf in print, amber is an ebook that still needs a print copy, red is not owned yet, blue is pre-ordered.`,
+      lede: `${inPrint} of ${data.library.length} books owned in print. Green is on the shelf in print, amber is an ebook that still needs a print copy, red is not owned yet, blue is pre-ordered, grey is please don't buy.`,
       links: [
         { label: 'Amazon wish list', href: data.amazonWishlistUrl },
         { label: 'Waterstones wish list', href: data.waterstonesUrl },
@@ -641,7 +648,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (key === 'books') {
         const library = SITE_CONTENT.books.library;
         return [
-          library.filter(book => !book.formats.includes('physical')).length,
+          library.filter(book => !book.formats.includes('physical')).filter(book => !isSkipped(book, SITE_CONTENT.books.seriesNotes || {})).length,
           library.filter(book => book.status === 'owned').length
         ];
       }

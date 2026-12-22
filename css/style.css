@@ -1460,6 +1460,8 @@ header.site-nav nav a[aria-current="page"] {
 .item-card--red .item-card__media { border: 3px solid var(--rose); }
 .item-card--blue .item-card__media { border: 3px solid var(--sky); }
 .tag--blue { color: var(--sky); }
+.item-card--grey .item-card__media { border: 3px solid var(--border); opacity: 0.45; }
+.tag--grey { color: var(--text-muted); }
 .tag--complete { color: var(--mint); }
 .tag--ongoing { color: var(--gold); }
 .tag--edition,

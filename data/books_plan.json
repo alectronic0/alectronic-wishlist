@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-10-22T20:27:10.502Z",
+  "builtAt": "2026-12-22T13:50:19.708Z",
   "plan": {
     "goodreads": [
       {
@@ -99,6 +99,62 @@
         "needsShelf": false
       },
       {
+        "op": "shelve on my-wishlist",
+        "title": "The Baby Dragon Café",
+        "author": "Aamna Qureshi",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "The Martian",
+        "author": "Andy Weir",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Assistant to the Villain, Vol. 1",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Apprentice to the Villain, Vol. 2",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Accomplice to the Villain, Vol. 3",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Adversary to the Villain, Vol. 4",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
         "op": "shelve on my-bookcase",
         "title": "Open University Notations and Models: Mathematical Modelling",
         "author": "Block A Units A1-A4",
@@ -156,6 +212,14 @@
       },
       {
         "op": "shelve on my-wishlist",
+        "title": "Frieren: Beyond Journey's End, Vol. 1",
+        "author": "Kanehito Yamada",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
         "title": "The Fat Duck Cookbook",
         "author": "Heston Blumenthal",
         "isbn13": "9780747597377",
@@ -179,6 +243,30 @@
         "needsShelf": false
       },
       {
+        "op": "shelve on my-wishlist",
+        "title": "Legends & Lattes, Vol. 1",
+        "author": "Travis Baldree",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Bookshops & Bonedust, Vol. 2",
+        "author": "Travis Baldree",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Brigands & Breadknives, Vol. 3",
+        "author": "Travis Baldree",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
         "op": "shelve on my-bookcase",
         "title": "Lonely Planet Phrasebook Series",
         "author": "Italian, French, Russian, Polish, Greek",
@@ -190,6 +278,14 @@
         "op": "shelve on owned-physical",
         "title": "Lonely Planet Phrasebook Series",
         "author": "Italian, French, Russian, Polish, Greek",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Dungeon Crawler Carl",
+        "author": "Matt Dinniman",
         "isbn13": "",
         "lookup": true,
         "needsShelf": false
@@ -228,8 +324,40 @@
       },
       {
         "op": "shelve on my-wishlist",
+        "title": "Can't Spell Treason Without Tea",
+        "author": "Rebecca Thorne",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
         "title": "The Science of Cooking: Every Question Answered to Perfect your Cooking",
         "author": "Stuart Farrimond",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Fourth Wing, Vol. 1",
+        "author": "Rebecca Yarros",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Iron Flame, Vol. 2",
+        "author": "Rebecca Yarros",
+        "isbn13": "",
+        "lookup": true,
+        "needsShelf": false
+      },
+      {
+        "op": "shelve on my-wishlist",
+        "title": "Onyx Storm, Vol. 3",
+        "author": "Rebecca Yarros",
         "isbn13": "",
         "lookup": true,
         "needsShelf": false
@@ -565,23 +693,51 @@
     "amazon": [
       {
         "op": "add",
-        "title": "A Court of Wings and Ruin, Vol. 3",
-        "author": "Sarah J. Maas",
-        "isbn13": "9781635575606",
+        "title": "The Baby Dragon Café",
+        "author": "Aamna Qureshi",
+        "isbn13": "",
         "lookup": true
       },
       {
         "op": "add",
-        "title": "A Court of Frost and Starlight, Vol. 4",
-        "author": "Sarah J. Maas",
-        "isbn13": "9781635575620",
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "isbn13": "",
         "lookup": true
       },
       {
         "op": "add",
-        "title": "A ​Court of Silver Flames, Vol. 5",
-        "author": "Sarah J. Maas",
-        "isbn13": "9781681196282",
+        "title": "The Martian",
+        "author": "Andy Weir",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Assistant to the Villain, Vol. 1",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Apprentice to the Villain, Vol. 2",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Accomplice to the Villain, Vol. 3",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Adversary to the Villain, Vol. 4",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
         "lookup": true
       },
       {
@@ -736,6 +892,13 @@
         "title": "Fly Me to the Moon, Vol. 33",
         "author": "Kenjirō Hata",
         "isbn13": "9781974766444",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Frieren: Beyond Journey's End, Vol. 1",
+        "author": "Kanehito Yamada",
+        "isbn13": "",
         "lookup": true
       },
       {
@@ -1139,9 +1302,37 @@
       },
       {
         "op": "add",
+        "title": "Legends & Lattes, Vol. 1",
+        "author": "Travis Baldree",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Bookshops & Bonedust, Vol. 2",
+        "author": "Travis Baldree",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Brigands & Breadknives, Vol. 3",
+        "author": "Travis Baldree",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
         "title": "The Pasta Man: The Art of Making Spectacular Pasta – with 40 Recipes",
         "author": "Mateo Zielonka",
         "isbn13": "9781787136199",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Dungeon Crawler Carl",
+        "author": "Matt Dinniman",
+        "isbn13": "",
         "lookup": true
       },
       {
@@ -1509,6 +1700,13 @@
         "lookup": true
       },
       {
+        "op": "add",
+        "title": "Can't Spell Treason Without Tea",
+        "author": "Rebecca Thorne",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
         "op": "remove (owned physical)",
         "title": "The Legend of Zelda: A Link to the Past",
         "author": "Shōtarō Ishinomori",
@@ -1709,6 +1907,27 @@
         "title": "The Labyrinth of the Spirits, Vol. 4",
         "author": "Carlos Ruiz Zafón",
         "isbn13": "9781474606189",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Fourth Wing, Vol. 1",
+        "author": "Rebecca Yarros",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Iron Flame, Vol. 2",
+        "author": "Rebecca Yarros",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Onyx Storm, Vol. 3",
+        "author": "Rebecca Yarros",
+        "isbn13": "",
         "lookup": true
       },
       {
@@ -2001,17 +2220,17 @@
     ],
     "waterstones": [
       {
-        "op": "add",
-        "title": "A Court of Wings and Ruin, Vol. 3",
+        "op": "remove (owned physical)",
+        "title": "A ​Court of Silver Flames, Vol. 5",
         "author": "Sarah J. Maas",
-        "isbn13": "9781635575606",
-        "lookup": true
+        "isbn13": "9781681196282",
+        "bookId": "18300374"
       },
       {
         "op": "add",
-        "title": "A Court of Frost and Starlight, Vol. 4",
-        "author": "Sarah J. Maas",
-        "isbn13": "9781635575620",
+        "title": "The Baby Dragon Café",
+        "author": "Aamna Qureshi",
+        "isbn13": "",
         "lookup": true
       },
       {
@@ -2019,6 +2238,48 @@
         "title": "Binging with Babish: 100 Recipes Recreated from Your Favorite Movies and TV Shows",
         "author": "Andrew Rea",
         "isbn13": "9781328589897",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "The Martian",
+        "author": "Andy Weir",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Assistant to the Villain, Vol. 1",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Apprentice to the Villain, Vol. 2",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Accomplice to the Villain, Vol. 3",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Adversary to the Villain, Vol. 4",
+        "author": "Hannah Nicole Maehrer",
+        "isbn13": "",
         "lookup": true
       },
       {
@@ -2180,6 +2441,13 @@
         "title": "Fly Me to the Moon, Vol. 33",
         "author": "Kenjirō Hata",
         "isbn13": "9781974766444",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Frieren: Beyond Journey's End, Vol. 1",
+        "author": "Kanehito Yamada",
+        "isbn13": "",
         "lookup": true
       },
       {
@@ -2604,6 +2872,34 @@
       },
       {
         "op": "add",
+        "title": "Legends & Lattes, Vol. 1",
+        "author": "Travis Baldree",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Bookshops & Bonedust, Vol. 2",
+        "author": "Travis Baldree",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Brigands & Breadknives, Vol. 3",
+        "author": "Travis Baldree",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Dungeon Crawler Carl",
+        "author": "Matt Dinniman",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
         "title": "Cook This Book: Techniques That Teach and Recipes To Repeat",
         "author": "Molly Baz",
         "isbn13": "9780593138274",
@@ -2982,6 +3278,13 @@
       },
       {
         "op": "add",
+        "title": "Can't Spell Treason Without Tea",
+        "author": "Rebecca Thorne",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
         "title": "Salt Fat Acid Heat. Cztery składniki",
         "author": "Samin Nosrat",
         "isbn13": "9788324070374",
@@ -3202,6 +3505,27 @@
         "title": "The Labyrinth of the Spirits, Vol. 4",
         "author": "Carlos Ruiz Zafón",
         "isbn13": "9781474606189",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Fourth Wing, Vol. 1",
+        "author": "Rebecca Yarros",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Iron Flame, Vol. 2",
+        "author": "Rebecca Yarros",
+        "isbn13": "",
+        "lookup": true
+      },
+      {
+        "op": "add",
+        "title": "Onyx Storm, Vol. 3",
+        "author": "Rebecca Yarros",
+        "isbn13": "",
         "lookup": true
       },
       {

@@ -155,13 +155,14 @@
     "A Court of Thorns and Roses": {
       "status": "ongoing",
       "volumes": 5,
-      "note": "More books announced",
-      "boxSet": {
-        "name": "Hardcover Box Set (9781635577716)",
-        "url": "https://www.waterstones.com/book/x/x/9781635577716"
-      },
+      "note": "Read the first two and they're not for me. Please don't buy these.",
+      "skip": true,
       "fill": true,
       "released": 5
+    },
+    "The Empyrean": {
+      "status": "ongoing",
+      "volumes": 3
     },
     "The Cemetery of Forgotten Books": {
       "status": "complete",

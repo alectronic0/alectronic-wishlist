@@ -683,6 +683,10 @@ function canonicalSeries(books, meta, { collections = [], renames = {}, replaced
     if (/box set|complete adventures|#\d+-\d+/i.test(book.title)) {
       book.seriesNo = null;
     }
+    // A series marked skip stays listed as "please don't buy", so nothing in it is wanted
+    if ((notes[book.series] || {}).skip) {
+      book.wants = [];
+    }
   }
   return books;
 }

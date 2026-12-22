@@ -1,7 +1,7 @@
 window.SITE_CONTENT = {
   "meta": {
     "title": "Gift Alec Today \ud83c\udf81",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-22",
     "owner": "Alec Doran-Twyford (Alectronic)"
   },
   "index": {
@@ -69,7 +69,7 @@ window.SITE_CONTENT = {
         "navTitle": "Nintendo",
         "blurb": "Pop-Up Store gear, die-cast replicas and plush.",
         "title": "Nintendo & Pok\u00e9mon",
-        "badge": "171 Items",
+        "badge": "170 Items",
         "notes": "Official Pop-Up Store gear, Die-Cast replicas, plush toys, and home goods."
       },
       {
@@ -8894,9 +8894,7 @@ window.SITE_CONTENT = {
         "status": "wanted",
         "preordered": false,
         "formats": [],
-        "wants": [
-          "physical"
-        ],
+        "wants": [],
         "audiobook": false,
         "type": "Fiction, Fantasy & Sci-fi",
         "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1585623092l/50659472.jpg",
@@ -8912,9 +8910,7 @@ window.SITE_CONTENT = {
         "status": "wanted",
         "preordered": false,
         "formats": [],
-        "wants": [
-          "physical"
-        ],
+        "wants": [],
         "audiobook": false,
         "type": "Fiction, Fantasy & Sci-fi",
         "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1585622963l/50659471.jpg",
@@ -8930,15 +8926,31 @@ window.SITE_CONTENT = {
         "status": "wanted",
         "preordered": false,
         "formats": [],
-        "wants": [
-          "physical"
-        ],
+        "wants": [],
         "audiobook": false,
         "type": "Fiction, Fantasy & Sci-fi",
         "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1734440950l/53138095.jpg",
         "links": {
           "goodreads": "https://www.goodreads.com/book/show/53138095-a-court-of-silver-flames",
           "waterstones": "https://www.waterstones.com/book/a-court-of-silver-flames/sarah-j-maas/9781681196282"
+        }
+      },
+      {
+        "title": "The Baby Dragon Caf\u00e9",
+        "author": "Aamna Qureshi",
+        "series": "",
+        "seriesNo": null,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1728975520i/215767834.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/215767834-the-baby-dragon-caf"
         }
       },
       {
@@ -9054,6 +9066,42 @@ window.SITE_CONTENT = {
           "goodreads": "https://www.goodreads.com/book/show/36514017-eat-what-you-watch",
           "amazon": "https://www.amazon.co.uk/dp/0008283656",
           "waterstones": "https://www.waterstones.com/book/eat-what-you-watch/andrew-rea/9780008283650"
+        }
+      },
+      {
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "series": "",
+        "seriesNo": null,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1764703833i/54493401.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/54493401-project-hail-mary"
+        }
+      },
+      {
+        "title": "The Martian",
+        "author": "Andy Weir",
+        "series": "",
+        "seriesNo": null,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1413706054i/18007564.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/18007564-the-martian"
         }
       },
       {
@@ -9224,6 +9272,78 @@ window.SITE_CONTENT = {
         "links": {
           "goodreads": "https://www.goodreads.com/book/show/62623948-artemis-fowl-and-the-last-guardian",
           "play": "https://play.google.com/store/books/details?id=z5tgD7vYvdoC"
+        }
+      },
+      {
+        "title": "Assistant to the Villain, Vol. 1",
+        "author": "Hannah Nicole Maehrer",
+        "series": "Assistant to the Villain",
+        "seriesNo": 1,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1702057336i/123257687.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/123257687-assistant-to-the-villain"
+        }
+      },
+      {
+        "title": "Apprentice to the Villain, Vol. 2",
+        "author": "Hannah Nicole Maehrer",
+        "series": "Assistant to the Villain",
+        "seriesNo": 2,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1730881672i/203147386.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/203147386-apprentice-to-the-villain"
+        }
+      },
+      {
+        "title": "Accomplice to the Villain, Vol. 3",
+        "author": "Hannah Nicole Maehrer",
+        "series": "Assistant to the Villain",
+        "seriesNo": 3,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1765013612i/219209774.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/219209774-accomplice-to-the-villain"
+        }
+      },
+      {
+        "title": "Adversary to the Villain, Vol. 4",
+        "author": "Hannah Nicole Maehrer",
+        "series": "Assistant to the Villain",
+        "seriesNo": 4,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1763152208i/220864544.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/220864544-adversary-to-the-villain"
         }
       },
       {
@@ -11055,6 +11175,24 @@ window.SITE_CONTENT = {
           "amazon": "https://www.amazon.co.uk/dp/1974715426",
           "waterstones": "https://www.waterstones.com/book/food-wars-shokugeki-no-soma-vol-36-volume-36/yuto-tsukuda/shun-saeki/9781974715428",
           "play": "https://play.google.com/store/books/details?id=tNzlDwAAQBAJ"
+        }
+      },
+      {
+        "title": "Frieren: Beyond Journey's End, Vol. 1",
+        "author": "Kanehito Yamada",
+        "series": "Frieren: Beyond Journey's End",
+        "seriesNo": 1,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Manga",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1625673662i/57147096.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/57147096-frieren"
         }
       },
       {
@@ -13636,6 +13774,60 @@ window.SITE_CONTENT = {
         "links": {}
       },
       {
+        "title": "Legends & Lattes, Vol. 1",
+        "author": "Travis Baldree",
+        "series": "Legends & Lattes",
+        "seriesNo": 1,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1654581271i/61242426.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/61242426-legends-lattes"
+        }
+      },
+      {
+        "title": "Bookshops & Bonedust, Vol. 2",
+        "author": "Travis Baldree",
+        "series": "Legends & Lattes",
+        "seriesNo": 2,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1678122626i/65213543.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/65213543-bookshops-bonedust"
+        }
+      },
+      {
+        "title": "Brigands & Breadknives, Vol. 3",
+        "author": "Travis Baldree",
+        "series": "Legends & Lattes",
+        "seriesNo": 3,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1738162389i/222376572.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/222376572-brigands-breadknives"
+        }
+      },
+      {
         "title": "LEGO Botanical Almanac: A Field Guide to Brick-Built Blooms",
         "author": "Lego",
         "series": "",
@@ -13907,6 +14099,24 @@ window.SITE_CONTENT = {
         "links": {
           "goodreads": "https://www.goodreads.com/book/show/55278624-the-pasta-man",
           "waterstones": "https://www.waterstones.com/book/the-pasta-man/mateo-zielonka/9781787136199"
+        }
+      },
+      {
+        "title": "Dungeon Crawler Carl",
+        "author": "Matt Dinniman",
+        "series": "",
+        "seriesNo": null,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1715780755i/211721806.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/211721806-dungeon-crawler-carl"
         }
       },
       {
@@ -15085,6 +15295,24 @@ window.SITE_CONTENT = {
         }
       },
       {
+        "title": "Can't Spell Treason Without Tea",
+        "author": "Rebecca Thorne",
+        "series": "",
+        "seriesNo": null,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1660715872i/61753288.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/61753288-can-t-spell-treason-without-tea"
+        }
+      },
+      {
         "title": "The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses",
         "author": "Ries Eric",
         "series": "",
@@ -16048,6 +16276,60 @@ window.SITE_CONTENT = {
         "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1536570952l/39099067.jpg",
         "links": {
           "goodreads": "https://www.goodreads.com/book/show/39099067-the-labyrinth-of-the-spirits"
+        }
+      },
+      {
+        "title": "Fourth Wing, Vol. 1",
+        "author": "Rebecca Yarros",
+        "series": "The Empyrean",
+        "seriesNo": 1,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1761312598i/61431922.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/61431922-fourth-wing"
+        }
+      },
+      {
+        "title": "Iron Flame, Vol. 2",
+        "author": "Rebecca Yarros",
+        "series": "The Empyrean",
+        "seriesNo": 2,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1706724269i/90202302.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/90202302-iron-flame"
+        }
+      },
+      {
+        "title": "Onyx Storm, Vol. 3",
+        "author": "Rebecca Yarros",
+        "series": "The Empyrean",
+        "seriesNo": 3,
+        "status": "wanted",
+        "preordered": false,
+        "formats": [],
+        "wants": [
+          "physical"
+        ],
+        "audiobook": false,
+        "type": "Fiction, Fantasy & Sci-fi",
+        "img": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1766329694i/209439446.jpg",
+        "links": {
+          "goodreads": "https://www.goodreads.com/book/show/209439446-onyx-storm"
         }
       },
       {
@@ -17633,13 +17915,14 @@ window.SITE_CONTENT = {
       "A Court of Thorns and Roses": {
         "status": "ongoing",
         "volumes": 5,
-        "note": "More books announced",
-        "boxSet": {
-          "name": "Hardcover Box Set (9781635577716)",
-          "url": "https://www.waterstones.com/book/x/x/9781635577716"
-        },
+        "note": "Read the first two and they're not for me. Please don't buy these.",
+        "skip": true,
         "fill": true,
         "released": 5
+      },
+      "The Empyrean": {
+        "status": "ongoing",
+        "volumes": 3
       },
       "The Cemetery of Forgotten Books": {
         "status": "complete",
@@ -22838,7 +23121,7 @@ window.SITE_CONTENT = {
     }
   },
   "misc": {
-    "title": "Brands, Stores & Subscriptions 🛍️",
+    "title": "Brands, Stores & Subscriptions \ud83d\udecd\ufe0f",
     "subtitle": "Favorite tech merch stores, household decor, eco refills, and ongoing subscription boxes.",
     "techMerch": [
       {
@@ -23868,7 +24151,10 @@ window.SITE_CONTENT = {
       },
       {
         "name": "Raindrop Foaming Hand Soap Refill",
-        "group": "washing_up"
+        "group": "washing_up",
+        "validated": true,
+        "source": "automated",
+        "orderDate": "2025-04-10"
       }
     ]
   },
@@ -24192,7 +24478,6 @@ window.SITE_CONTENT = {
       }
     ],
     "wishlist": [
-      
       {
         "id": "spiny-shell-large-soft-toy-super-mario-000000000010020183",
         "name": "Spiny Shell Large Soft Toy \u2013 Super Mario",
