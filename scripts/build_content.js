@@ -900,9 +900,15 @@ function syncHubBadges(content) {
   }
 }
 
+// Everything except the "last updated" date, so the date only moves when real content does
+function contentWithoutDate(content) {
+  return JSON.stringify({ ...content, meta: { ...content.meta, updatedAt: null } });
+}
+
 function main() {
   const dryRun = process.argv.includes('--dry-run');
   const content = loadContent();
+  const before = contentWithoutDate(content);
   const amazon = JSON.parse(fs.readFileSync(AMAZON_FILE, 'utf8'));
   const overrides = JSON.parse(fs.readFileSync(OVERRIDES_FILE, 'utf8'));
   const lego = JSON.parse(fs.readFileSync(LEGO_FILE, 'utf8'));
@@ -935,11 +941,19 @@ function main() {
   }
   reconcileManualItems(content, { shop, amazonOrders, nintendo, pokemon, lego });
   syncHubBadges(content);
-  content.meta.updatedAt = amazon.scrapedAt.slice(0, 10);
+  const changed = contentWithoutDate(content) !== before;
+  if (changed) {
+    content.meta.updatedAt = new Date().toISOString().slice(0, 10);
+  }
 
   report.forEach(line => console.log(`[Build] ${line}`));
   if (dryRun) {
+    console.log(`[Build] Content changed: ${changed ? `yes, updatedAt would be ${content.meta.updatedAt}` : 'no, updatedAt unchanged'}`);
     console.log('[Build] Dry run — js/content.js not written');
+    return;
+  }
+  if (!changed) {
+    console.log('[Build] No content change — js/content.js not written');
     return;
   }
   saveContent(content);

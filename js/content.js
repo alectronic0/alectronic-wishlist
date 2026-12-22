@@ -1,7 +1,7 @@
 window.SITE_CONTENT = {
   "meta": {
     "title": "Gift Alec Today \ud83c\udf81",
-    "updatedAt": "2026-10-20",
+    "updatedAt": "2026-12-12",
     "owner": "Alec Doran-Twyford (Alectronic)"
   },
   "index": {

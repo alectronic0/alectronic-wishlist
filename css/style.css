@@ -1139,6 +1139,22 @@ section.wishlist-section, section.hero {
 }
 
 /* ─── Site chrome ─── */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 12px;
+  z-index: 200;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
 .site-strip {
   padding: 6px 20px;
   font-size: 0.82rem;
@@ -1365,10 +1381,12 @@ header.site-nav nav a[aria-current="page"] {
 
 .tabs {
   display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
   margin-top: 22px;
   padding: 3px;
   border: 1.5px solid var(--border);
-  border-radius: 999px;
+  border-radius: 20px;
   background: var(--card);
 }
 
@@ -1485,6 +1503,7 @@ header.site-nav nav a[aria-current="page"] {
 }
 
 .item-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -1548,6 +1567,37 @@ a.item-card__media:hover {
 
 .item-card__link:hover {
   color: var(--accent);
+}
+
+/* The title link stretches over the whole card; other links and buttons sit above that overlay */
+.item-card__title > .item-card__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.item-card a,
+.item-card summary {
+  position: relative;
+  z-index: 1;
+}
+
+.item-card__title > .item-card__link {
+  position: static;
+  z-index: auto;
+}
+
+.item-card__more li a.item-card__link {
+  display: block;
+  padding: 8px 0;
+}
+
+.item-card__meta a.item-card__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 6px;
 }
 
 .item-card__meta {
@@ -1774,6 +1824,51 @@ a.item-card__media:hover {
 
   .hub-card__blurb {
     display: none;
+  }
+}
+
+/* Phone header: the hub links as a 5-column grid of icon-over-label cells, about three rows */
+@media (max-width: 599px) {
+  header.site-nav {
+    gap: 6px;
+    padding: 8px 12px;
+  }
+
+  .site-name {
+    font-size: 1.25rem;
+  }
+
+  header.site-nav nav {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2px;
+    width: 100%;
+  }
+
+  header.site-nav nav a {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    min-width: 0;
+    min-height: 44px;
+    padding: 4px 2px;
+    text-align: center;
+    line-height: 1.1;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  header.site-nav nav a img {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  header.site-nav nav a > span:first-child {
+    font-size: 1rem;
+  }
+
+  header.site-nav nav a > span:last-child {
+    font-size: 0.66rem;
   }
 }
 

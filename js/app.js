@@ -1,18 +1,31 @@
 document.addEventListener('DOMContentLoaded', () => {
+  // The skip link targets whatever id <main> has (catalogue, home or a generated one)
+  const main = document.querySelector('main');
+  if (main) {
+    if (!main.id) {
+      main.id = 'main';
+    }
+    main.tabIndex = -1;
+  }
+  const skipHTML = main ? `<a class="skip-link" href="#${main.id}">Skip to content</a>` : '';
   const headerHTML = `
+    ${skipHTML}
     <div class="site-strip">This list is still being organised. Last updated <span class="header-date"></span>.</div>
     <header class="site-nav"></header>
   `;
+  // The deployed index.html is prerendered with this layout already baked in, older bakes lack the skip link
+  if (document.querySelector('header.site-nav')) {
+    if (!document.querySelector('.skip-link')) {
+      document.body.insertAdjacentHTML('afterbegin', skipHTML);
+    }
+    return;
+  }
   const footerHTML = `
     <footer id="footer" class="site-footer">
       <p>&copy; <span class="year">${new Date().getFullYear()}</span> Alec, gift.alec.today. All rights reserved.</p>
       <p>Powered by <a href="https://alec.today/" target="_blank" rel="noopener">Alec Doran-Twyford (Alectronic&trade;)</a></p>
     </footer>
   `;
-  // The deployed index.html is prerendered with this layout already baked in
-  if (document.querySelector('header.site-nav')) {
-    return;
-  }
   document.body.insertAdjacentHTML('afterbegin', headerHTML);
   document.body.insertAdjacentHTML('beforeend', footerHTML);
 });
