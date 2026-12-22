@@ -107,40 +107,6 @@ a:hover { color: #e9beee; text-decoration: underline; }
   margin: 0 auto;
 }
 
-/* Room Card Grid for Home Page */
-.room-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 16px;
-}
-
-.room-header {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 12px;
-}
-
-.room-icon {
-  font-size: 1.8rem;
-  background: rgba(207, 143, 219, 0.1);
-  border: 1px solid var(--border);
-  padding: 8px;
-  border-radius: 10px;
-  line-height: 1;
-}
-
-.room-title-group h3 {
-  margin: 0 0 2px 0;
-  font-size: 1.1rem;
-}
-
-.room-tag {
-  font-size: 0.74rem;
-  color: var(--accent);
-  font-weight: 600;
-}
-
 .project-list {
   list-style: none;
   padding: 0;
@@ -680,90 +646,6 @@ section.wishlist-section, section.hero {
   border-radius: 4px;
 }
 
-/* Home page styles */
-.floor-section {
-  margin-bottom: 36px;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--border);
-}
-.floor-section:last-of-type {
-  border-bottom: none;
-}
-.floor-title {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 20px;
-}
-.floor-title h2 {
-  margin: 0;
-  font-size: 1.4rem;
-  color: var(--text);
-}
-.floor-icon {
-  font-size: 1.8rem;
-}
-.room-layout-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-.room-info-side {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-}
-.room-projects-side {
-  flex: 1.2;
-  border-left: 1px dashed var(--border);
-  padding-left: 24px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-}
-.room-smart-tech {
-  background: rgba(153, 78, 168, 0.04);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 12px 14px;
-  margin-top: 12px;
-}
-.smart-tech-header {
-  font-size: 0.74rem;
-  text-transform: uppercase;
-  color: var(--accent);
-  font-weight: 800;
-  margin-bottom: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  letter-spacing: 0.05em;
-}
-.smart-tech-detail {
-  font-size: 0.8rem;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  color: var(--text-muted);
-}
-.hue-group-badge {
-  background: var(--accent-wash);
-  color: var(--accent);
-  padding: 1px 6px;
-  border-radius: 4px;
-  font-size: 0.68rem;
-  font-weight: 800;
-}
-@media (max-width: 768px) {
-  .room-projects-side {
-    border-left: none;
-    border-top: 1px dashed var(--border);
-    padding-left: 0;
-    padding-top: 16px;
-  }
-}
-
 /* Books page styles */
 /* Manga Series container */
 .manga-series-card {
@@ -1123,19 +1005,6 @@ section.wishlist-section, section.hero {
 .hero-action-btn {
   padding: 8px 14px;
   font-size: 0.85rem;
-}
-
-/* Auto-refactored room utility classes */
-.room-desc {
-  font-size: 0.84rem;
-}
-.room-projects-container {
-  margin-top: 10px;
-}
-.room-projects-title {
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  color: var(--text-muted);
 }
 
 /* ─── Site chrome ─── */
@@ -1909,17 +1778,189 @@ a.item-card__media:hover {
 }
 
 /* Home page (home.html) */
-.home-content { margin-top: 24px; }
-.home-floor { margin-bottom: 32px; }
-.home-room-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-.home-room { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
-.home-room h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--text); }
-.home-smart { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px; }
-.home-list { list-style: none; margin: 0 0 8px; padding: 0; font-size: 0.85rem; color: var(--text-muted); }
-.home-list__header { margin: 10px 0 4px; font-weight: 700; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: 2px; }
-.home-list__item { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 4px; }
-.home-badge { font-size: 0.65rem; padding: 1px 5px; border: 1px solid var(--border); border-radius: 4px; white-space: nowrap; flex-shrink: 0; }
-.home-projects { font-size: 0.85rem; color: var(--text-muted); }
+#house h1 {
+  font-weight: 800;
+  font-size: clamp(2.1rem, 6vw, 4.2rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin: 0 0 10px;
+}
+#house h2 { font-size: clamp(1.35rem, 2.6vw, 1.85rem); line-height: 1.15; margin: 44px 0 4px; }
+#house ul { margin: 6px 0 0; padding-left: 20px; }
+#house li { margin-bottom: 4px; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.house-tour {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 24px 40px;
+  align-items: start;
+  margin-top: 24px;
+}
+
+/* A cutaway doll's house: a garden on each side of the ground floor */
+.house {
+  --floor: clamp(104px, 11vw, 150px);
+  --wall: 6px;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 9fr) minmax(0, 2fr);
+  grid-template-rows: auto repeat(3, var(--floor));
+}
+.house__roof {
+  grid-column: 2;
+  grid-row: 1;
+  height: clamp(48px, 8vw, 96px);
+  background: var(--accent-dark);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+.house__floor {
+  grid-column: 2;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: var(--wall);
+  padding: var(--wall) var(--wall) 0;
+  background: var(--border-strong);
+}
+/* The front garden and roof come first, so the ground floor is the fifth child */
+.house__floor:nth-child(5) { padding-bottom: var(--wall); }
+.house__garden--back { grid-column: 3; }
+.house__garden { grid-row: 4; display: grid; border-bottom: var(--wall) solid var(--mint); }
+.house__note { margin-top: 10px; font-size: 0.9rem; }
+
+.room {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 6px 4px;
+  border: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: clamp(0.8rem, 1.4vw, 1rem);
+  line-height: 1.15;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.room:hover { background: var(--card-hover); }
+.room:focus-visible { z-index: 1; }
+.room__icon { font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1; }
+.room__name { max-width: 100%; overflow-wrap: break-word; }
+/* The light comes on in the room you pick */
+.room[aria-pressed="true"] {
+  background: radial-gradient(circle at 50% 0, #ffe6a8, var(--gold) 75%);
+  color: #2b1a05;
+  font-weight: 700;
+}
+.room__job {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 1.4rem;
+  border-radius: 50%;
+  background: var(--accent-dark);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.4rem;
+}
+.house__garden .room { background: transparent; }
+.house__garden .room:hover { background: var(--card-hover); }
+.house__garden .room[aria-pressed="true"] { background: radial-gradient(circle at 50% 0, #ffe6a8, var(--gold) 75%); }
+
+.room-panel { border-top: 4px solid var(--gold); padding-top: 14px; min-height: 22rem; }
+#house .room-panel h2 { margin-top: 0; }
+#house .room-panel h3 { margin: 16px 0 0; }
+.room-panel__now { color: var(--text); }
+.room-panel__job, .shelving__link { display: inline-block; padding: 10px 0; text-decoration: underline; }
+
+.products { margin-top: 20px; }
+.products summary { padding: 10px 0; color: var(--accent); font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; cursor: pointer; }
+#house .products ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 28px; margin: 0; padding: 0; list-style: none; }
+#house .product { display: flex; align-items: center; gap: 12px; margin: 0; padding: 8px 0; border-top: 1px solid var(--border); }
+.product > div { min-width: 0; overflow-wrap: anywhere; }
+.product img, .product__blank { flex: none; width: 56px; height: 56px; border-radius: 6px; background: var(--well); object-fit: contain; }
+.product__blank { background: var(--card-hover); }
+.product__link { display: inline-block; padding: 4px 0; }
+.product__meta { display: block; color: var(--text-muted); font-size: 0.85rem; }
+
+.pot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px 24px;
+  align-items: end;
+  margin: 16px 0 24px;
+  padding: 18px;
+  border-radius: var(--radius);
+  background: var(--card);
+}
+.pot__status strong { display: block; margin-bottom: 8px; }
+/* Deliberately has no fill level: the page never says how much is in the pot */
+.pot__bar {
+  height: 14px;
+  border-radius: 7px;
+  background: repeating-linear-gradient(-45deg, var(--gold) 0 12px, #b98a35 12px 24px);
+  background-size: 33.94px 100%;
+  animation: pot-stripes 1.6s linear infinite;
+}
+.pot .money { padding: 6px 16px; }
+.pot__note { grid-column: 1 / -1; margin: 0; font-size: 0.9rem; }
+@keyframes pot-stripes { to { background-position: 33.94px 0; } }
+
+.jobs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.job { border-top: 1px solid var(--border-strong); padding-top: 14px; }
+.job h3 { display: inline; font-size: 1.25rem; }
+.job p { margin-top: 6px; }
+.job__number {
+  display: inline-block;
+  width: 1.8rem;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--accent-dark);
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.8rem;
+  text-align: center;
+}
+.shelving { max-width: 70ch; }
+#house .shelving h3 { margin: 14px 0 0; }
+.shelving p { margin-top: 8px; }
+
+@media (max-width: 768px) {
+  .house-tour { grid-template-columns: minmax(0, 1fr); }
+  .house { --wall: 4px; }
+  .room-panel { min-height: 0; }
+  .pot { grid-template-columns: minmax(0, 1fr); }
+}
+/* Four rooms to a floor need the full width of a phone, so the gardens go underneath */
+@media (max-width: 560px) {
+  .house { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto repeat(3, var(--floor)) 80px; }
+  .house__roof, .house__floor { grid-column: 1 / -1; }
+  .house__garden { grid-row: 5; }
+  .house__garden--back { grid-column: 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pot__bar { animation: none; }
+}
 
 /* Clothing page */
 .clothing-head h1 {

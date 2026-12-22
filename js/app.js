@@ -694,6 +694,99 @@ document.addEventListener('DOMContentLoaded', () => {
       <h2>Browse the lists</h2>
       <div class="hub-grid">${hubs.map(hubCard).join('')}</div>`;
   }
+  // --- home.html ---
+  const houseRoot = document.getElementById('house');
+  if (houseRoot && SITE_CONTENT.home) {
+    const { intro, note, floors, gardens, jobs, shelving } = SITE_CONTENT.home;
+    const rooms = [gardens.front, ...floors.flatMap(floor => floor.rooms), gardens.back];
+    const bullets = items => `<ul>${items.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`;
+    const roomList = (title, items) => items.length ? `<h3>${title}</h3>${bullets(items)}` : '';
+    const product = item => {
+      const picture = item.img
+        ? `<img src="${escapeHtml(webUrl(item.img))}" alt="" width="56" height="56" loading="lazy" referrerpolicy="no-referrer">`
+        : '<span class="product__blank" aria-hidden="true"></span>';
+      const name = item.url ? externalLink(item.url, item.name, 'product__link') : escapeHtml(item.name);
+      const details = [item.quantity ? `${item.quantity} of them` : '', item.from, item.id].filter(Boolean).join(' · ');
+      return `<li class="product">${picture}<div>${name}${details ? `<span class="product__meta">${escapeHtml(details)}</span>` : ''}</div></li>`;
+    };
+    // Long lists start closed on phones so the projects stay in reach
+    const wideScreen = window.matchMedia('(min-width: 769px)').matches;
+    const productList = (title, items = []) => items.length ? `
+      <details class="products"${wideScreen ? ' open' : ''}><summary>${escapeHtml(title)} (${items.length})</summary><ul>${items.map(product).join('')}</ul></details>` : '';
+    const jobNumber = room => jobs.list.findIndex(job => job.id === room.job) + 1;
+
+    const roomButton = room => {
+      const number = jobNumber(room);
+      const badge = number ? `<span class="room__job"><span class="visually-hidden">Project </span>${number}</span>` : '';
+      return `<button type="button" class="room" data-room="${rooms.indexOf(room)}" aria-pressed="false" aria-controls="room-panel">
+        <span class="room__icon" aria-hidden="true">${escapeHtml(room.icon)}</span>
+        <span class="room__name">${escapeHtml(room.name)}</span>${badge}</button>`;
+    };
+    const roomDetails = room => `
+      <h2>${escapeHtml(room.name)}</h2>
+      <p class="room-panel__now">${escapeHtml(room.now)}</p>
+      ${roomList("What's in it", room.has)}
+      ${roomList('What it needs', room.needs)}
+      ${room.job ? `<a class="room-panel__job" href="#job-${escapeHtml(room.job)}">What the project involves</a>` : ''}`;
+    const jobCard = (job, position) => `
+      <li class="job" id="job-${escapeHtml(job.id)}">
+        <span class="job__number" aria-hidden="true">${position + 1}</span>
+        <h3>${escapeHtml(job.name)}</h3>
+        <p>${escapeHtml(job.summary)}</p>
+        ${bullets(job.involves)}
+      </li>`;
+
+    houseRoot.innerHTML = `
+      <h1>Around the house</h1>
+      <p class="lede">${escapeHtml(intro)}</p>
+      <div class="house-tour">
+        <div>
+          <div class="house">
+            <div class="house__garden house__garden--front">${roomButton(gardens.front)}</div>
+            <div class="house__roof" aria-hidden="true"></div>
+            ${floors.map(floor => `<div class="house__floor" role="group" aria-label="${escapeHtml(floor.name)}">${floor.rooms.map(roomButton).join('')}</div>`).join('')}
+            <div class="house__garden house__garden--back">${roomButton(gardens.back)}</div>
+          </div>
+          <p class="house__note">${escapeHtml(note)}</p>
+        </div>
+        <section class="room-panel" id="room-panel" aria-live="polite"></section>
+      </div>
+      <div id="room-products"></div>
+      <section>
+        <h2>The big projects, in order</h2>
+        <p class="lede">${escapeHtml(jobs.intro)}</p>
+        <div class="pot">
+          <div class="pot__status">
+            <strong>${escapeHtml(jobs.status)}</strong>
+            <div class="pot__bar" aria-hidden="true"></div>
+          </div>
+          <a class="money money--monzo" href="${escapeHtml(webUrl(jobs.pot.url))}" target="_blank" rel="noopener">
+            <img src="${escapeHtml(jobs.pot.logo)}" alt=""><span>${escapeHtml(jobs.pot.label)}</span></a>
+          <p class="pot__note">${escapeHtml(jobs.pot.note)}</p>
+        </div>
+        <ol class="jobs">${jobs.list.map(jobCard).join('')}</ol>
+      </section>
+      <section class="shelving">
+        <h2>${escapeHtml(shelving.title)}</h2>
+        <p>${escapeHtml(shelving.text)}</p>
+        <h3>Still needed</h3>
+        ${bullets(shelving.needs)}
+        <p>${escapeHtml(shelving.ask)} ${externalLink(shelving.link.url, shelving.link.label, 'shelving__link')}</p>
+      </section>`;
+
+    const panel = document.getElementById('room-panel');
+    const products = document.getElementById('room-products');
+    const buttons = [...houseRoot.querySelectorAll('.room')];
+    const showRoom = index => {
+      buttons.forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.room) === index)));
+      const room = rooms[index];
+      panel.innerHTML = roomDetails(room);
+      products.innerHTML = productList(`${room.name}: what I have`, room.kit) + productList(`${room.name}: extras that fit`, room.fits);
+    };
+    buttons.forEach(button => button.addEventListener('click', () => showRoom(Number(button.dataset.room))));
+    showRoom(rooms.findIndex(room => room.job === jobs.list[0].id));
+  }
+
   // --- clothing.html ---
   if (document.getElementById('clothing-philosophy')) {
     const data = SITE_CONTENT.clothing;

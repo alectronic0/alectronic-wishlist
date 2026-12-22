@@ -121,10 +121,10 @@ window.SITE_CONTENT = {
         "href": "home.html",
         "icon": "\ud83c\udfe0",
         "navTitle": "Home",
-        "blurb": "Office setup, lighting and bathroom projects.",
-        "title": "Home & Smart Tech",
-        "badge": "Room Navigation",
-        "notes": "Office setup, living room lighting, bathroom shower niches & projects."
+        "blurb": "Look around the house and see what I'm working on.",
+        "title": "Home",
+        "badge": "House projects",
+        "notes": "Look around the house and see what I'm working on."
       },
       {
         "href": "health.html",
@@ -22424,700 +22424,530 @@ window.SITE_CONTENT = {
     ]
   },
   "home": {
-    "title": "Home & Smart Tech Setup \ud83c\udfe1",
-    "subtitle": "Whole-house layout, smart home devices, inventories, and active projects.",
-    "lights": {
-      "Bulb": 28,
-      "Play": 2,
-      "Lightstrip": 2,
-      "Go": 6,
-      "FairyLight": 2,
-      "Ceiling": 1
-    },
-    "switches": [
-      "Whole House (Master Controls)"
-    ],
-    "inventory": [
+    "intro": "My house is a long-running project. Click a room to see what's in it, what's going on and what it still needs.",
+    "note": "This is a drawing, not the real floor plan. Every room is on the repaint list too.",
+    "floors": [
       {
-        "name": "\ud83c\udf21\ufe0f Climate & Security",
-        "isHeader": true
-      },
-      {
-        "name": "Nest Thermostat \u00d71",
-        "badge": "Climate"
-      },
-      {
-        "name": "Nest Protect smoke & CO alarms \u00d74",
-        "badge": "Safety"
-      },
-      {
-        "name": "Nest Doorbell (battery) \u00d71",
-        "badge": "Security"
-      },
-      {
-        "name": "Nest indoor & battery cams \u00d72",
-        "badge": "Security"
-      },
-      {
-        "name": "\ud83d\udd0c Power, Hubs & Network",
-        "isHeader": true
-      },
-      {
-        "name": "Octopus Home Mini \u00d71",
-        "badge": "Energy"
-      },
-      {
-        "name": "Solis Wi-Fi solar datalogger \u00d71",
-        "badge": "Solar"
-      },
-      {
-        "name": "Philips Hue Bridge \u00d71",
-        "badge": "Lighting"
-      },
-      {
-        "name": "Cosy Room Chromecast \u00d71",
-        "badge": "Cast"
-      },
-      {
-        "name": "Tapo P110 plugs: Cosy Room Couch & TV unit \u00d72",
-        "badge": "Smart Power"
-      },
-      {
-        "name": "Tapo P110 spare plugs \u00d76",
-        "badge": "Smart Power"
-      },
-      {
-        "name": "\ud83d\udee0\ufe0f Tools & Measuring",
-        "isHeader": true
-      },
-      {
-        "name": "Bosch UniversalImpact 18V drill/driver \u00d71",
-        "badge": "Tools"
-      },
-      {
-        "name": "Bosch EasySander 18V-8 \u00d71",
-        "badge": "Tools"
-      },
-      {
-        "name": "Bosch IXO 5 screwdriver \u00d71",
-        "badge": "Tools"
-      },
-      {
-        "name": "Bosch UniversalBrush & 100-piece X-Line bit set",
-        "badge": "Tools"
-      },
-      {
-        "name": "Tape measures 5 m \u00d73",
-        "badge": "Tools"
-      }
-    ],
-    "projects": [
-      {
-        "name": "Repaint House",
-        "status": "planned"
-      }
-    ],
-    "floors": {
-      "ground": {
-        "name": "Ground Floor (Floor 0)",
-        "icon": "\ud83d\udfe9",
-        "rooms": {
-          "hallway": {
-            "name": "Ground Floor Hallway",
-            "lights": {
-              "Bulb": 4
-            },
-            "switches": [
-              "Hallway (Switch) 19"
+        "name": "Top floor",
+        "rooms": [
+          {
+            "name": "Top landing",
+            "icon": "\ud83e\ude9c",
+            "has": [],
+            "now": "Nothing planned beyond a repaint.",
+            "needs": []
+          },
+          {
+            "name": "Bedroom",
+            "icon": "\ud83d\udecf\ufe0f",
+            "has": [
+              "Black four-poster bed",
+              "Two little nightstands",
+              "Chest of drawers",
+              "Corner bookcase"
             ],
-            "inventory": [
-              {
-                "name": "Nest Wifi Pro Mesh Router (3 points)",
-                "badge": "Connectivity"
-              },
-              {
-                "name": "Black Travel Backpack",
-                "badge": "Storage"
-              },
-              {
-                "name": "Departureboard Raspberry Pi \u00d71",
-                "badge": "Display"
-              },
-              {
-                "name": "Tapo P110 plug: Departureboard \u00d71",
-                "badge": "Smart Power"
-              },
-              {
-                "name": "Abingdon Hall Tree (entryway bench)",
-                "badge": "Furniture"
-              }
+            "now": "Nothing big for now.",
+            "needs": [
+              "A new wardrobe",
+              "A new mattress",
+              "More surface space"
             ],
-            "projects": [
+            "kit": [
               {
-                "name": "Repaint Room",
-                "status": "planned"
+                "name": "Fulton 2 Drawer Bedside Table",
+                "from": "Dunelm, 2024",
+                "id": "30645281",
+                "url": "https://www.dunelm.com/product/fulton-2-drawer-bedside-table-1000146584",
+                "img": "https://images.dunelm.com/30645281.jpg",
+                "quantity": 2
               }
             ]
           },
-          "living": {
-            "name": "Lounge / Living Room",
-            "lights": {
-              "Bulb": 4,
-              "Play": 2,
-              "Lightstrip": 1
-            },
-            "switches": [
-              "Living room (Switch) 21",
-              "Living room (Tap) 24",
-              "Philips Hue Smart Dimmer Switch V2 (x2)"
+          {
+            "name": "Cosy room",
+            "icon": "\ud83c\udfac",
+            "has": [
+              "A sofa for film nights"
             ],
-            "inventory": [
-              {
-                "name": "Panasonic 55-Inch 4K Smart TV (TX-55MX650B)",
-                "badge": "Display"
-              },
-              {
-                "name": "Panasonic Slim Soundbar with Wireless Subwoofer (SC-HTB150EBK)",
-                "badge": "Audio"
-              },
-              {
-                "name": "Furnihold Lift Top Coffee Table (Black)",
-                "badge": "Furniture"
-              },
-              {
-                "name": "Tapo P110 smart plugs \u00d72 (TV unit, airer)",
-                "badge": "Smart Power"
-              },
-              {
-                "name": "Chromecast Voice Remote & Panasonic TV Remote",
-                "badge": "Smart Hardware"
-              },
-              {
-                "name": "\ud83c\udf7f Home Media & Storage",
-                "isHeader": true
-              },
-              {
-                "name": "Black Board Game Backpack Bag",
-                "badge": "Storage"
-              },
-              {
-                "name": "The Lord of the Rings: The Motion Picture Trilogy (Extended DVD Box Set)",
-                "badge": "Media"
-              },
-              {
-                "name": "The Ultimate Matrix Collection (10-Disc DVD Box Set)",
-                "badge": "Media"
-              },
-              {
-                "name": "\ud83e\udeb4 Decor & Furniture",
-                "isHeader": true
-              },
-              {
-                "name": "Retro Gaming Ceramic Plates",
-                "badge": "Decor"
-              },
-              {
-                "name": "Hand-painted Landscape Canvas Art",
-                "badge": "Decor"
-              },
-              {
-                "name": "Paper Mache Body Sculpting Form",
-                "badge": "Decor"
-              },
-              {
-                "name": "Wooden Folding Laptop Table",
-                "badge": "Furniture"
-              },
-              {
-                "name": "Philips Hue Sync Box \u00d71",
-                "badge": "Lighting"
-              },
-              {
-                "name": "Google TV Streamer \u00d71",
-                "badge": "Streaming"
-              },
-              {
-                "name": "Google Nest Mini \u00d71",
-                "badge": "Assistant"
-              },
-              {
-                "name": "Google Home speaker \u00d71",
-                "badge": "Assistant"
-              }
-            ],
-            "projects": [
-              {
-                "name": "Repaint Room",
-                "status": "planned"
-              }
+            "now": "Working out display shelving around the TV.",
+            "needs": [
+              "A bookshelf",
+              "A floating shelf under the TV"
             ]
           },
-          "kitchen": {
-            "name": "Kitchen & Culinary Tech",
-            "lights": {
-              "Bulb": 7
-            },
-            "switches": [
-              "Kitchen (Switch) 18"
+          {
+            "name": "En-suite",
+            "icon": "\u2668\ufe0f",
+            "has": [
+              "A shower and a separate bath",
+              "A bamboo bath tray"
             ],
-            "inventory": [
-              {
-                "name": "Cole & Mason Dorchester Pestle and Mortar (100mm)",
-                "badge": "Utensils"
-              },
-              {
-                "name": "Ninja Foodi 3-in-1 Hand Blender, Mixer & Chopper (CI100UK)",
-                "badge": "Food Tech"
-              },
-              {
-                "name": "H&S Recipe Book Stand (Metal, 7 Angles)",
-                "badge": "Utensils"
-              },
-              {
-                "name": "VASAGLE Narrow Bar Table & Industrial Bar Stools (Set of 4)",
-                "badge": "Furniture"
-              },
-              {
-                "name": "Breville 3-in-1 Ultimate Snack Maker (Toastie/Waffle/Panini, VST098-01)",
-                "badge": "Food Tech"
-              },
-              {
-                "name": "Ninja Foodi MAX Dual Zone Air Fryer (AF400UK)",
-                "badge": "Food Tech"
-              },
-              {
-                "name": "Ninja Foodi Blender & Soup Maker (HB150UK)",
-                "badge": "Food Tech"
-              },
-              {
-                "name": "Ninja Foodi StaySharp 5-Piece Knife Block Set (K32005UK)",
-                "badge": "Utensils"
-              },
-              {
-                "name": "Crock-Pot Slow Cooker (CSC052)",
-                "badge": "Food Tech"
-              },
-              {
-                "name": "John Lewis Stainless Steel Toaster (855 27221)",
-                "badge": "Appliance"
-              },
-              {
-                "name": "Panasonic Solo Microwave Oven (20L, NN-E28JBMBPQ)",
-                "badge": "Appliance"
-              },
-              {
-                "name": "\ud83e\uded6 Kitchen Hardware & Teapots",
-                "isHeader": true
-              },
-              {
-                "name": "Cast Iron Japanese Teapot",
-                "badge": "Utensils"
-              },
-              {
-                "name": "Keep Calm and Carry On Enamel Teapot",
-                "badge": "Utensils"
-              },
-              {
-                "name": "Salt, Fat, Acid, Heat 20-Print Collection (Samin Nosrat & Wendy MacNaughton)",
-                "badge": "Decor"
-              },
-              {
-                "name": "Google Home speaker \u00d71",
-                "badge": "Assistant"
-              }
+            "now": "First on the list. I'm designing a Japanese onsen style bathroom.",
+            "needs": [
+              "Tiles, wood panels and taps to be chosen",
+              "The black towel rail fitting (I've already got it)"
             ],
-            "projects": [
-              {
-                "name": "Repaint Room",
-                "status": "planned"
-              }
-            ]
+            "job": "bathroom"
           }
-        }
+        ]
       },
-      "first": {
-        "name": "Middle Floor (1st Floor)",
-        "icon": "\ud83d\udfe8",
-        "rooms": {
-          "hallway": {
-            "name": "Middle Floor Hallway & Stairs",
-            "lights": {
-              "Bulb": 2,
-              "Go": 1
-            },
-            "inventory": [
+      {
+        "name": "Middle floor",
+        "rooms": [
+          {
+            "name": "Middle landing",
+            "icon": "\ud83d\udca1",
+            "has": [
+              "The vacuum, always on charge",
+              "The Christmas tree corner"
+            ],
+            "now": "It's a bit dark.",
+            "needs": [
+              "More lights",
+              "More plug sockets"
+            ]
+          },
+          {
+            "name": "Guest room",
+            "icon": "\ud83e\uddf3",
+            "has": [
+              "A big bed",
+              "A little nightstand with a Philips Hue Go light",
+              "My old gaming desk",
+              "An office chair"
+            ],
+            "now": "Nearly a proper guest room. The bed is so big that the door won't shut.",
+            "needs": [
+              "A folding door, so it can close",
+              "Somewhere to hang clothes",
+              "My old monitors moving in here, on arms"
+            ],
+            "kit": [
               {
-                "name": "Google Home 1st Floor Assistant \u00d71",
-                "badge": "Assistant"
+                "name": "Eureka Ergonomic I1 gaming desk",
+                "from": "Amazon, 2019",
+                "id": "Amazon B07KQV1PVH",
+                "url": "https://www.amazon.co.uk/dp/B07KQV1PVH"
               },
               {
-                "name": "Tapo P110 plug: Dyson \u00d71",
-                "badge": "Smart Power"
-              }
-            ],
-            "projects": [
+                "name": "Fulton 2 Drawer Bedside Table",
+                "from": "Dunelm, 2024",
+                "id": "30645281",
+                "url": "https://www.dunelm.com/product/fulton-2-drawer-bedside-table-1000146584",
+                "img": "https://images.dunelm.com/30645281.jpg"
+              },
               {
-                "name": "Repaint Room",
-                "status": "planned"
+                "name": "Philips Hue Go 2.0 portable light",
+                "from": "Amazon",
+                "id": "Amazon B07YQHQ892",
+                "url": "https://www.amazon.co.uk/dp/B07YQHQ892"
+              },
+              {
+                "name": "Mercury Row Tunley office chair",
+                "from": "Wayfair, 2023",
+                "id": "LAST1035",
+                "url": "https://www.wayfair.co.uk/furniture/pdp/mercury-row-tunley-modern-office-chair-in-black-faux-leather-and-chrome-finish-with-walnut-veneer-back-last1035.html"
               }
             ]
           },
-          "office": {
-            "name": "Office & Gym (Bedroom 3)",
-            "lights": {
-              "Bulb": 4,
-              "FairyLight": 1
-            },
-            "switches": [
-              "Office (Desk) [Dial] 7",
-              "Office (Desk) [Button] 8",
-              "Office (Switch) 22"
+          {
+            "name": "Office and gym",
+            "icon": "\ud83c\udfcb\ufe0f",
+            "has": [
+              "A standing desk",
+              "My Herman Miller chair",
+              "A treadmill and a punch bag",
+              "IKEA BEST\u00c5 shelving for books, games and LEGO"
             ],
-            "inventory": [
+            "now": "Sorting out the shelving, then the desk.",
+            "needs": [
+              "Smoked glass doors for the shelves",
+              "Four matching monitors, a little bigger than now",
+              "More monitor arms, for my laptop and the guest room",
+              "A light bar for the desk",
+              "A microphone boom arm",
+              "The walls and ceiling repairing and painting"
+            ],
+            "kit": [
               {
-                "name": "\ud83d\udda5\ufe0f Desk & Workstation Setup",
-                "isHeader": true
+                "name": "Secretlab MAGNUS Pro XL",
+                "from": "Secretlab, 2022",
+                "url": "https://secretlab.co.uk/products/magnus-pro",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/files/MPB2-15B_02_91d5567e-2a7b-4092-8834-51cb190a7b4e.png"
               },
               {
-                "name": "Secretlab MAGNUS Pro XL Motorised Desk (Metal Desk Top & Motorised Legs with Lockable Casters)",
-                "badge": "Desk Setup"
+                "name": "Secretlab MAGNUS Monitor Arm (Dual)",
+                "quantity": 2,
+                "from": "Secretlab, 2022 and 2024",
+                "url": "https://secretlab.co.uk/products/magnus-monitor-arm",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/products/MAG-MONARM1-BLK.jpg"
+              },
+              {
+                "name": "Secretlab Monitor Arm Connector Attachment",
+                "quantity": 4,
+                "from": "Secretlab, 2026"
+              },
+              {
+                "name": "Secretlab Laptop Mount Attachment",
+                "from": "Secretlab, 2024",
+                "url": "https://secretlab.co.uk/products/laptop-mount-attachment",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/files/M-LAPTOPMNT-BLK.jpg"
               },
               {
                 "name": "Secretlab MAGNUS Desk Riser",
-                "badge": "Desk Setup"
+                "from": "Secretlab, 2024",
+                "url": "https://secretlab.co.uk/products/magnus-desk-riser",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/files/M-RISER-BLACK.jpg"
               },
               {
-                "name": "Secretlab MAGNUS Dual Monitor Arm with Laptop Mount & Vertical Monitor Stand",
-                "badge": "Monitor Setup"
+                "name": "Secretlab MAGNUS Vertical Monitor Stand",
+                "from": "Secretlab, 2026",
+                "url": "https://secretlab.co.uk/products/magnus-vertical-monitor-stand",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/files/M-VERTISTDBDL-BLK_02.jpg"
               },
               {
-                "name": "BenQ GW2480 23.8\" IPS LED Monitor",
-                "badge": "Monitor Setup"
-              },
-              {
-                "name": "CyberPower Personal Gaming PC (Intel i7-14700KF, RTX 4070 Super, Lian Li Case)",
-                "badge": "Workstation"
-              },
-              {
-                "name": "Targus USB-C Universal Quad 4K (QV4K) Docking Station (DOCK570EUZ)",
-                "badge": "Connectivity"
-              },
-              {
-                "name": "Logitech MK710 Wireless Keyboard & Mouse Combo",
-                "badge": "Peripherals"
-              },
-              {
-                "name": "Logitech C920S HD Pro Webcam",
-                "badge": "Peripherals"
-              },
-              {
-                "name": "Blue Snowball iCE USB Microphone (on Blue Compass Premium Broadcast Boom Arm with AKORD Pop Filter)",
-                "badge": "Peripherals"
-              },
-              {
-                "name": "Elgato Stream Deck MK.2 Studio Controller",
-                "badge": "Peripherals"
-              },
-              {
-                "name": "Nintendo Switch (OLED Model) Zelda Tears of the Kingdom Limited Edition",
-                "badge": "Console Setup"
-              },
-              {
-                "name": "Nintendo Switch Joy-Con Charging Grip & PowerA Charging Station",
-                "badge": "Console Setup"
-              },
-              {
-                "name": "Elgato HD60 X External Capture Card",
-                "badge": "Peripherals"
-              },
-              {
-                "name": "Lexar PLAY PRO 1TB MicroSDXC Card",
-                "badge": "Console Setup"
+                "name": "Secretlab MAGNUS Lockable Casters (Heavy Duty Edition)",
+                "from": "Secretlab, 2026",
+                "url": "https://secretlab.co.uk/products/magnus-lockable-casters",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/files/CAST-HDLOCK-BLACK.jpg"
               },
               {
                 "name": "Secretlab Premium PC Mount",
-                "badge": "Desk Setup"
+                "from": "Secretlab, 2022",
+                "url": "https://secretlab.co.uk/products/premium-pc-mount",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/products/MAG-PCMNT-BLK.jpg"
               },
               {
                 "name": "Secretlab Magnetic Headphone Hanger",
-                "badge": "Accessories"
+                "from": "Secretlab, 2022",
+                "url": "https://secretlab.co.uk/products/magnetic-headphone-hanger",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/products/Mag-HPhoneHanger.jpg"
               },
               {
-                "name": "Secretlab Magnetic Cable Management (Anchors, Sheaths, Straps)",
-                "badge": "Cable Management"
+                "name": "Secretlab Magnetic Cable Anchors (Set of 3)",
+                "from": "Secretlab, 2022",
+                "url": "https://secretlab.co.uk/products/magnetic-cable-anchors",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/products/Mag-Anchors-Red.jpg"
               },
               {
-                "name": "Anker 4-Port USB 3.0 Hub & rhinocables Dual C13 Power Splitter",
-                "badge": "Cable Management"
+                "name": "Secretlab Magnetic Cable Sheath (Set of 2)",
+                "from": "Secretlab, 2022",
+                "url": "https://secretlab.co.uk/products/magnetic-cable-sheath",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/products/CableSheath_Perspective_1500x1500.1.jpg"
               },
               {
-                "name": "\ud83c\udfc3\u200d\u2642\ufe0f Gym & Fitness Equipment",
-                "isHeader": true
+                "name": "Secretlab Cable Fastening Straps (Set of 10)",
+                "from": "Secretlab, 2022",
+                "url": "https://secretlab.co.uk/products/cable-fastening-straps",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/products/Mag-Straps.jpg"
               },
               {
-                "name": "Matrix Fitness TF30 Treadmill with XIR Console",
-                "badge": "Gym Equipment"
+                "name": "BenQ GW2480 monitor",
+                "quantity": 2,
+                "from": "Amazon, 2020",
+                "id": "Amazon B073NTCT4Q",
+                "url": "https://www.benq.eu/en-uk/monitor/home/gw2480.html",
+                "img": "https://image.benq.com/is/image/benqco/gw2480-right45-1"
               },
               {
-                "name": "Q Sports Free Standing Boxing Punch Bag",
-                "badge": "Gym Equipment"
+                "name": "BenQ GL2450HM monitor",
+                "from": "Amazon, 2017",
+                "id": "Amazon B005OPLG0O",
+                "url": "https://www.benq.eu/en-uk/support/downloads-faq/products/monitor/gl2450hm.html"
               },
               {
-                "name": "Body Power 20mm Floor Tiles (x22)",
-                "badge": "Flooring"
+                "name": "Blue Snowball iCE microphone",
+                "from": "Amazon, 2021",
+                "id": "Amazon B014PYGTUQ",
+                "url": "https://www.logitech.com/en-gb/shop/p/snowball-ice-usb-microphone",
+                "img": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/streaming-gear/snowball-ice-usb-microphone/2025/gallery/snowball-ice-front-angle-white-gallery-1.png"
               },
               {
-                "name": "\u2744\ufe0f Climate Control",
-                "isHeader": true
+                "name": "AKORD swivel pop filter",
+                "from": "Amazon, 2021",
+                "id": "Amazon B008AOH1O6",
+                "url": "https://www.amazon.co.uk/dp/B008AOH1O6"
               },
               {
-                "name": "Meaco MeacoCool MC Series 8,000R Portable Air Conditioner",
-                "badge": "Climate Control"
+                "name": "Blue Compass boom arm",
+                "from": "Amazon, 2023",
+                "id": "Amazon B078MLBGRM",
+                "url": "https://www.logitech.com/en-gb/shop/p/compass-premium-broadcast-boom-arm",
+                "img": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/streaming-gear/compass-boom-microphone-arm/gallery/2025/compass-g-3qtr-angle-gallery-1.png"
               },
               {
-                "name": "\ud83d\udce6 Office Hardware Accessories",
-                "isHeader": true
+                "name": "Kensington A1020 boom arm",
+                "from": "Amazon, 2023",
+                "id": "Amazon B09Q951F6K",
+                "url": "https://www.amazon.co.uk/dp/B09Q951F6K"
               },
               {
-                "name": "Dragon Eye Dice Bag",
-                "badge": "Accessories"
+                "name": "Targus USB-C Universal Quad 4K dock",
+                "from": "Amazon, 2026",
+                "id": "Amazon B0844T9ZDL",
+                "url": "https://uk.targus.com/products/usb-c-universal-quad-4k-docking-station-100-watt-power-delivery-dock570euz",
+                "img": "https://cdn.shopify.com/s/files/1/0011/9229/6515/products/targus-docking-stations-targus-usb-c-universal-quad-4k-docking-station-w-power-delivery-dock570euz-32272729735366.jpg"
               },
               {
-                "name": "LogicWorks & SolidWorks Interactive Design Software CD Cases",
-                "badge": "Software"
+                "name": "Logitech C920S HD Pro webcam",
+                "from": "Amazon, 2021",
+                "id": "960-001252 / Amazon B07MM4V7NR",
+                "url": "https://www.logitech.com/en-gb/shop/p/c920s-pro-hd-webcam",
+                "img": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/c920s/gallery/c920s-gallery-1.png"
               },
               {
-                "name": "\ud83c\udfa5 Content Creator Kit",
-                "isHeader": true
+                "name": "Elgato Stream Deck MK.2",
+                "from": "Amazon, 2023",
+                "id": "Amazon B09738CV2G",
+                "url": "https://www.elgato.com/uk/en/p/stream-deck",
+                "img": "https://images.ctfassets.net/h50kqpe25yx1/7Cwo01eNtXbhr1fsum2248/28c5f862966fa0c48353d3a80ff33c99/Stream-Deck-Social-Graph.jpg"
               },
               {
-                "name": "JOBY Beamo 12\" ring light \u00d71",
-                "badge": "Creator"
+                "name": "Elgato HD60 X capture card",
+                "from": "Amazon, 2023",
+                "id": "10GBE9901 / Amazon B09V1KJ3J4",
+                "url": "https://www.elgato.com/uk/en/p/game-capture-hd60-x",
+                "img": "https://images.ctfassets.net/h50kqpe25yx1/2QxbnZrVSBQvXew4x3ixWI/34c154b0dc512d61e30241ab91e4f0bf/hd60x.jpg"
               },
               {
-                "name": "JOBY Compact Advanced tripod kit \u00d71",
-                "badge": "Creator"
+                "name": "BEST\u00c5 frame, 60 x 64 cm",
+                "from": "IKEA, 2026",
+                "id": "202.459.64",
+                "url": "https://www.ikea.com/gb/en/p/besta-frame-black-brown-20245964/",
+                "img": "https://www.ikea.com/gb/en/images/products/besta-frame-black-brown__1603106_pe1044018_s5.jpg"
               },
               {
-                "name": "JOBY 3K QR plate pack \u00d72",
-                "badge": "Creator"
+                "name": "BEST\u00c5 frame, 60 x 128 cm",
+                "from": "IKEA, 2026",
+                "id": "402.459.44",
+                "url": "https://www.ikea.com/gb/en/p/besta-frame-black-brown-40245944/",
+                "img": "https://www.ikea.com/gb/en/images/products/besta-frame-black-brown__1602895_pe1043808_s5.jpg"
               },
               {
-                "name": "DJI Mic Mini 2S wireless mic \u00d71",
-                "badge": "Audio"
+                "name": "BEST\u00c5 frame, 120 x 64 cm",
+                "from": "IKEA, 2026",
+                "id": "502.459.53",
+                "url": "https://www.ikea.com/gb/en/p/besta-frame-black-brown-50245953/",
+                "img": "https://www.ikea.com/gb/en/images/products/besta-frame-black-brown__0316073_pe513541_s5.jpg"
               },
               {
-                "name": "DJI Mavic Air 2 drone \u00d71",
-                "badge": "Drone"
-              },
-              {
-                "name": "\ud83e\ude91 Seating & Gym Tech",
-                "isHeader": true
-              },
-              {
-                "name": "Tunley modern desk chair \u00d71",
-                "badge": "Furniture"
-              },
-              {
-                "name": "Chromecast Ultra (Gym TV) \u00d71",
-                "badge": "Cast"
+                "name": "BEST\u00c5 shelf",
+                "from": "IKEA, 2026",
+                "id": "402.955.28",
+                "url": "https://www.ikea.com/gb/en/p/besta-shelf-black-brown-40295528/",
+                "img": "https://www.ikea.com/gb/en/images/products/besta-shelf-black-brown__0640698_pe699998_s5.jpg"
               }
             ],
-            "projects": [
+            "fits": [
               {
-                "name": "Repaint Room",
-                "status": "planned"
+                "name": "Secretlab MAGNUS Boom Arm",
+                "url": "https://secretlab.co.uk/products/magnus-boom-arm",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/files/2M-BMARM-BLK.jpg?v=1796725672"
+              },
+              {
+                "name": "Secretlab MAGNUS Monitor Arm (Single)",
+                "url": "https://secretlab.co.uk/products/magnus-monitor-arm",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/products/MAG-MONARM1-BLK.jpg?v=1660102969"
+              },
+              {
+                "name": "Secretlab ErgoArch Monitor Light Bar Add-On",
+                "url": "https://secretlab.co.uk/products/ergoarch-monitor-light-bar",
+                "img": "https://cdn.shopify.com/s/files/1/2124/8169/files/MAG-MONLBAR-BLK.jpg?v=1791886082"
               }
             ]
           },
-          "guest": {
-            "name": "Guest Room (Bedroom 2)",
-            "lights": {
-              "Bulb": 1,
-              "Go": 1
-            },
-            "switches": [
-              "Guest room (Switch) 17"
+          {
+            "name": "Guest bathroom",
+            "icon": "\ud83d\udec1",
+            "has": [
+              "A bath with a shower over it",
+              "Very big towels"
             ],
-            "inventory": [],
-            "projects": [
-              {
-                "name": "Repaint Room",
-                "status": "planned"
-              }
-            ]
-          },
-          "bathroom": {
-            "name": "Guest Bathroom (Main Bathroom)",
-            "inventory": [
-              {
-                "name": "\ud83d\udec1 Linens",
-                "isHeader": true
-              },
-              {
-                "name": "John Lewis Luxury Spa Towels, XL bath sheet 180\u00d7100 cm \u00d72",
-                "badge": "Linen"
-              },
-              {
-                "name": "John Lewis Luxury Spa Towels, bath sheet 160\u00d790 cm \u00d72",
-                "badge": "Linen"
-              }
-            ],
-            "projects": [
-              {
-                "name": "Repaint Room",
-                "status": "planned"
-              }
+            "now": "Waiting its turn.",
+            "needs": [
+              "A black towel rail fitting (I've already got it)"
             ]
           }
-        }
+        ]
       },
-      "second": {
-        "name": "Top Floor (2nd Floor)",
-        "icon": "\ud83d\udfe6",
-        "rooms": {
-          "hallway": {
-            "name": "Top Floor Stairs & Landing",
-            "lights": {
-              "Bulb": 1
-            },
-            "inventory": [],
-            "projects": [
+      {
+        "name": "Ground floor",
+        "rooms": [
+          {
+            "name": "Hallway",
+            "icon": "\ud83d\udeaa",
+            "has": [
+              "A hall bench with coat hooks and shoe storage",
+              "A little live train departure board"
+            ],
+            "now": "Deciding how to open up the cupboard under the stairs: a bench and display nook, or pull-out storage.",
+            "needs": [
+              "The cupboard under the stairs opening up",
+              "A long mirror",
+              "New flooring to match the rest of the house",
+              "Another plug socket"
+            ]
+          },
+          {
+            "name": "Kitchen",
+            "icon": "\ud83c\udf73",
+            "has": [
+              "A narrow bar table with four stools",
+              "The same office chair as the guest room",
+              "An air fryer, blender and slow cooker that all earn their keep"
+            ],
+            "now": "Third on the list. There's a design, but no date.",
+            "needs": [
+              "An oven at face level",
+              "Booth seating to eat at",
+              "A proper pantry"
+            ],
+            "job": "kitchen",
+            "kit": [
               {
-                "name": "Repaint Room",
-                "status": "planned"
+                "name": "Mercury Row Tunley office chair",
+                "from": "Wayfair, 2023",
+                "id": "LAST1035",
+                "url": "https://www.wayfair.co.uk/furniture/pdp/mercury-row-tunley-modern-office-chair-in-black-faux-leather-and-chrome-finish-with-walnut-veneer-back-last1035.html"
               }
             ]
           },
-          "master": {
-            "name": "Master Bedroom (Bedroom 1)",
-            "lights": {
-              "Bulb": 2,
-              "Go": 2,
-              "Lightstrip": 1,
-              "FairyLight": 1
-            },
-            "switches": [
-              "Master Bedroom (Bed) 9",
-              "Master Bedroom (Switch) 23"
+          {
+            "name": "Living room",
+            "icon": "\ud83d\udecb\ufe0f",
+            "has": [
+              "An L-shaped sofa",
+              "IKEA BEST\u00c5 shelving",
+              "A lift-top coffee table",
+              "Retro gaming plates on display"
             ],
-            "inventory": [
-              {
-                "name": "Withings Sleep Analyzer (Under-Mattress Tracker)",
-                "badge": "Smart Health"
-              },
-              {
-                "name": "\ud83d\udecf\ufe0f Bed & Bedding",
-                "isHeader": true
-              },
-              {
-                "name": "Talulah 4-poster kingsize canopy bed",
-                "badge": "Bed"
-              },
-              {
-                "name": "Simba Original Hybrid mattress (2017, replacement pending)",
-                "badge": "Bed"
-              },
-              {
-                "name": "Simba Hybrid duvet, king \u00d71",
-                "badge": "Bedding"
-              },
-              {
-                "name": "Simba mattress protectors, king \u00d72",
-                "badge": "Bedding"
-              },
-              {
-                "name": "Dreams cotton comfort pillows \u00d74",
-                "badge": "Pillows"
-              },
-              {
-                "name": "Silentnight body support pillows \u00d72",
-                "badge": "Pillows"
-              },
-              {
-                "name": "Dunelm soft washed cotton duvet covers, king \u00d72",
-                "badge": "Bedding"
-              },
-              {
-                "name": "Dunelm 32cm king fitted sheets \u00d72",
-                "badge": "Bedding"
-              },
-              {
-                "name": "Dunelm soft washed cotton pillowcases \u00d720",
-                "badge": "Bedding"
-              },
-              {
-                "name": "Dunelm pure cotton body pillowcases \u00d72",
-                "badge": "Bedding"
-              },
-              {
-                "name": "\ud83e\udeb5 Furniture",
-                "isHeader": true
-              },
-              {
-                "name": "Gioconda 2-door sliding wardrobe",
-                "badge": "Furniture"
-              },
-              {
-                "name": "Cunha 5-drawer chest",
-                "badge": "Furniture"
-              },
-              {
-                "name": "Vaillancourt corner bookcase",
-                "badge": "Furniture"
-              },
-              {
-                "name": "\ud83d\udce1 Smart Tech",
-                "isHeader": true
-              },
-              {
-                "name": "Nest Hub \u00d72 (bedroom hubs)",
-                "badge": "Assistant"
-              }
+            "now": "Sorting out the shelving.",
+            "needs": [
+              "A few more BEST\u00c5 pieces",
+              "Smoked glass doors for the shelves",
+              "A folding dining table to go behind the sofa"
             ],
-            "projects": [
+            "kit": [
               {
-                "name": "Repaint Room",
-                "status": "planned"
+                "name": "BEST\u00c5 frame, 60 x 192 cm",
+                "quantity": 5,
+                "from": "IKEA, 2026",
+                "id": "902.459.46",
+                "url": "https://www.ikea.com/gb/en/p/besta-frame-black-brown-90245946/",
+                "img": "https://www.ikea.com/gb/en/images/products/besta-frame-black-brown__1603961_pe1044643_s5.jpg"
+              },
+              {
+                "name": "BEST\u00c5 shelf",
+                "from": "IKEA, 2026",
+                "id": "402.955.28",
+                "url": "https://www.ikea.com/gb/en/p/besta-shelf-black-brown-40295528/",
+                "img": "https://www.ikea.com/gb/en/images/products/besta-shelf-black-brown__0640698_pe699998_s5.jpg"
               }
             ]
           },
-          "ensuite": {
-            "name": "Master Ensuite",
-            "lights": {
-              "Ceiling": 1
-            },
-            "inventory": [
-              {
-                "name": "Temple Spring Wooden Bath Tray (Bamboo Caddy, Black)",
-                "badge": "Bath"
-              }
+          {
+            "name": "Toilet",
+            "icon": "\ud83d\udebd",
+            "has": [
+              "A toilet and a small corner sink"
             ],
-            "projects": [
-              {
-                "name": "Repaint Room",
-                "status": "planned"
-              }
-            ]
-          },
-          "cosy": {
-            "name": "Cosy Room (Bedroom 4)",
-            "lights": {
-              "Bulb": 1
-            },
-            "switches": [
-              "Cosy Room (Switch) 20"
-            ],
-            "inventory": [],
-            "projects": [
-              {
-                "name": "Repaint Room",
-                "status": "planned"
-              }
+            "now": "Waiting its turn.",
+            "needs": [
+              "The sink moving to face the front, with cubbies underneath",
+              "Side cupboards with a black wooden top, for incense and oils"
             ]
           }
-        }
+        ]
       }
+    ],
+    "gardens": {
+      "front": {
+        "name": "Front garden",
+        "icon": "\ud83e\udebb",
+        "has": [
+          "Paving, and the weeds that grow through it"
+        ],
+        "now": "Part of the garden project, which is second on the list.",
+        "needs": [
+          "The paving relaying, so the weeds stop",
+          "A bench with a planter on each side, for lavender in summer"
+        ],
+        "job": "garden"
+      },
+      "back": {
+        "name": "Back garden",
+        "icon": "\ud83c\udf3f",
+        "has": [
+          "A barbecue, which is staying",
+          "An old shed, which isn't"
+        ],
+        "now": "Second on the list. I know what I want, and need a new quote.",
+        "needs": [
+          "New paving and fencing",
+          "Planters that double as benches"
+        ],
+        "job": "garden"
+      }
+    },
+    "jobs": {
+      "intro": "One pot pays for all three, in this order. The details aren't all settled yet.",
+      "status": "Working to fund it",
+      "pot": {
+        "label": "Add to the house pot",
+        "note": "Opens Monzo with the note set to \"House funds\", so it doesn't get mixed up with anything else. You choose the amount.",
+        "url": "https://monzo.me/alecgeorgedorantwyford?d=House%20funds",
+        "logo": "img/icons/monzo.svg"
+      },
+      "list": [
+        {
+          "id": "bathroom",
+          "name": "Bathroom",
+          "summary": "The en-suite, done like a Japanese onsen.",
+          "involves": [
+            "Take the old shower out and move it to a better wall",
+            "Waterproof and tile, in dark stone with wood panels",
+            "A walk-in shower with rain and waterfall heads, and no door",
+            "A dry bench to sit at, and a wide vanity with storage"
+          ]
+        },
+        {
+          "id": "garden",
+          "name": "Garden",
+          "summary": "Front and back, so there's somewhere I'd actually sit.",
+          "involves": [
+            "Relay the front paving",
+            "Clear the old paving and shed at the back",
+            "Lay small brick paving",
+            "Put up new fencing",
+            "Build planters that double as benches, for lavender, strawberries and ferns",
+            "A smaller shed for a bike and a few tools"
+          ]
+        },
+        {
+          "id": "kitchen",
+          "name": "Kitchen",
+          "summary": "More storage, and somewhere to eat.",
+          "involves": [
+            "Dark base units, wood wall units and pale worktops",
+            "Built-in booth seating",
+            "The oven moved up to face level",
+            "An induction hob, and floor-to-ceiling pantry storage"
+          ]
+        }
+      ]
+    },
+    "shelving": {
+      "title": "On the go now: the shelves",
+      "text": "I use IKEA's BEST\u00c5 units in black-brown for books, games and LEGO. The main units are up, but it's all a bit squashed.",
+      "needs": [
+        "A few more units and shelves, to space things out",
+        "Smoked glass doors, to keep dust and sun off"
+      ],
+      "link": {
+        "label": "See BEST\u00c5 at IKEA",
+        "url": "https://www.ikea.com/gb/en/search/?q=best%C3%A5"
+      },
+      "ask": "Please ask me before buying any, as the sizes have to match."
     }
   },
   "misc": {

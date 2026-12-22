@@ -840,7 +840,6 @@ function reconcileManualItems(content, sources) {
   const sectionsToCheck = [
     { name: 'grooming', list: content.grooming ? content.grooming.items : [] },
     { name: 'consumables', list: content.consumables ? content.consumables.items : [] },
-    { name: 'home', list: content.home ? content.home.inventory : [] },
     { name: 'clothing', list: content.clothing ? content.clothing.inventory : [] },
     { name: 'zelda.owned', list: content.zelda ? content.zelda.owned : [] },
     { name: 'boardgames.owned', list: content.boardgames ? content.boardgames.owned : [] }

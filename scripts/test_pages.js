@@ -104,6 +104,16 @@ async function checkHomepage(page, hubs, failures) {
   }
 }
 
+async function checkHouse(page, failures) {
+  const text = await page.$eval('main', main => main.innerText);
+  if (!(await page.$('.room[aria-pressed="true"]'))) {
+    failures.push('home page shows no selected room');
+  }
+  if (text.includes('£')) {
+    failures.push('home page shows an amount of money, which must stay private');
+  }
+}
+
 async function checkPage(browser, base, file, hubs) {
   const origin = new URL(base).origin;
   const failures = [];
@@ -150,6 +160,9 @@ async function checkPage(browser, base, file, hubs) {
   }
   if (file === 'index.html') {
     await checkHomepage(page, hubs, failures);
+  }
+  if (file === 'home.html') {
+    await checkHouse(page, failures);
   }
   await page.close();
   return { file, failures, warnings };

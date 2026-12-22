@@ -36,6 +36,7 @@ Push to `main` runs `.github/workflows/deploy.yml` (prerender, minify, Lighthous
 - Sync scripts that need a signed-in session expect an automation Chrome on a DevTools port.
 - When checking CSS changes over CDP, disable the cache or a stale `style.css` is served.
 - No lockfile is tracked (`package-lock.json` is gitignored); CI uses `npm install`.
+- `home` in `content.js` is hand-edited and public: no amounts, prices paid, order numbers, security devices, network kit or true floor plan. `kit` lists only products Alec owns for certain, with the shop, year and public product ID; `fits` lists extras that suit them. The house drawing is deliberately not the real layout.
 
 ## Conventions
 - Dark theme, fluid full-width card grid; no max-width cap.
