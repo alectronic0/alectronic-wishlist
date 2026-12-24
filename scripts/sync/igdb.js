@@ -65,7 +65,7 @@ const PAGE_SCRIPT = `(async () => {
   };
   const out = {};
   for (const slug of ${JSON.stringify(LISTS)}) {
-    const res = await fetch('/users/${USER}/lists/' + slug + '.csv', { credentials: 'include' });
+    const res = await fetch('/users/${USER}/lists/' + slug + '.csv', { credentials: 'include', cache: 'no-store' });
     if (!res.ok) { out[slug] = { error: res.status }; continue; }
     const rows = parseCsv(await res.text()).slice(1).filter(row => row.length > 1);
     out[slug] = { games: rows.map(row => ({ id: Number(row[0]), name: row[1] })) };

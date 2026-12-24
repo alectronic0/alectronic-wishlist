@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-10-05T21:24:47.493Z",
+  "scrapedAt": "2026-12-24T20:18:58.367Z",
   "lists": {
     "steam": {
       "url": "https://www.igdb.com/users/alectronic0/lists/steam",
@@ -162,7 +162,7 @@
           "id": 748,
           "name": "Hitman 2: Silent Assassin",
           "slug": "hitman-2-silent-assassin",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1pdt.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9y3.jpg",
           "url": "https://www.igdb.com/games/hitman-2-silent-assassin"
         },
         {
@@ -337,7 +337,7 @@
           "id": 2903,
           "name": "Warframe",
           "slug": "warframe",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocytd.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyf3.jpg",
           "url": "https://www.igdb.com/games/warframe"
         },
         {
@@ -624,7 +624,7 @@
           "id": 11198,
           "name": "Rocket League",
           "slug": "rocket-league",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyri.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzmk.jpg",
           "url": "https://www.igdb.com/games/rocket-league"
         },
         {
@@ -820,7 +820,7 @@
           "id": 21273,
           "name": "Multiwinia: Survival of the Flattest",
           "slug": "multiwinia-survival-of-the-flattest",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1og6.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgmg.jpg",
           "url": "https://www.igdb.com/games/multiwinia-survival-of-the-flattest"
         },
         {
@@ -897,7 +897,7 @@
           "id": 26820,
           "name": "Blasphemous",
           "slug": "blasphemous",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0xj.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc10.jpg",
           "url": "https://www.igdb.com/games/blasphemous"
         },
         {
@@ -925,7 +925,7 @@
           "id": 27310,
           "name": "We Were Here",
           "slug": "we-were-here",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1odo.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod680.jpg",
           "url": "https://www.igdb.com/games/we-were-here"
         },
         {
@@ -1331,7 +1331,7 @@
           "id": 134483,
           "name": "Gunfire Reborn",
           "slug": "gunfire-reborn",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2c0p.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxgw.jpg",
           "url": "https://www.igdb.com/games/gunfire-reborn"
         },
         {
@@ -1765,7 +1765,7 @@
           "id": 294041,
           "name": "Marvel Rivals",
           "slug": "marvel-rivals",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvia.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxci.jpg",
           "url": "https://www.igdb.com/games/marvel-rivals"
         },
         {
@@ -1793,7 +1793,7 @@
           "id": 305155,
           "name": "FragPunk",
           "slug": "fragpunk",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsjf.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbpb.jpg",
           "url": "https://www.igdb.com/games/fragpunk"
         },
         {
@@ -1894,7 +1894,7 @@
         },
         {
           "id": 11208,
-          "name": "NieR: Automata",
+          "name": "Nier: Automata",
           "slug": "nier-automata",
           "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5pcj.jpg",
           "url": "https://www.igdb.com/games/nier-automata"
@@ -2036,7 +2036,7 @@
           "id": 319345,
           "name": "Hawthorn",
           "slug": "hawthorn",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xb5.jpg",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzat.jpg",
           "url": "https://www.igdb.com/games/hawthorn"
         },
         {
@@ -2066,6 +2066,272 @@
           "slug": "octopath-traveler-0",
           "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7is.jpg",
           "url": "https://www.igdb.com/games/octopath-traveler-0"
+        },
+        {
+          "id": 331212,
+          "name": "Tides of Annihilation",
+          "slug": "tides-of-annihilation",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs8o.jpg",
+          "url": "https://www.igdb.com/games/tides-of-annihilation"
+        },
+        {
+          "id": 134822,
+          "name": "Operation: Tango",
+          "slug": "operation-tango",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wc4.jpg",
+          "url": "https://www.igdb.com/games/operation-tango"
+        },
+        {
+          "id": 117422,
+          "name": "KeyWe",
+          "slug": "keywe",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3jkn.jpg",
+          "url": "https://www.igdb.com/games/keywe"
+        },
+        {
+          "id": 119304,
+          "name": "Spiritfarer",
+          "slug": "spiritfarer",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fe7.jpg",
+          "url": "https://www.igdb.com/games/spiritfarer"
+        },
+        {
+          "id": 206812,
+          "name": "Blanc",
+          "slug": "blanc",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4x7o.jpg",
+          "url": "https://www.igdb.com/games/blanc"
+        },
+        {
+          "id": 7618,
+          "name": "Never Alone: Kisima Ingitchuna",
+          "slug": "never-alone-kisima-ingitchuna",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2h1t.jpg",
+          "url": "https://www.igdb.com/games/never-alone-kisima-ingitchuna"
+        },
+        {
+          "id": 204524,
+          "name": "Bread & Fred",
+          "slug": "bread-and-fred",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co88n4.jpg",
+          "url": "https://www.igdb.com/games/bread-and-fred"
+        },
+        {
+          "id": 260169,
+          "name": "Water Me & You",
+          "slug": "water-me-and-you",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8vp8.jpg",
+          "url": "https://www.igdb.com/games/water-me-and-you"
+        },
+        {
+          "id": 302983,
+          "name": "Haunted Paws",
+          "slug": "haunted-paws",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b7r.jpg",
+          "url": "https://www.igdb.com/games/haunted-paws"
+        },
+        {
+          "id": 360075,
+          "name": "Well Dweller",
+          "slug": "well-dweller",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa8qh.jpg",
+          "url": "https://www.igdb.com/games/well-dweller"
+        },
+        {
+          "id": 399837,
+          "name": "Rugrats: Retro Rewind Collection",
+          "slug": "rugrats-retro-rewind-collection",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzqj.jpg",
+          "url": "https://www.igdb.com/games/rugrats-retro-rewind-collection"
+        },
+        {
+          "id": 134588,
+          "name": "Kena: Bridge of Spirits",
+          "slug": "kena-bridge-of-spirits",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hwy.jpg",
+          "url": "https://www.igdb.com/games/kena-bridge-of-spirits"
+        },
+        {
+          "id": 134612,
+          "name": "Pragmata",
+          "slug": "pragmata",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
+          "url": "https://www.igdb.com/games/pragmata"
+        },
+        {
+          "id": 122097,
+          "name": "Shovel Knight Dig",
+          "slug": "shovel-knight-dig",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9iho.jpg",
+          "url": "https://www.igdb.com/games/shovel-knight-dig"
+        },
+        {
+          "id": 19874,
+          "name": "Mega Man Legacy Collection",
+          "slug": "mega-man-legacy-collection",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co204v.jpg",
+          "url": "https://www.igdb.com/games/mega-man-legacy-collection"
+        },
+        {
+          "id": 28323,
+          "name": "Mega Man Legacy Collection 2",
+          "slug": "mega-man-legacy-collection-2",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co204r.jpg",
+          "url": "https://www.igdb.com/games/mega-man-legacy-collection-2"
+        },
+        {
+          "id": 96252,
+          "name": "Mega Man X: Legacy Collection",
+          "slug": "mega-man-x-legacy-collection",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2052.jpg",
+          "url": "https://www.igdb.com/games/mega-man-x-legacy-collection"
+        },
+        {
+          "id": 96254,
+          "name": "Mega Man X Legacy Collection 2",
+          "slug": "mega-man-x-legacy-collection-2",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2053.jpg",
+          "url": "https://www.igdb.com/games/mega-man-x-legacy-collection-2"
+        },
+        {
+          "id": 217553,
+          "name": "Story of Seasons: A Wonderful Life",
+          "slug": "story-of-seasons-a-wonderful-life",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5adq.jpg",
+          "url": "https://www.igdb.com/games/story-of-seasons-a-wonderful-life"
+        },
+        {
+          "id": 120300,
+          "name": "Story of Seasons: Friends of Mineral Town",
+          "slug": "story-of-seasons-friends-of-mineral-town",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1mij.jpg",
+          "url": "https://www.igdb.com/games/story-of-seasons-friends-of-mineral-town"
+        },
+        {
+          "id": 2272,
+          "name": "No More Heroes",
+          "slug": "no-more-heroes",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobloo.jpg",
+          "url": "https://www.igdb.com/games/no-more-heroes"
+        },
+        {
+          "id": 2273,
+          "name": "No More Heroes 2: Desperate Struggle",
+          "slug": "no-more-heroes-2-desperate-struggle",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobp4c.jpg",
+          "url": "https://www.igdb.com/games/no-more-heroes-2-desperate-struggle"
+        },
+        {
+          "id": 119387,
+          "name": "No More Heroes III",
+          "slug": "no-more-heroes-iii",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2th2.jpg",
+          "url": "https://www.igdb.com/games/no-more-heroes-iii"
+        },
+        {
+          "id": 121174,
+          "name": "Travis Strikes Again: No More Heroes - Complete Edition",
+          "slug": "travis-strikes-again-no-more-heroes-complete-edition",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jpv.jpg",
+          "url": "https://www.igdb.com/games/travis-strikes-again-no-more-heroes-complete-edition"
+        },
+        {
+          "id": 115280,
+          "name": "Oninaki",
+          "slug": "oninaki",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lxm.jpg",
+          "url": "https://www.igdb.com/games/oninaki"
+        },
+        {
+          "id": 28692,
+          "name": "Mulaka",
+          "slug": "mulaka",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27mm.jpg",
+          "url": "https://www.igdb.com/games/mulaka"
+        },
+        {
+          "id": 76770,
+          "name": "Bridge Constructor Portal",
+          "slug": "bridge-constructor-portal",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co230j.jpg",
+          "url": "https://www.igdb.com/games/bridge-constructor-portal"
+        },
+        {
+          "id": 75582,
+          "name": "Carcassonne",
+          "slug": "carcassonne--2",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jzw.jpg",
+          "url": "https://www.igdb.com/games/carcassonne--2"
+        },
+        {
+          "id": 12597,
+          "name": "Owlboy",
+          "slug": "owlboy",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobaac.jpg",
+          "url": "https://www.igdb.com/games/owlboy"
+        },
+        {
+          "id": 83847,
+          "name": "7 Billion Humans",
+          "slug": "7-billion-humans",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co28re.jpg",
+          "url": "https://www.igdb.com/games/7-billion-humans"
+        },
+        {
+          "id": 1990,
+          "name": "VVVVVV",
+          "slug": "vvvvvv",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ieg.jpg",
+          "url": "https://www.igdb.com/games/vvvvvv"
+        },
+        {
+          "id": 18484,
+          "name": "Clustertruck",
+          "slug": "clustertruck",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/qv5ypq6l4v7epivnhoop.jpg",
+          "url": "https://www.igdb.com/games/clustertruck"
+        },
+        {
+          "id": 12520,
+          "name": "Lovers in a Dangerous Spacetime",
+          "slug": "lovers-in-a-dangerous-spacetime",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2543.jpg",
+          "url": "https://www.igdb.com/games/lovers-in-a-dangerous-spacetime"
+        },
+        {
+          "id": 26855,
+          "name": "Dead Cells",
+          "slug": "dead-cells",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jfv.jpg",
+          "url": "https://www.igdb.com/games/dead-cells"
+        },
+        {
+          "id": 6866,
+          "name": "Puyo Puyo Tetris",
+          "slug": "puyo-puyo-tetris",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3vws.jpg",
+          "url": "https://www.igdb.com/games/puyo-puyo-tetris"
+        },
+        {
+          "id": 77175,
+          "name": "Street Fighter 30th Anniversary Collection",
+          "slug": "street-fighter-30th-anniversary-collection",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nvd.jpg",
+          "url": "https://www.igdb.com/games/street-fighter-30th-anniversary-collection"
+        },
+        {
+          "id": 8430,
+          "name": "Shantae and the Pirate's Curse",
+          "slug": "shantae-and-the-pirates-curse",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4b1u.jpg",
+          "url": "https://www.igdb.com/games/shantae-and-the-pirates-curse"
+        },
+        {
+          "id": 14763,
+          "name": "Hob",
+          "slug": "hob",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n2l.jpg",
+          "url": "https://www.igdb.com/games/hob"
         }
       ]
     },

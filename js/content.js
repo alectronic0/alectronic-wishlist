@@ -1,7 +1,7 @@
 window.SITE_CONTENT = {
   "meta": {
     "title": "Gift Alec Today \ud83c\udf81",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-24",
     "owner": "Alec Doran-Twyford (Alectronic)"
   },
   "index": {
@@ -20537,7 +20537,7 @@ window.SITE_CONTENT = {
       {
         "name": "Hitman 2: Silent Assassin",
         "badge": "Steam",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1pdt.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod9y3.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/hitman-2-silent-assassin"
       },
@@ -20698,7 +20698,7 @@ window.SITE_CONTENT = {
       {
         "name": "Warframe",
         "badge": "Steam",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocytd.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codyf3.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/warframe"
       },
@@ -20978,7 +20978,7 @@ window.SITE_CONTENT = {
       {
         "name": "Rocket League",
         "badge": "Steam",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyri.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzmk.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/rocket-league"
       },
@@ -21160,7 +21160,7 @@ window.SITE_CONTENT = {
       {
         "name": "Multiwinia: Survival of the Flattest",
         "badge": "Steam",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1og6.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgmg.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/multiwinia-survival-of-the-flattest"
       },
@@ -21230,7 +21230,7 @@ window.SITE_CONTENT = {
       {
         "name": "Blasphemous",
         "badge": "Steam",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0xj.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc10.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/blasphemous"
       },
@@ -21251,7 +21251,7 @@ window.SITE_CONTENT = {
       {
         "name": "We Were Here",
         "badge": "Steam",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1odo.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod680.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/we-were-here"
       },
@@ -21629,7 +21629,7 @@ window.SITE_CONTENT = {
       {
         "name": "Gunfire Reborn",
         "badge": "Steam",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2c0p.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxgw.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/gunfire-reborn"
       },
@@ -22007,7 +22007,7 @@ window.SITE_CONTENT = {
       {
         "name": "Marvel Rivals",
         "badge": "Steam",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvia.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxci.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/marvel-rivals"
       },
@@ -22028,7 +22028,7 @@ window.SITE_CONTENT = {
       {
         "name": "FragPunk",
         "badge": "Steam",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsjf.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codbpb.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/fragpunk"
       },
@@ -22170,7 +22170,7 @@ window.SITE_CONTENT = {
         "url": "https://www.igdb.com/games/a-hat-in-time"
       },
       {
-        "name": "NieR: Automata",
+        "name": "Nier: Automata",
         "badge": "Steam Wishlist",
         "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5pcj.jpg",
         "platform": "pc",
@@ -22312,7 +22312,7 @@ window.SITE_CONTENT = {
       {
         "name": "Hawthorn",
         "badge": "Steam Wishlist",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8xb5.jpg",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/codzat.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/hawthorn"
       },
@@ -22343,6 +22343,272 @@ window.SITE_CONTENT = {
         "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa7is.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/octopath-traveler-0"
+      },
+      {
+        "name": "Tides of Annihilation",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs8o.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/tides-of-annihilation"
+      },
+      {
+        "name": "Operation: Tango",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wc4.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/operation-tango"
+      },
+      {
+        "name": "KeyWe",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3jkn.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/keywe"
+      },
+      {
+        "name": "Spiritfarer",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fe7.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/spiritfarer"
+      },
+      {
+        "name": "Blanc",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4x7o.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/blanc"
+      },
+      {
+        "name": "Never Alone: Kisima Ingitchuna",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2h1t.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/never-alone-kisima-ingitchuna"
+      },
+      {
+        "name": "Bread & Fred",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co88n4.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/bread-and-fred"
+      },
+      {
+        "name": "Water Me & You",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8vp8.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/water-me-and-you"
+      },
+      {
+        "name": "Haunted Paws",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8b7r.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/haunted-paws"
+      },
+      {
+        "name": "Well Dweller",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa8qh.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/well-dweller"
+      },
+      {
+        "name": "Rugrats: Retro Rewind Collection",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobzqj.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/rugrats-retro-rewind-collection"
+      },
+      {
+        "name": "Kena: Bridge of Spirits",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9hwy.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/kena-bridge-of-spirits"
+      },
+      {
+        "name": "Pragmata",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/pragmata"
+      },
+      {
+        "name": "Shovel Knight Dig",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9iho.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/shovel-knight-dig"
+      },
+      {
+        "name": "Mega Man Legacy Collection",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co204v.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/mega-man-legacy-collection"
+      },
+      {
+        "name": "Mega Man Legacy Collection 2",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co204r.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/mega-man-legacy-collection-2"
+      },
+      {
+        "name": "Mega Man X: Legacy Collection",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2052.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/mega-man-x-legacy-collection"
+      },
+      {
+        "name": "Mega Man X Legacy Collection 2",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2053.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/mega-man-x-legacy-collection-2"
+      },
+      {
+        "name": "Story of Seasons: A Wonderful Life",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5adq.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/story-of-seasons-a-wonderful-life"
+      },
+      {
+        "name": "Story of Seasons: Friends of Mineral Town",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1mij.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/story-of-seasons-friends-of-mineral-town"
+      },
+      {
+        "name": "No More Heroes",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobloo.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/no-more-heroes"
+      },
+      {
+        "name": "No More Heroes 2: Desperate Struggle",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobp4c.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/no-more-heroes-2-desperate-struggle"
+      },
+      {
+        "name": "No More Heroes III",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2th2.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/no-more-heroes-iii"
+      },
+      {
+        "name": "Travis Strikes Again: No More Heroes - Complete Edition",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jpv.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/travis-strikes-again-no-more-heroes-complete-edition"
+      },
+      {
+        "name": "Oninaki",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lxm.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/oninaki"
+      },
+      {
+        "name": "Mulaka",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co27mm.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/mulaka"
+      },
+      {
+        "name": "Bridge Constructor Portal",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co230j.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/bridge-constructor-portal"
+      },
+      {
+        "name": "Carcassonne",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jzw.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/carcassonne--2"
+      },
+      {
+        "name": "Owlboy",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobaac.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/owlboy"
+      },
+      {
+        "name": "7 Billion Humans",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co28re.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/7-billion-humans"
+      },
+      {
+        "name": "VVVVVV",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ieg.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/vvvvvv"
+      },
+      {
+        "name": "Clustertruck",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/qv5ypq6l4v7epivnhoop.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/clustertruck"
+      },
+      {
+        "name": "Lovers in a Dangerous Spacetime",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2543.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/lovers-in-a-dangerous-spacetime"
+      },
+      {
+        "name": "Dead Cells",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7jfv.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/dead-cells"
+      },
+      {
+        "name": "Puyo Puyo Tetris",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3vws.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/puyo-puyo-tetris"
+      },
+      {
+        "name": "Street Fighter 30th Anniversary Collection",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nvd.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/street-fighter-30th-anniversary-collection"
+      },
+      {
+        "name": "Shantae and the Pirate's Curse",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4b1u.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/shantae-and-the-pirates-curse"
+      },
+      {
+        "name": "Hob",
+        "badge": "Steam Wishlist",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1n2l.jpg",
+        "platform": "pc",
+        "url": "https://www.igdb.com/games/hob"
       }
     ],
     "note": "Please don't buy me video games. This page is here to show what I play and like. If you'd like to help me pick up a game, money or a Steam or Nintendo eShop gift card is perfect.",
