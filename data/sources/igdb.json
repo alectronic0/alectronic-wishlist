@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-24T20:18:58.367Z",
+  "scrapedAt": "2026-12-25T18:37:36.880Z",
   "lists": {
     "steam": {
       "url": "https://www.igdb.com/users/alectronic0/lists/steam",
@@ -3009,11 +3009,11 @@
           "url": "https://www.igdb.com/games/super-mario-bros-slash-duck-hunt"
         },
         {
-          "id": 1022,
-          "name": "The Legend of Zelda",
-          "slug": "the-legend-of-zelda",
-          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1uii.jpg",
-          "url": "https://www.igdb.com/games/the-legend-of-zelda"
+          "id": 1025,
+          "name": "Zelda II: The Adventure of Link",
+          "slug": "zelda-ii-the-adventure-of-link",
+          "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1uje.jpg",
+          "url": "https://www.igdb.com/games/zelda-ii-the-adventure-of-link"
         }
       ]
     }

@@ -1,7 +1,7 @@
 window.SITE_CONTENT = {
   "meta": {
     "title": "Gift Alec Today \ud83c\udf81",
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-25",
     "owner": "Alec Doran-Twyford (Alectronic)"
   },
   "index": {
@@ -791,6 +791,13 @@ window.SITE_CONTENT = {
     "title": "The Legend of Zelda Shrine \u2694\ufe0f",
     "owned": [
       {
+        "name": "The Legend of Zelda: Skyward Sword HD Hylian Shield Notepad",
+        "type": "Merch",
+        "img": "https://assets.nintendo.eu/image/private/f_auto,c_limit,w_488,q_auto:eco:sensitive/mxh5zveziizsrvnqocg0",
+        "url": "https://store.nintendo.com/en-gb/the-legend-of-zelda-skyward-sword-hd-hylian-shield-notepad-000000000010014374",
+        "orderDate": "2026-10-19"
+      },
+      {
         "name": "Nintendo Switch \u2013 OLED Model (The Legend of Zelda: Tears of the Kingdom Edition)",
         "type": "Console",
         "img": "https://m.media-amazon.com/images/I/81Yiw8Zk0uL._AC_SL500_.jpg",
@@ -890,6 +897,16 @@ window.SITE_CONTENT = {
     ],
     "wishlist": [
       {
+        "name": "The Legend of Zelda (NES, physical cartridge)",
+        "url": "https://www.igdb.com/games/the-legend-of-zelda",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1uii.jpg"
+      },
+      {
+        "name": "The Legend of Zelda: The Wind Waker HD (Wii U, physical disc)",
+        "url": "https://www.igdb.com/games/the-legend-of-zelda-the-wind-waker-hd",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3ozi.jpg"
+      },
+      {
         "name": "The Legend of Zelda Hylian Shield Soft Toy",
         "price": "\u00a329.99",
         "url": "https://store.nintendo.com/en-gb/the-legend-of-zelda-hylian-shield-soft-toy-000000000010016896",
@@ -906,12 +923,6 @@ window.SITE_CONTENT = {
         "price": "\u00a310.99",
         "url": "https://store.nintendo.com/en-gb/the-legend-of-zelda-tears-of-the-kingdom-secret-stone-pin-one-of-eight-designs-000000000010017468",
         "img": "https://assets.nintendo.eu/image/private/f_auto,c_limit,w_488,q_auto:eco:sensitive/pjshjta1mfbe8xj207ks"
-      },
-      {
-        "name": "The Legend of Zelda: Skyward Sword HD Hylian Shield Notepad",
-        "price": "\u00a37.99",
-        "url": "https://store.nintendo.com/en-gb/the-legend-of-zelda-skyward-sword-hd-hylian-shield-notepad-000000000010014374",
-        "img": "https://assets.nintendo.eu/image/private/f_auto,c_limit,w_488,q_auto:eco:sensitive/mxh5zveziizsrvnqocg0"
       },
       {
         "name": "The Legend of Zelda Playing Cards",
@@ -20087,13 +20098,6 @@ window.SITE_CONTENT = {
         "url": "https://www.igdb.com/games/super-mario-bros-slash-duck-hunt"
       },
       {
-        "name": "The Legend of Zelda",
-        "badge": "Nintendo NES",
-        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1uii.jpg",
-        "platform": "nes",
-        "url": "https://www.igdb.com/games/the-legend-of-zelda"
-      },
-      {
         "name": "8-Bit Link Amiibo (30th Anniversary)",
         "badge": "Amiibo Figure",
         "img": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_300/amiibo/The%20Legend%20of%20Zelda/link-the-legend-of-zelda-amiibo-30th-anniversary-series",
@@ -22101,6 +22105,13 @@ window.SITE_CONTENT = {
         "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc64f.jpg",
         "platform": "pc",
         "url": "https://www.igdb.com/games/control-resonant--1"
+      },
+      {
+        "name": "Zelda II: The Adventure of Link",
+        "badge": "Nintendo NES",
+        "img": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1uje.jpg",
+        "platform": "nes",
+        "url": "https://www.igdb.com/games/zelda-ii-the-adventure-of-link"
       }
     ],
     "platforms": {
