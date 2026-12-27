@@ -1,7 +1,7 @@
 window.SITE_CONTENT = {
   "meta": {
     "title": "Gift Alec Today \ud83c\udf81",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "owner": "Alec Doran-Twyford (Alectronic)"
   },
   "index": {
@@ -51,7 +51,7 @@ window.SITE_CONTENT = {
         "navTitle": "LEGO",
         "blurb": "Botanicals, Star Wars UCS and the wishlist sets.",
         "title": "LEGO\u00ae Collection",
-        "badge": "24 Sets",
+        "badge": "30 Sets",
         "notes": "Botanic plants, Star Wars UCS, NES console & Great Deku Tree wishlist."
       },
       {
@@ -369,9 +369,83 @@ window.SITE_CONTENT = {
         "img": "https://www.lego.com/cdn/cs/set/assets/blt06c6593d8e8d1c13/75367.png",
         "theme": "starwars",
         "url": "https://www.lego.com/en-gb/product/venator-class-republic-attack-cruiser-75367"
+      },
+      {
+        "id": "72155",
+        "name": "SMART Play\u2122: Berry Bash with Bulbasaur and Bidoof",
+        "img": "https://www.lego.com/cdn/cs/catalog/assets/blt45271057a98539b9/1/72155_Box1_v29.png",
+        "theme": "videogames"
+      },
+      {
+        "id": "75417",
+        "name": "AT-ST\u2122 Walker",
+        "img": "https://www.lego.com/cdn/cs/catalog/assets/bltb6a364661fc287ca/1/75417_Box1_v29.png",
+        "theme": "starwars",
+        "url": "https://www.lego.com/en-gb/product/at-st-walker-75417"
+      },
+      {
+        "id": "40725",
+        "name": "Cherry Blossoms",
+        "img": "https://www.lego.com/cdn/cs/catalog/assets/blt174188bd94412720/1/40725_Box1_v29.png",
+        "theme": "botanical",
+        "url": "https://www.lego.com/en-gb/product/cherry-blossoms-40725"
+      },
+      {
+        "id": "75379",
+        "name": "R2-D2\u2122",
+        "img": "https://www.lego.com/cdn/cs/catalog/assets/blt8f9f6fa2cc608f5b/1/75379_Box1_v29.png",
+        "theme": "starwars",
+        "url": "https://www.lego.com/en-gb/product/r2-d2-75379"
+      },
+      {
+        "id": "75452",
+        "name": "BB-8\u2122 Astromech Droid",
+        "img": "https://www.lego.com/cdn/cs/catalog/assets/blt48ef764ac6f5ca08/1/75452_Box1_v29.png",
+        "theme": "starwars",
+        "url": "https://www.lego.com/en-gb/product/bb-8-astromech-droid-75452"
+      },
+      {
+        "id": "10328",
+        "name": "Bouquet of Roses",
+        "img": "https://www.lego.com/cdn/cs/catalog/assets/blt58133224a666b08a/1/10328_Box1_v29.png",
+        "theme": "botanical",
+        "url": "https://www.lego.com/en-gb/product/bouquet-of-roses-10328"
       }
     ],
     "wishlist": [
+      {
+        "id": "5005352",
+        "name": "LEGO CINCH BUCKET- BLUE",
+        "price": "\u00a317.99",
+        "status": "Retiring soon",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt6f4646b75e492bbb/5005352.jpg",
+        "url": "https://www.lego.com/en-gb/product/lego-cinch-bucket-blue-5005352",
+        "theme": "adjacent"
+      },
+      {
+        "id": "5008878",
+        "name": "The Force of Creativity Book",
+        "price": "\u00a364.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt246301497bdc1f43/5008878.png",
+        "url": "https://www.lego.com/en-gb/product/the-force-of-creativity-book-5008878",
+        "theme": "adjacent"
+      },
+      {
+        "id": "5009141",
+        "name": "The Force of Creativity \u2013 Standard Edition",
+        "price": "\u00a329.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt0b4d1a25b7038d9d/5009141_Prod.png",
+        "url": "https://www.lego.com/en-gb/product/the-force-of-creativity-standard-edition-5009141",
+        "theme": "adjacent"
+      },
+      {
+        "id": "5005886",
+        "name": "LEGO\u00ae Pumpkin Storage Head - Large",
+        "price": "\u00a329.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltadd893e7f590f019/5005886.png",
+        "url": "https://www.lego.com/en-gb/product/lego-pumpkin-storage-head-large-5005886",
+        "theme": "adjacent"
+      },
       {
         "id": "40862",
         "name": "Holiday Ornament Selection 2",
@@ -398,6 +472,15 @@ window.SITE_CONTENT = {
         "theme": "seasonal"
       },
       {
+        "id": "40812",
+        "name": "Snowman Ornaments",
+        "price": "\u00a35.49",
+        "status": "Out of stock",
+        "img": "https://www.lego.com/cdn/cs/set/assets/bltbf73c0b586db9e8c/40812_Prod_en-gb.png",
+        "url": "https://www.lego.com/en-gb/product/snowman-ornaments-40812",
+        "theme": "seasonal"
+      },
+      {
         "id": "40958",
         "name": "Christmas Stocking",
         "price": "\u00a329.99",
@@ -406,50 +489,10 @@ window.SITE_CONTENT = {
         "theme": "seasonal"
       },
       {
-        "id": "40812",
-        "name": "Snowman Ornaments",
-        "price": "\u00a310.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltbf73c0b586db9e8c/40812_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/snowman-ornaments-40812",
-        "theme": "seasonal"
-      },
-      {
-        "id": "5005352",
-        "name": "LEGO CINCH BUCKET- BLUE",
-        "price": "\u00a317.99",
-        "status": "Out of stock / Retiring soon",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt6f4646b75e492bbb/5005352.jpg",
-        "url": "https://www.lego.com/en-gb/product/lego-cinch-bucket-blue-5005352",
-        "theme": "adjacent"
-      },
-      {
-        "id": "5008878",
-        "name": "The Force of Creativity Book",
-        "price": "\u00a3129.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt246301497bdc1f43/5008878.png",
-        "url": "https://www.lego.com/en-gb/product/the-force-of-creativity-book-5008878",
-        "theme": "adjacent"
-      },
-      {
-        "id": "5009141",
-        "name": "The Force of Creativity \u2013 Standard Edition",
-        "price": "\u00a335.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt0b4d1a25b7038d9d/5009141_Prod.png",
-        "url": "https://www.lego.com/en-gb/product/the-force-of-creativity-standard-edition-5009141",
-        "theme": "adjacent"
-      },
-      {
-        "id": "5005886",
-        "name": "LEGO\u00ae Pumpkin Storage Head - Large",
-        "price": "\u00a329.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltadd893e7f590f019/5005886.png",
-        "url": "https://www.lego.com/en-gb/product/lego-pumpkin-storage-head-large-5005886",
-        "theme": "adjacent"
-      },
-      {
         "id": "40516",
         "name": "Everyone Is Awesome",
-        "price": "\u00a330.99",
+        "price": "\u00a321.69",
+        "status": "Out of stock",
         "img": "https://www.lego.com/cdn/cs/set/assets/bltced1e10e43211f84/40516_Prod.png",
         "url": "https://www.lego.com/en-gb/product/everyone-is-awesome-40516",
         "theme": "icons"
@@ -465,8 +508,8 @@ window.SITE_CONTENT = {
       {
         "id": "21345",
         "name": "Polaroid OneStep SX-70 Camera",
-        "price": "\u00a369.99",
-        "status": "Retiring soon",
+        "price": "\u00a334.99",
+        "status": "Out of stock / Retiring soon",
         "img": "https://www.lego.com/cdn/cs/set/assets/bltb0d4865e1765d9bc/21345.png",
         "url": "https://www.lego.com/en-gb/product/polaroid-onestep-sx-70-camera-21345",
         "theme": "icons"
@@ -475,7 +518,6 @@ window.SITE_CONTENT = {
         "id": "11389",
         "name": "Project Hail Mary",
         "price": "\u00a399.99",
-        "status": "Back order",
         "img": "https://www.lego.com/cdn/cs/set/assets/blteb6b17f3f4ae151d/bltfe9034ee5bed08f3-11389_Prod.png",
         "url": "https://www.lego.com/en-gb/product/project-hail-mary-11389",
         "theme": "icons"
@@ -492,6 +534,7 @@ window.SITE_CONTENT = {
         "id": "75382",
         "name": "TIE Interceptor\u2122",
         "price": "\u00a3199.99",
+        "status": "Out of stock",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt42c7adf188ed2eb8/75382.png",
         "url": "https://www.lego.com/en-gb/product/tie-interceptor-75382",
         "theme": "starwars"
@@ -500,6 +543,7 @@ window.SITE_CONTENT = {
         "id": "75192",
         "name": "Millennium Falcon\u2122",
         "price": "\u00a3734.99",
+        "status": "Out of stock",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt3349f56c6f192e18/75192_Prod.png",
         "url": "https://www.lego.com/en-gb/product/millennium-falcon-75192",
         "theme": "starwars"
@@ -508,7 +552,7 @@ window.SITE_CONTENT = {
         "id": "10323",
         "name": "PAC-MAN Arcade",
         "price": "\u00a3229.99",
-        "status": "Retired Product",
+        "status": "Out of stock",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt74da473b5ba874fe/10323.png",
         "url": "https://www.lego.com/en-gb/product/pac-man-arcade-10323",
         "theme": "videogames"
@@ -534,7 +578,6 @@ window.SITE_CONTENT = {
         "id": "75409",
         "name": "Jango Fett's Firespray-Class Starship",
         "price": "\u00a3259.99",
-        "status": "Back order",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt616e72cc7801d6d0/75409_Prod.png",
         "url": "https://www.lego.com/en-gb/product/jango-fetts-firespray-class-starship-75409",
         "theme": "starwars"
@@ -542,7 +585,7 @@ window.SITE_CONTENT = {
       {
         "id": "75406",
         "name": "Kylo Ren's Command Shuttle",
-        "price": "\u00a359.99",
+        "price": "\u00a341.99",
         "status": "Retiring soon",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt65ff8f8d2cbde1e0/75406_Prod.png",
         "url": "https://www.lego.com/en-gb/product/kylo-rens-command-shuttle-75406",
@@ -587,16 +630,9 @@ window.SITE_CONTENT = {
         "id": "75375",
         "name": "Millennium Falcon\u2122",
         "price": "\u00a374.99",
+        "status": "Back order",
         "img": "https://www.lego.com/cdn/cs/set/assets/bltea91c53f2609bfa5/75375.png",
         "url": "https://www.lego.com/en-gb/product/millennium-falcon-75375",
-        "theme": "starwars"
-      },
-      {
-        "id": "75417",
-        "name": "AT-ST\u2122 Walker",
-        "price": "\u00a3179.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt98568413538e8f35/75417_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/at-st-walker-75417",
         "theme": "starwars"
       },
       {
@@ -618,28 +654,19 @@ window.SITE_CONTENT = {
         "theme": "starwars"
       },
       {
-        "id": "75452",
-        "name": "BB-8\u2122 Astromech Droid",
-        "price": "\u00a379.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltaeaf94035320fce0/75452_Prod_en-gb.png",
-        "url": "https://www.lego.com/en-gb/product/bb-8-astromech-droid-75452",
-        "theme": "starwars"
-      },
-      {
-        "id": "75379",
-        "name": "R2-D2\u2122",
-        "price": "\u00a389.99",
-        "status": "Back order",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt1dbcc5584e0e1f47/75379_alt2.png",
-        "url": "https://www.lego.com/en-gb/product/r2-d2-75379",
-        "theme": "starwars"
-      },
-      {
         "id": "72306",
         "name": "PlayStation\u2122",
         "price": "\u00a3139.99",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt59f8e9c961cb7e14/72306_Prod.png",
         "url": "https://www.lego.com/en-gb/product/playstation-72306",
+        "theme": "videogames"
+      },
+      {
+        "id": "72051",
+        "name": "Donkey Kong\u2122 Arcade",
+        "price": "\u00a3149.99",
+        "img": "https://www.lego.com/cdn/cs/set/assets/blt40ba11f38226fc58/72051_Prod.png",
+        "url": "https://www.lego.com/en-gb/product/donkey-kong-arcade-72051",
         "theme": "videogames"
       },
       {
@@ -653,17 +680,9 @@ window.SITE_CONTENT = {
       {
         "id": "72152",
         "name": "Pikachu and Pok\u00e9 Ball",
-        "price": "\u00a3143.99",
+        "price": "\u00a3179.99",
         "img": "https://www.lego.com/cdn/cs/set/assets/bltcc712e807c108c42/72152_Prod_en-gb.png",
         "url": "https://www.lego.com/en-gb/product/pikachu-and-poke-ball-72152",
-        "theme": "videogames"
-      },
-      {
-        "id": "72051",
-        "name": "Donkey Kong\u2122 Arcade",
-        "price": "\u00a3149.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt40ba11f38226fc58/72051_Prod.png",
-        "url": "https://www.lego.com/en-gb/product/donkey-kong-arcade-72051",
         "theme": "videogames"
       },
       {
@@ -678,8 +697,8 @@ window.SITE_CONTENT = {
       {
         "id": "10309",
         "name": "Succulents",
-        "price": "\u00a344.99",
-        "status": "Retiring soon",
+        "price": "\u00a322.49",
+        "status": "Out of stock / Retiring soon",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt65dad1067eb63ecc/10309.png",
         "url": "https://www.lego.com/en-gb/product/succulents-10309",
         "theme": "botanical"
@@ -688,7 +707,7 @@ window.SITE_CONTENT = {
         "id": "10371",
         "name": "Cosy Plants",
         "price": "\u00a317.99",
-        "status": "Out of stock",
+        "status": "Back order",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt253c1cfce17d3a48/10371_Prod.png",
         "url": "https://www.lego.com/en-gb/product/cozy-plants-10371",
         "theme": "botanical"
@@ -705,7 +724,6 @@ window.SITE_CONTENT = {
         "id": "10329",
         "name": "Tiny Plants",
         "price": "\u00a344.99",
-        "status": "Back order",
         "img": "https://www.lego.com/cdn/cs/set/assets/bltb2f845ffd52a25b0/10329.png",
         "url": "https://www.lego.com/en-gb/product/tiny-plants-10329",
         "theme": "botanical"
@@ -719,25 +737,9 @@ window.SITE_CONTENT = {
         "theme": "botanical"
       },
       {
-        "id": "40725",
-        "name": "Cherry Blossoms",
-        "price": "\u00a312.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/bltf876ca701fbacd4a/40725.png",
-        "url": "https://www.lego.com/en-gb/product/cherry-blossoms-40725",
-        "theme": "botanical"
-      },
-      {
-        "id": "10328",
-        "name": "Bouquet of Roses",
-        "price": "\u00a354.99",
-        "img": "https://www.lego.com/cdn/cs/set/assets/blt08f4d88d801a4cf8/10328.png",
-        "url": "https://www.lego.com/en-gb/product/bouquet-of-roses-10328",
-        "theme": "botanical"
-      },
-      {
         "id": "11512",
         "name": "Hanging Golden Pothos",
-        "price": "\u00a354.99",
+        "price": "\u00a343.99",
         "status": "Back order",
         "img": "https://www.lego.com/cdn/cs/set/assets/blt621a9fb4f7d5deba/bltc8cac287dd2bee85-11512_Prod_en-gb.png",
         "url": "https://www.lego.com/en-gb/product/hanging-golden-pothos-11512",
@@ -753,8 +755,8 @@ window.SITE_CONTENT = {
       }
     ],
     "wishlistUrls": [
-      "https://www.lego.com/en-gb/guest/wishlist/dc27e1bc-ed38-4edd-be29-387f886a5458",
       "https://www.lego.com/en-gb/guest/wishlist/ecb814da-d69f-4d9d-9b4b-3cb83308fcc9",
+      "https://www.lego.com/en-gb/guest/wishlist/dc27e1bc-ed38-4edd-be29-387f886a5458",
       "https://www.lego.com/en-gb/guest/wishlist/6fe1deda-572a-4930-b145-e88a07f3a92d",
       "https://www.lego.com/en-gb/guest/wishlist/e528e377-3adc-49b5-ad36-d93c01dc9466",
       "https://www.lego.com/en-gb/guest/wishlist/bf7f718d-d863-4ca7-80c2-df1d4c839fa2",
@@ -762,12 +764,12 @@ window.SITE_CONTENT = {
     ],
     "wishlistLists": [
       {
-        "name": "Seasonal",
-        "url": "https://www.lego.com/en-gb/guest/wishlist/dc27e1bc-ed38-4edd-be29-387f886a5458"
-      },
-      {
         "name": "Merch",
         "url": "https://www.lego.com/en-gb/guest/wishlist/ecb814da-d69f-4d9d-9b4b-3cb83308fcc9"
+      },
+      {
+        "name": "Seasonal",
+        "url": "https://www.lego.com/en-gb/guest/wishlist/dc27e1bc-ed38-4edd-be29-387f886a5458"
       },
       {
         "name": "Icons",
